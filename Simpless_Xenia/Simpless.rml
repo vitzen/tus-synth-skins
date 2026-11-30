@@ -35,7 +35,7 @@
 		<button id="pageButtonMod" class="jucePos juceButton buttonLEDclick" isToggle="1" tabbutton="2" tabgroup="Root" style="left: 2547.35dp; top: 74dp; width: 128dp; height: 128dp;"/>
 		<button id="pageButtonArp" class="jucePos juceButton buttonLEDclick" isToggle="1" tabbutton="3" tabgroup="Root" style="left: 2677.35dp; top: 74dp; width: 128dp; height: 128dp;"/>
 		<button id="pageButtonMulti" class="jucePos juceButton buttonLEDclick" isToggle="1" tabbutton="4" tabgroup="Root" style="left: 2807.35dp; top: 74dp; width: 128dp; height: 128dp;"/>
-		<img id="waveEditorButtonParent" class="jucePos" src="btWaveEditor.png" style="left: 2912.35dp; top: 93.6484dp; width: 128dp; height: 164dp;">
+		<img id="waveEditorButtonParent" class="jucePos" src="btWaveEditor.png" style="left: 2912.35dp; top: 93.6484dp; width: 136dp; height: 164dp;">
 			<button id="pageButtonWave" class="jucePos juceButton buttonLEDclick" isToggle="1" tabbutton="5" tabgroup="Root" style="left: 25dp; top: -19.6484dp; width: 128dp; height: 128dp;"/>
 		</img>
 		<button id="pageButtonPatchManager" class="jucePos juceButton btBrowser" isToggle="1" tabbutton="1" tabgroup="Root" style="left: 1488dp; top: 152dp; width: 128dp; height: 128dp;"/>
@@ -60,7 +60,7 @@
 		<button id="SaveButton" class="jucePos juceButton simp_button" isToggle="0" style="left: 2188dp; top: 74dp; width: 128dp; height: 128dp;"/>
 		<button id="patchPrev" class="jucePos juceButton simp_button_red_minus" isToggle="0" style="left: 1877.3dp; top: 364dp; width: 128dp; height: 128dp;"/>
 		<button id="patchNext" class="jucePos juceButton simp_button_red_plus" isToggle="0" style="left: 1962.3dp; top: 286dp; width: 128dp; height: 128dp;"/>
-		<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MainVolume" style="left: 3137dp; top: 76dp; width: 152dp; height: 152dp;"/>
+		<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MainVolume" style="left: 3137dp; top: 62dp; width: 152dp; height: 152dp;"/>
 		<div id="pageOsc" class="jucePos" tabgroup="Root" tabpage="0" style="left: 13.9999dp; top: 513dp; width: 3322.7dp; height: 1479.8dp; decorator: image(pgOsc.png scale-none left top);">
 			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="O1Octave" style="left: 93dp; top: 66.3168dp; width: 152dp; height: 152dp;"/>
 			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="O1Semi" style="left: 314dp; top: 66.3168dp; width: 152dp; height: 152dp;"/>
