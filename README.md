@@ -73,8 +73,11 @@ or
 
 ---
 
-## 🚧 In Development
+## 🎛️ Supported synthesizers
 
-A **Simpless** skin for the **Vavra** synthesizer is currently in progress. Stay tuned!
+| Synthesizer | Version | Release notes |
+|---|---|---|
+| Xenia | v0.3.0 | `release/xenia/` |
+| Vavra | v0.1.0 | `release/vavra/` |
 
   
