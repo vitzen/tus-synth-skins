@@ -1,4 +1,4 @@
-Simpless - skin for Vavra E+D (The Usual Suspects)
+Simpless - skin for Vavra synthesizer (The Usual Suspects)
 Version 0.1
 
 SKIN DESIGN & COPYRIGHTS
@@ -11,7 +11,7 @@ https://soundcloud.com/kyotosound
 https://www.mixcloud.com/kyotosound/
 https://www.youtube.com/@vitalii_kyoto
 
-Simpless is a clean, minimal re-design of the Vavra E+D interface. The goal was
+Simpless is a clean, minimal re-design of the Vavra interface. The goal was
 a calm, uncluttered look that keeps every control easy to read: instead of
 the busy hardware-style graphics, the synth is laid out as a set of softly
 rounded panels on a dark background.
@@ -26,7 +26,7 @@ rounded, dark style, and active states are shown with red LEDs and buttons.
 
 COLOURS
 The palette is built around a muted steel blue for the panels - a
-toned-down version of the Vavra E+D hardware colour - combined with cream text
+toned-down version of the Vavra hardware colour - combined with cream text
 and controls, a dark frame around the whole window, and red as the single
 accent colour for anything that is switched on.
 
@@ -36,7 +36,7 @@ page (Osc/Mix, Filter/Env, LFO/Mod, FX/Arp, Multi Editor and the patch manager) 
 default skin: all controls sit exactly where the plugin looks for them.
 
 INSTALLATION
-Put the 'Simpless' folder into the Vavra E+D 'skins' directory and select
+Put the 'Simpless' folder into the Vavra 'skins' directory and select
 "Simpless" in the skin menu.
 
 FONT
