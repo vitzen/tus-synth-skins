@@ -229,8 +229,8 @@
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Filter Routing: {{ FilterRouting_text }}</div>
 			<button id="led (1)" class="jucePos juceButton simp_hit" data-model="partCurrent" isToggle="1" param="FilterRouting" style="left: 736dp; top: 747dp; width: 32dp; height: 32dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Filter Routing: {{ FilterRouting_text }}</div>
-<div class="simp_route" data-model="partCurrent" style="left: 700dp; top: 790dp; width: 200dp; height: 30dp;">{{ FilterRouting_text }}</div>
-			<button id="buttonH" class="jucePos juceButton simp_hit" data-model="partCurrent" isToggle="1" param="FilterRouting" style="left: 778dp; top: 741dp; width: 44dp; height: 44dp;"/>
+<div class="simp_route" data-model="partCurrent" style="left: 700dp; top: 798dp; width: 200dp; height: 30dp;">{{ FilterRouting_text }}</div>
+			<button id="buttonH" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="FilterRouting" style="left: 768dp; top: 731dp; width: 64dp; height: 64dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Filter Routing: {{ FilterRouting_text }}</div>
 			<knob id="ledknob" class="jucePos juceRotary knob1" data-model="partCurrent" param="F2Type" style="left: 193.04dp; top: 1135dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">F2 Type: {{ F2Type_text }}</div>
