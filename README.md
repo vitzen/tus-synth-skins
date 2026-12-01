@@ -39,9 +39,13 @@ The skin changes the look of the interface, but keeps all functionality intact.
 
 <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/xenia/screenshots/04.png?raw=true" alt="04.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/xenia/screenshots/05.png?raw=true" alt="05.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/xenia/screenshots/06.png?raw=true" alt="06.png" width="220" />
 
-_Screenshots for Xenia skin (v0.1.0). More screenshots per synth in `release/<synth>/screenshots/`._
 
 ---
+
+
+<img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/vavra/screenshots/01.png?raw=true" alt="01.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/vavra/screenshots/02.png?raw=true" alt="02.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/vavra/screenshots/03.png?raw=true" alt="03.png" width="220" />
+
+<img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/vavra/screenshots/04.png?raw=true" alt="04.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/vavra/screenshots/05.png?raw=true" alt="05.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/vavra/screenshots/06.png?raw=true" alt="06.png" width="220" />
 
 ## 💖 Support
 
@@ -75,9 +79,9 @@ or
 
 ## 🎛️ Supported synthesizers
 
-| Synthesizer | Version | Release notes |
+| Synthesizer | Last version | Release notes |
 |---|---|---|
-| Xenia | v0.3.0 | `release/xenia/` |
-| Vavra | v0.1.0 | `release/vavra/` |
+| Xenia | v0.3.0 | [latest release](https://github.com/vitzen/tus-synth-skins/releases/tag/xenia/v0.3.0) |
+| Vavra | v0.1.0 | [latest release](https://github.com/vitzen/tus-synth-skins/releases/tag/vavra/v0.1.0) |
 
   
