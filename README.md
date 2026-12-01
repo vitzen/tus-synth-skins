@@ -65,7 +65,7 @@ or
 
 ## 👤 Author
 
-**Vitalii Zenkov (KYOTO)** — full-stack developer and musician.
+**Vitalii Zenkov (KYOTO)** — backend developer and musician.
 
 - <img src="https://cdn.simpleicons.org/github/24292F" width="16" alt=""/> https://github.com/vitzen
 - <img src="https://cdn.simpleicons.org/telegram/2CA5E0" width="16" alt=""/> https://t.me/kyotosound
