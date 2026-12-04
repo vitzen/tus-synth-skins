@@ -20,7 +20,6 @@
 ## Credits
 - Skin author: {AUTHOR}
 - Gabarito font (SIL OFL)
-- Inspired by: Tatsu Ishikawa, xtB Orange skin
 
 ## You can support developer
 If you like this work, you can support the developer:
