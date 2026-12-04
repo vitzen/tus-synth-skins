@@ -1,0 +1,711 @@
+<rml>
+	<head>
+		<link type="text/template" href="tus_colorpicker.rml"/>
+		<link type="text/template" href="tus_patchmanager.rml"/>
+		<link type="text/rcss" href="tus_default.rcss"/>
+		<link type="text/rcss" href="tus_juceskin.rcss"/>
+		<link type="text/rcss" href="Simpless.rcss"/>
+	</head>
+	<body id="Root" debugger="0" rootScale="0.500000" style="left: 0dp; top: 0dp; width: 3342dp; height: 1993dp;">
+		<img id="bakedBG" class="jucePos" src="bgMain.png" style="left: 0dp; top: 0dp; width: 3342dp; height: 1993dp;"/>
+		<div id="LogoLink" class="jucePos juceTextButton juceHyperlinkButton txt9" url="https://github.com/vitzen" style="left: 14dp; top: 24dp; width: 560dp; height: 416dp; line-height: 416dp;">&#160;</div>
+		<button id="PlayModeSingle" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 1953dp; top: 292dp; width: 48dp; height: 48dp;"/>
+		<button id="PlayModeMulti" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 2133dp; top: 292dp; width: 48dp; height: 48dp;"/>
+		<div id="PatchName" class="jucePos juceLabel simp_patchname" style="left: 778dp; top: 64dp; width: 620dp; height: 100dp; line-height: 100dp;">OvertureCK</div>
+		<div id="FocusedParameterName" class="jucePos juceLabel txt1" style="left: 1450dp; top: 76dp; width: 320dp; height: 44dp; line-height: 44dp;">Osc 1 Semitone</div>
+		<div id="FocusedParameterValue" class="jucePos juceLabel txt1" style="left: 1450dp; top: 124dp; width: 320dp; height: 60dp; line-height: 60dp;">-12</div>
+		<div id="FocusedParameterTooltip" class="jucePos juceLabel txt2" offsetY="-12" style="left: 1385dp; top: 1225.5dp; width: 130dp; height: 55dp; background-color: #1c120c;line-height: 55dp;">42</div>
+		<button id="PresetSave" class="jucePos juceButton simp_button" isToggle="0" style="left: 1913dp; top: 75dp; width: 128dp; height: 128dp;"/>
+		<button id="PresetLoad" class="jucePos juceButton simp_button" isToggle="0" style="left: 2093dp; top: 75dp; width: 128dp; height: 128dp;"/>
+		<button id="Presets" class="jucePos juceButton btBrowser" isToggle="1" tabbutton="4" tabgroup="pages" style="left: 2273dp; top: 75dp; width: 128dp; height: 128dp;"/>
+		<combo id="RomSelector" class="jucePos txt" style="left: 2630dp; top: 114dp; width: 460dp; height: 50dp; line-height: 50dp;">
+			<combotext>Access_Virus_C_OS_6.5.bin</combotext>
+		</combo>
+		<button id="TabOsc" class="jucePos juceButton simp_button" isToggle="1" tabbutton="0" tabgroup="pages" style="left: 806dp; top: 252dp; width: 128dp; height: 128dp;"/>
+		<button id="TabLfo" class="jucePos juceButton simp_button" isToggle="1" tabbutton="1" tabgroup="pages" style="left: 1006dp; top: 252dp; width: 128dp; height: 128dp;"/>
+		<button id="TabEffects" class="jucePos juceButton simp_button" isToggle="1" tabbutton="2" tabgroup="pages" style="left: 1206dp; top: 252dp; width: 128dp; height: 128dp;"/>
+		<button id="TabArp" class="jucePos juceButton simp_button" isToggle="1" tabbutton="3" tabgroup="pages" style="left: 1406dp; top: 252dp; width: 128dp; height: 128dp;"/>
+		<button id="TabMulti" class="jucePos juceButton simp_button" isToggle="1" tabbutton="5" tabgroup="pages" style="left: 1606dp; top: 252dp; width: 128dp; height: 128dp;"/>
+		<button id="SelectPart" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 18dp; top: 471.5dp; width: 64dp; height: 64dp;"/>
+		<img id="PartActive" class="jucePos" src="partActive.png" style="left: 140dp; top: 491.5dp; width: 24dp; height: 24dp;"/>
+		<div id="PresetName" class="jucePos juceTextButton txt3" style="left: 172dp; top: 488.5dp; width: 196dp;">OvertureCK</div>
+		<div id="PresetPrev" class="jucePos juceTextButton txt4" style="left: 368dp; top: 488.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&lt;</div>
+		<div id="PresetNext" class="jucePos juceTextButton txt4" style="left: 400dp; top: 488.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&gt;</div>
+		<knob id="PartVolume" class="jucePos juceRotary knob1" style="left: 448dp; top: 475.5dp; width: 56dp; height: 56dp;"/>
+		<knob id="PartPan" class="jucePos juceRotary knob2" style="left: 508dp; top: 475.5dp; width: 56dp; height: 56dp;"/>
+		<button id="SelectPart" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 18dp; top: 566.5dp; width: 64dp; height: 64dp;"/>
+		<img id="PartActive" class="jucePos" src="partActive.png" style="left: 140dp; top: 586.5dp; width: 24dp; height: 24dp;"/>
+		<div id="PresetName" class="jucePos juceTextButton txt3" style="left: 172dp; top: 583.5dp; width: 196dp;">OvertureCK</div>
+		<div id="PresetPrev" class="jucePos juceTextButton txt4" style="left: 368dp; top: 583.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&lt;</div>
+		<div id="PresetNext" class="jucePos juceTextButton txt4" style="left: 400dp; top: 583.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&gt;</div>
+		<knob id="PartVolume" class="jucePos juceRotary knob1" style="left: 448dp; top: 570.5dp; width: 56dp; height: 56dp;"/>
+		<knob id="PartPan" class="jucePos juceRotary knob2" style="left: 508dp; top: 570.5dp; width: 56dp; height: 56dp;"/>
+		<button id="SelectPart" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 18dp; top: 661.5dp; width: 64dp; height: 64dp;"/>
+		<img id="PartActive" class="jucePos" src="partActive.png" style="left: 140dp; top: 681.5dp; width: 24dp; height: 24dp;"/>
+		<div id="PresetName" class="jucePos juceTextButton txt3" style="left: 172dp; top: 678.5dp; width: 196dp;">OvertureCK</div>
+		<div id="PresetPrev" class="jucePos juceTextButton txt4" style="left: 368dp; top: 678.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&lt;</div>
+		<div id="PresetNext" class="jucePos juceTextButton txt4" style="left: 400dp; top: 678.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&gt;</div>
+		<knob id="PartVolume" class="jucePos juceRotary knob1" style="left: 448dp; top: 665.5dp; width: 56dp; height: 56dp;"/>
+		<knob id="PartPan" class="jucePos juceRotary knob2" style="left: 508dp; top: 665.5dp; width: 56dp; height: 56dp;"/>
+		<button id="SelectPart" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 18dp; top: 756.5dp; width: 64dp; height: 64dp;"/>
+		<img id="PartActive" class="jucePos" src="partActive.png" style="left: 140dp; top: 776.5dp; width: 24dp; height: 24dp;"/>
+		<div id="PresetName" class="jucePos juceTextButton txt3" style="left: 172dp; top: 773.5dp; width: 196dp;">OvertureCK</div>
+		<div id="PresetPrev" class="jucePos juceTextButton txt4" style="left: 368dp; top: 773.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&lt;</div>
+		<div id="PresetNext" class="jucePos juceTextButton txt4" style="left: 400dp; top: 773.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&gt;</div>
+		<knob id="PartVolume" class="jucePos juceRotary knob1" style="left: 448dp; top: 760.5dp; width: 56dp; height: 56dp;"/>
+		<knob id="PartPan" class="jucePos juceRotary knob2" style="left: 508dp; top: 760.5dp; width: 56dp; height: 56dp;"/>
+		<button id="SelectPart" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 18dp; top: 851.5dp; width: 64dp; height: 64dp;"/>
+		<img id="PartActive" class="jucePos" src="partActive.png" style="left: 140dp; top: 871.5dp; width: 24dp; height: 24dp;"/>
+		<div id="PresetName" class="jucePos juceTextButton txt3" style="left: 172dp; top: 868.5dp; width: 196dp;">OvertureCK</div>
+		<div id="PresetPrev" class="jucePos juceTextButton txt4" style="left: 368dp; top: 868.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&lt;</div>
+		<div id="PresetNext" class="jucePos juceTextButton txt4" style="left: 400dp; top: 868.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&gt;</div>
+		<knob id="PartVolume" class="jucePos juceRotary knob1" style="left: 448dp; top: 855.5dp; width: 56dp; height: 56dp;"/>
+		<knob id="PartPan" class="jucePos juceRotary knob2" style="left: 508dp; top: 855.5dp; width: 56dp; height: 56dp;"/>
+		<button id="SelectPart" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 18dp; top: 946.5dp; width: 64dp; height: 64dp;"/>
+		<img id="PartActive" class="jucePos" src="partActive.png" style="left: 140dp; top: 966.5dp; width: 24dp; height: 24dp;"/>
+		<div id="PresetName" class="jucePos juceTextButton txt3" style="left: 172dp; top: 963.5dp; width: 196dp;">OvertureCK</div>
+		<div id="PresetPrev" class="jucePos juceTextButton txt4" style="left: 368dp; top: 963.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&lt;</div>
+		<div id="PresetNext" class="jucePos juceTextButton txt4" style="left: 400dp; top: 963.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&gt;</div>
+		<knob id="PartVolume" class="jucePos juceRotary knob1" style="left: 448dp; top: 950.5dp; width: 56dp; height: 56dp;"/>
+		<knob id="PartPan" class="jucePos juceRotary knob2" style="left: 508dp; top: 950.5dp; width: 56dp; height: 56dp;"/>
+		<button id="SelectPart" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 18dp; top: 1041.5dp; width: 64dp; height: 64dp;"/>
+		<img id="PartActive" class="jucePos" src="partActive.png" style="left: 140dp; top: 1061.5dp; width: 24dp; height: 24dp;"/>
+		<div id="PresetName" class="jucePos juceTextButton txt3" style="left: 172dp; top: 1058.5dp; width: 196dp;">OvertureCK</div>
+		<div id="PresetPrev" class="jucePos juceTextButton txt4" style="left: 368dp; top: 1058.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&lt;</div>
+		<div id="PresetNext" class="jucePos juceTextButton txt4" style="left: 400dp; top: 1058.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&gt;</div>
+		<knob id="PartVolume" class="jucePos juceRotary knob1" style="left: 448dp; top: 1045.5dp; width: 56dp; height: 56dp;"/>
+		<knob id="PartPan" class="jucePos juceRotary knob2" style="left: 508dp; top: 1045.5dp; width: 56dp; height: 56dp;"/>
+		<button id="SelectPart" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 18dp; top: 1136.5dp; width: 64dp; height: 64dp;"/>
+		<img id="PartActive" class="jucePos" src="partActive.png" style="left: 140dp; top: 1156.5dp; width: 24dp; height: 24dp;"/>
+		<div id="PresetName" class="jucePos juceTextButton txt3" style="left: 172dp; top: 1153.5dp; width: 196dp;">OvertureCK</div>
+		<div id="PresetPrev" class="jucePos juceTextButton txt4" style="left: 368dp; top: 1153.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&lt;</div>
+		<div id="PresetNext" class="jucePos juceTextButton txt4" style="left: 400dp; top: 1153.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&gt;</div>
+		<knob id="PartVolume" class="jucePos juceRotary knob1" style="left: 448dp; top: 1140.5dp; width: 56dp; height: 56dp;"/>
+		<knob id="PartPan" class="jucePos juceRotary knob2" style="left: 508dp; top: 1140.5dp; width: 56dp; height: 56dp;"/>
+		<button id="SelectPart" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 18dp; top: 1231.5dp; width: 64dp; height: 64dp;"/>
+		<img id="PartActive" class="jucePos" src="partActive.png" style="left: 140dp; top: 1251.5dp; width: 24dp; height: 24dp;"/>
+		<div id="PresetName" class="jucePos juceTextButton txt3" style="left: 172dp; top: 1248.5dp; width: 196dp;">OvertureCK</div>
+		<div id="PresetPrev" class="jucePos juceTextButton txt4" style="left: 368dp; top: 1248.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&lt;</div>
+		<div id="PresetNext" class="jucePos juceTextButton txt4" style="left: 400dp; top: 1248.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&gt;</div>
+		<knob id="PartVolume" class="jucePos juceRotary knob1" style="left: 448dp; top: 1235.5dp; width: 56dp; height: 56dp;"/>
+		<knob id="PartPan" class="jucePos juceRotary knob2" style="left: 508dp; top: 1235.5dp; width: 56dp; height: 56dp;"/>
+		<button id="SelectPart" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 18dp; top: 1326.5dp; width: 64dp; height: 64dp;"/>
+		<img id="PartActive" class="jucePos" src="partActive.png" style="left: 140dp; top: 1346.5dp; width: 24dp; height: 24dp;"/>
+		<div id="PresetName" class="jucePos juceTextButton txt3" style="left: 172dp; top: 1343.5dp; width: 196dp;">OvertureCK</div>
+		<div id="PresetPrev" class="jucePos juceTextButton txt4" style="left: 368dp; top: 1343.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&lt;</div>
+		<div id="PresetNext" class="jucePos juceTextButton txt4" style="left: 400dp; top: 1343.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&gt;</div>
+		<knob id="PartVolume" class="jucePos juceRotary knob1" style="left: 448dp; top: 1330.5dp; width: 56dp; height: 56dp;"/>
+		<knob id="PartPan" class="jucePos juceRotary knob2" style="left: 508dp; top: 1330.5dp; width: 56dp; height: 56dp;"/>
+		<button id="SelectPart" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 18dp; top: 1421.5dp; width: 64dp; height: 64dp;"/>
+		<img id="PartActive" class="jucePos" src="partActive.png" style="left: 140dp; top: 1441.5dp; width: 24dp; height: 24dp;"/>
+		<div id="PresetName" class="jucePos juceTextButton txt3" style="left: 172dp; top: 1438.5dp; width: 196dp;">OvertureCK</div>
+		<div id="PresetPrev" class="jucePos juceTextButton txt4" style="left: 368dp; top: 1438.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&lt;</div>
+		<div id="PresetNext" class="jucePos juceTextButton txt4" style="left: 400dp; top: 1438.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&gt;</div>
+		<knob id="PartVolume" class="jucePos juceRotary knob1" style="left: 448dp; top: 1425.5dp; width: 56dp; height: 56dp;"/>
+		<knob id="PartPan" class="jucePos juceRotary knob2" style="left: 508dp; top: 1425.5dp; width: 56dp; height: 56dp;"/>
+		<button id="SelectPart" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 18dp; top: 1516.5dp; width: 64dp; height: 64dp;"/>
+		<img id="PartActive" class="jucePos" src="partActive.png" style="left: 140dp; top: 1536.5dp; width: 24dp; height: 24dp;"/>
+		<div id="PresetName" class="jucePos juceTextButton txt3" style="left: 172dp; top: 1533.5dp; width: 196dp;">OvertureCK</div>
+		<div id="PresetPrev" class="jucePos juceTextButton txt4" style="left: 368dp; top: 1533.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&lt;</div>
+		<div id="PresetNext" class="jucePos juceTextButton txt4" style="left: 400dp; top: 1533.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&gt;</div>
+		<knob id="PartVolume" class="jucePos juceRotary knob1" style="left: 448dp; top: 1520.5dp; width: 56dp; height: 56dp;"/>
+		<knob id="PartPan" class="jucePos juceRotary knob2" style="left: 508dp; top: 1520.5dp; width: 56dp; height: 56dp;"/>
+		<button id="SelectPart" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 18dp; top: 1611.5dp; width: 64dp; height: 64dp;"/>
+		<img id="PartActive" class="jucePos" src="partActive.png" style="left: 140dp; top: 1631.5dp; width: 24dp; height: 24dp;"/>
+		<div id="PresetName" class="jucePos juceTextButton txt3" style="left: 172dp; top: 1628.5dp; width: 196dp;">OvertureCK</div>
+		<div id="PresetPrev" class="jucePos juceTextButton txt4" style="left: 368dp; top: 1628.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&lt;</div>
+		<div id="PresetNext" class="jucePos juceTextButton txt4" style="left: 400dp; top: 1628.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&gt;</div>
+		<knob id="PartVolume" class="jucePos juceRotary knob1" style="left: 448dp; top: 1615.5dp; width: 56dp; height: 56dp;"/>
+		<knob id="PartPan" class="jucePos juceRotary knob2" style="left: 508dp; top: 1615.5dp; width: 56dp; height: 56dp;"/>
+		<button id="SelectPart" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 18dp; top: 1706.5dp; width: 64dp; height: 64dp;"/>
+		<img id="PartActive" class="jucePos" src="partActive.png" style="left: 140dp; top: 1726.5dp; width: 24dp; height: 24dp;"/>
+		<div id="PresetName" class="jucePos juceTextButton txt3" style="left: 172dp; top: 1723.5dp; width: 196dp;">OvertureCK</div>
+		<div id="PresetPrev" class="jucePos juceTextButton txt4" style="left: 368dp; top: 1723.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&lt;</div>
+		<div id="PresetNext" class="jucePos juceTextButton txt4" style="left: 400dp; top: 1723.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&gt;</div>
+		<knob id="PartVolume" class="jucePos juceRotary knob1" style="left: 448dp; top: 1710.5dp; width: 56dp; height: 56dp;"/>
+		<knob id="PartPan" class="jucePos juceRotary knob2" style="left: 508dp; top: 1710.5dp; width: 56dp; height: 56dp;"/>
+		<button id="SelectPart" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 18dp; top: 1801.5dp; width: 64dp; height: 64dp;"/>
+		<img id="PartActive" class="jucePos" src="partActive.png" style="left: 140dp; top: 1821.5dp; width: 24dp; height: 24dp;"/>
+		<div id="PresetName" class="jucePos juceTextButton txt3" style="left: 172dp; top: 1818.5dp; width: 196dp;">OvertureCK</div>
+		<div id="PresetPrev" class="jucePos juceTextButton txt4" style="left: 368dp; top: 1818.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&lt;</div>
+		<div id="PresetNext" class="jucePos juceTextButton txt4" style="left: 400dp; top: 1818.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&gt;</div>
+		<knob id="PartVolume" class="jucePos juceRotary knob1" style="left: 448dp; top: 1805.5dp; width: 56dp; height: 56dp;"/>
+		<knob id="PartPan" class="jucePos juceRotary knob2" style="left: 508dp; top: 1805.5dp; width: 56dp; height: 56dp;"/>
+		<button id="SelectPart" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 18dp; top: 1896.5dp; width: 64dp; height: 64dp;"/>
+		<img id="PartActive" class="jucePos" src="partActive.png" style="left: 140dp; top: 1916.5dp; width: 24dp; height: 24dp;"/>
+		<div id="PresetName" class="jucePos juceTextButton txt3" style="left: 172dp; top: 1913.5dp; width: 196dp;">OvertureCK</div>
+		<div id="PresetPrev" class="jucePos juceTextButton txt4" style="left: 368dp; top: 1913.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&lt;</div>
+		<div id="PresetNext" class="jucePos juceTextButton txt4" style="left: 400dp; top: 1913.5dp; width: 30dp; height: 30dp; line-height: 30dp;">&gt;</div>
+		<knob id="PartVolume" class="jucePos juceRotary knob1" style="left: 448dp; top: 1900.5dp; width: 56dp; height: 56dp;"/>
+		<knob id="PartPan" class="jucePos juceRotary knob2" style="left: 508dp; top: 1900.5dp; width: 56dp; height: 56dp;"/>
+		<img id="page_osc" class="jucePos" src="pageOsc.png" tabgroup="pages" tabpage="0" style="left: 588dp; top: 454dp; width: 2740dp; height: 1525dp;">
+			<knob id="Osc1Shape" class="jucePos juceRotary knob2" data-model="partCurrent" param="Osc1 Shape" style="left: 304dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="Osc1PW" class="jucePos juceRotary knob1" data-model="partCurrent" param="Osc1 Pulsewidth" style="left: 490dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="Osc1Semi" class="jucePos juceRotary knob2" data-model="partCurrent" param="Osc1 Semitone" style="left: 676dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="Osc1Keyfollow" class="jucePos juceRotary knob3" data-model="partCurrent" param="Osc1 Keyfollow" style="left: 862dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="Osc2Shape" class="jucePos juceRotary knob1" data-model="partCurrent" param="Osc2 Shape" style="left: 304dp; top: 379dp; width: 152dp; height: 152dp;"/>
+			<knob id="Osc2PW" class="jucePos juceRotary knob1" data-model="partCurrent" param="Osc2 Pulsewidth" style="left: 490dp; top: 379dp; width: 152dp; height: 152dp;"/>
+			<knob id="Osc2Semi" class="jucePos juceRotary knob2" data-model="partCurrent" param="Osc2 Semitone" style="left: 676dp; top: 379dp; width: 152dp; height: 152dp;"/>
+			<knob id="Osc2Keyfollow" class="jucePos juceRotary knob3" data-model="partCurrent" param="Osc2 Keyfollow" style="left: 862dp; top: 379dp; width: 152dp; height: 152dp;"/>
+			<knob id="Osc2FM" class="jucePos juceRotary knob1" data-model="partCurrent" param="Osc2 FM Amount" style="left: 304dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="Osc2Detune" class="jucePos juceRotary knob1" data-model="partCurrent" param="Osc2 Detune" style="left: 490dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="Osc2EnvFM" class="jucePos juceRotary knob2" data-model="partCurrent" param="FM Filt Env Amt" style="left: 676dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="Osc2Env" class="jucePos juceRotary knob2" data-model="partCurrent" param="Osc2 Filt Env Amt" style="left: 862dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="Osc3Semitone" class="jucePos juceRotary knob2" data-model="partCurrent" param="Osc3 Semitone" style="left: 304dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<knob id="Osc3Detune" class="jucePos juceRotary knob1" data-model="partCurrent" param="Osc3 Detune" style="left: 490dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<knob id="Osc3Level" class="jucePos juceRotary knob1" data-model="partCurrent" param="Osc3 Volume" style="left: 676dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<knob id="UnisonDetune" class="jucePos juceRotary knob1" data-model="partCurrent" param="Unison Detune" style="left: 304dp; top: 1300dp; width: 152dp; height: 152dp;"/>
+			<knob id="UnisonPanSpread" class="jucePos juceRotary knob1" data-model="partCurrent" param="Unison Pan Spread" style="left: 490dp; top: 1300dp; width: 152dp; height: 152dp;"/>
+			<knob id="UnisonLfoPhase" class="jucePos juceRotary knob2" data-model="partCurrent" param="Unison Lfo Phase" style="left: 676dp; top: 1300dp; width: 152dp; height: 152dp;"/>
+			<knob id="UnisonPhaseInit" class="jucePos juceRotary knob1" data-model="partCurrent" param="Osc Init Phase" style="left: 862dp; top: 1300dp; width: 152dp; height: 152dp;"/>
+			<combo id="Osc1WaveSelect" class="jucePos txt" data-model="partCurrent" param="Osc1 Wave Select" style="left: 156dp; top: 123dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="Osc2WaveSelect" class="jucePos txt" data-model="partCurrent" param="Osc2 Wave Select" style="left: 156dp; top: 430dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="Osc2FMMode" class="jucePos txt" data-model="partCurrent" param="Osc FM Mode" style="left: 156dp; top: 737dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="Osc3Mode" class="jucePos txt" data-model="partCurrent" param="Osc3 Mode" style="left: 156dp; top: 1044dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="UnisonVoices" class="jucePos txt" data-model="partCurrent" param="Unison Mode" style="left: 156dp; top: 1351dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Twin</combotext>
+			</combo>
+			<button id="SyncSwitch" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Osc2 Sync" style="left: 821dp; top: 313dp; width: 48dp; height: 48dp;"/>
+			<knob id="OscBalance" class="jucePos juceRotary knob2" data-model="partCurrent" param="Osc Balance" style="left: 1123dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="OscLevel" class="jucePos juceRotary knob1" data-model="partCurrent" param="Osc Mainvolume" style="left: 1313dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="NoiseLevel" class="jucePos juceRotary knob1" data-model="partCurrent" param="Noise Volume" style="left: 1123dp; top: 379dp; width: 152dp; height: 152dp;"/>
+			<knob id="RingModLevel" class="jucePos juceRotary knob1" data-model="partCurrent" param="Ringmodulator Volume" style="left: 1313dp; top: 379dp; width: 152dp; height: 152dp;"/>
+			<knob id="NoiseColor" class="jucePos juceRotary knob2" data-model="partCurrent" param="Noise Color" style="left: 1123dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="SubLevel" class="jucePos juceRotary knob1" data-model="partCurrent" param="Suboscillator Volume" style="left: 1313dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<knob id="Portamento" class="jucePos juceRotary knob1" data-model="partCurrent" param="Portamento Time" style="left: 1123dp; top: 1300dp; width: 152dp; height: 152dp;"/>
+			<button id="SubOscTypeSwitch" class="jucePos juceButton simp_button_small" data-model="partCurrent" valueOff="1" valueOn="0" isToggle="1" param="Suboscillator Shape" style="left: 1175dp; top: 1045dp; width: 48dp; height: 48dp;"/>
+			<knob id="Cutoff" class="jucePos juceRotary knob1" data-model="partCurrent" param="Cutoff" style="left: 1608dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="Reso1" class="jucePos juceRotary knob1" controllerLinkCondition="LinkEnv" controllerLinkTarget="Reso2" data-model="partCurrent" param="Filter1 Resonance" style="left: 1790dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="EnvAmt1" class="jucePos juceRotary knob1" controllerLinkCondition="LinkEnv" controllerLinkTarget="EnvAmt2" data-model="partCurrent" param="Filter1 Env Amt" style="left: 1972dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="Keytrack1" class="jucePos juceRotary knob2" controllerLinkCondition="LinkEnv" controllerLinkTarget="Keytrack2" data-model="partCurrent" param="Filter1 Keyfollow" style="left: 2154dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="ResVel1" class="jucePos juceRotary knob2" controllerLinkCondition="LinkEnv" controllerLinkTarget="ResVel2" data-model="partCurrent" param="Resonance1 Velocity" style="left: 2336dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="EnvVel1" class="jucePos juceRotary knob2" controllerLinkCondition="LinkEnv" controllerLinkTarget="EnvVel2" data-model="partCurrent" param="Flt1 EnvAmt Velocity" style="left: 2518dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<combo id="Mode" class="jucePos txt" data-model="partCurrent" param="Filter1 Mode" style="left: 1768dp; top: 350dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<button id="EnvPolarity" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Filter1 Env Polarity" style="left: 2288dp; top: 511dp; width: 48dp; height: 48dp;"/>
+			<knob id="Cutoff2" class="jucePos juceRotary knob1" data-model="partCurrent" data-class-juceConditionDisabled="Filter2_Cutoff_Link_value == 1" param="Cutoff2" style="left: 1608dp; top: 670dp; width: 152dp; height: 152dp;"/>
+			<knob id="Cutoff2" class="jucePos juceRotary knob2" data-model="partCurrent" data-class-juceConditionDisabled="Filter2_Cutoff_Link_value == 0" param="Cutoff2Offset" style="left: 1608dp; top: 670dp; width: 152dp; height: 152dp;"/>
+			<knob id="Reso2" class="jucePos juceRotary knob1" controllerLinkCondition="LinkEnv" controllerLinkTarget="Reso1" data-model="partCurrent" param="Filter2 Resonance" style="left: 1790dp; top: 670dp; width: 152dp; height: 152dp;"/>
+			<knob id="EnvAmt2" class="jucePos juceRotary knob1" controllerLinkCondition="LinkEnv" controllerLinkTarget="EnvAmt1" data-model="partCurrent" param="Filter2 Env Amt" style="left: 1972dp; top: 670dp; width: 152dp; height: 152dp;"/>
+			<knob id="Keytrack2" class="jucePos juceRotary knob2" controllerLinkCondition="LinkEnv" controllerLinkTarget="Keytrack1" data-model="partCurrent" param="Filter2 Keyfollow" style="left: 2154dp; top: 670dp; width: 152dp; height: 152dp;"/>
+			<knob id="ResVel2" class="jucePos juceRotary knob2" controllerLinkCondition="LinkEnv" controllerLinkTarget="ResVel1" data-model="partCurrent" param="Resonance2 Velocity" style="left: 2336dp; top: 670dp; width: 152dp; height: 152dp;"/>
+			<knob id="EnvVel2" class="jucePos juceRotary knob2" controllerLinkCondition="LinkEnv" controllerLinkTarget="EnvVel1" data-model="partCurrent" param="Flt2 EnvAmt Velocity" style="left: 2518dp; top: 670dp; width: 152dp; height: 152dp;"/>
+			<combo id="Mode" class="jucePos txt" data-model="partCurrent" param="Filter2 Mode" style="left: 1768dp; top: 430dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<button id="EnvPolarity" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Filter2 Env Polarity" style="left: 2288dp; top: 583dp; width: 48dp; height: 48dp;"/>
+			<knob id="FilterBalance" class="jucePos juceRotary knob2" data-model="partCurrent" param="Filter Balance" style="left: 2058dp; top: 379dp; width: 152dp; height: 152dp;"/>
+			<combo id="FilterRouting" class="jucePos txt" data-model="partCurrent" param="Filter Routing" style="left: 2444dp; top: 350dp; width: 188dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 173dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="FilterSaturationCurve" class="jucePos txt" data-class-juceConditionDisabled="Filter1_Mode_value > 3" data-model="partCurrent" param="Saturation Curve" style="left: 2444dp; top: 430dp; width: 188dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 173dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<div id="SaturationAnalog" class="jucePos txt" data-class-juceConditionDisabled="!(Filter1_Mode_value > 3)" data-model="partCurrent" style="left: 2444dp; top: 430dp; width: 188dp; height: 50dp; padding: 0dp 0dp 0dp 15dp; font-size: 24dp; line-height: 50dp;">Analog Overdrive</div>
+			<combo id="FilterKeyfollowBase" class="jucePos txt" data-model="partCurrent" param="Filter Keytrack Base" style="left: 1768dp; top: 510dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<button id="LinkCutoff" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Filter2 Cutoff Link" style="left: 1542dp; top: 431dp; width: 48dp; height: 48dp;"/>
+			<button id="LinkEnv" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Filter Select" valueOn="2" valueOff="0" style="left: 2678dp; top: 431dp; width: 48dp; height: 48dp;"/>
+			<knob id="Attack" class="jucePos juceRotary knob1" data-model="partCurrent" param="Filter Env Attack" style="left: 1598dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<knob id="Decay" class="jucePos juceRotary knob1" data-model="partCurrent" param="Filter Env Decay" style="left: 1828dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<knob id="SustainLevel" class="jucePos juceRotary knob1" data-model="partCurrent" param="Filter Env Sustain" style="left: 2058dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<knob id="SustainTime" class="jucePos juceRotary knob2" data-model="partCurrent" param="Filter Env Sustain Time" style="left: 2288dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<knob id="Release" class="jucePos juceRotary knob1" data-model="partCurrent" param="Filter Env Release" style="left: 2518dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<knob id="Attack" class="jucePos juceRotary knob1" data-model="partCurrent" param="Amp Env Attack" style="left: 1598dp; top: 1300dp; width: 152dp; height: 152dp;"/>
+			<knob id="Decay" class="jucePos juceRotary knob1" data-model="partCurrent" param="Amp Env Decay" style="left: 1828dp; top: 1300dp; width: 152dp; height: 152dp;"/>
+			<knob id="SustainLevel" class="jucePos juceRotary knob1" data-model="partCurrent" param="Amp Env Sustain" style="left: 2058dp; top: 1300dp; width: 152dp; height: 152dp;"/>
+			<knob id="SustainTime" class="jucePos juceRotary knob2" data-model="partCurrent" param="Amp Env Sustain Time" style="left: 2288dp; top: 1300dp; width: 152dp; height: 152dp;"/>
+			<knob id="Release" class="jucePos juceRotary knob1" data-model="partCurrent" param="Amp Env Release" style="left: 2518dp; top: 1300dp; width: 152dp; height: 152dp;"/>
+		</img>
+		<img id="page_lfo" class="jucePos" src="pageLfo.png" tabgroup="pages" tabpage="1" style="left: 588dp; top: 454dp; width: 2740dp; height: 1525dp;">
+			<combo id="LfoShape" class="jucePos txt" data-model="partCurrent" param="Lfo1 Shape" style="left: 156dp; top: 71dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="LfoClock" class="jucePos txt" data-model="partCurrent" param="Lfo1 Clock" style="left: 156dp; top: 151dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<button id="LfoMode" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo1 Mode" style="left: 24dp; top: 250dp; width: 48dp; height: 48dp;"/>
+			<button id="LfoEnvMode" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo1 Env Mode" style="left: 24dp; top: 354dp; width: 48dp; height: 48dp;"/>
+			<knob id="LfoRate" class="jucePos juceRotary knob1" data-model="partCurrent" param="Lfo1 Rate" style="left: 344dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="LfoKeytrack" class="jucePos juceRotary knob1" data-model="partCurrent" param="Lfo1 Keyfollow" style="left: 544dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="LfoContour" class="jucePos juceRotary knob2" data-model="partCurrent" param="Lfo1 Symmetry" style="left: 344dp; top: 302dp; width: 152dp; height: 152dp;"/>
+			<knob id="LfoPhase" class="jucePos juceRotary knob1" data-model="partCurrent" param="Lfo1 Keytrigger" style="left: 544dp; top: 302dp; width: 152dp; height: 152dp;"/>
+			<knob id="LfoOsc1Pitch" class="jucePos juceRotary knob2" controllerLinkCondition="Lfo1Link" controllerLinkTarget="LfoOsc2Pitch" data-model="partCurrent" param="Osc1 Lfo1 Amount" style="left: 764dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="LfoOsc2Pitch" class="jucePos juceRotary knob2" controllerLinkCondition="Lfo1Link" controllerLinkTarget="LfoOsc1Pitch" data-model="partCurrent" param="Osc2 Lfo1 Amount" style="left: 964dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="LfoFilterGain" class="jucePos juceRotary knob2" data-model="partCurrent" param="FiltGain Lfo1 Amount" style="left: 764dp; top: 302dp; width: 152dp; height: 152dp;"/>
+			<knob id="LfoAmount" class="jucePos juceRotary knob2" data-model="partCurrent" param="LFO1 Assign Amount" style="left: 964dp; top: 302dp; width: 152dp; height: 152dp;"/>
+			<knob id="LfoPW12" class="jucePos juceRotary knob2" data-model="partCurrent" param="PW Lfo1 Amount" style="left: 1164dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="LfoReso12" class="jucePos juceRotary knob2" data-model="partCurrent" param="Reso Lfo1 Amount" style="left: 1364dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<combo id="LfoAssignDestination" class="jucePos txt" data-model="partCurrent" param="LFO1 Assign Dest" style="left: 1336dp; top: 353dp; width: 258dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 243dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<button id="Lfo1Link" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 1016dp; top: 6dp; width: 48dp; height: 48dp;"/>
+			<combo id="LfoShape" class="jucePos txt" data-model="partCurrent" param="Lfo2 Shape" style="left: 156dp; top: 584dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="LfoClock" class="jucePos txt" data-model="partCurrent" param="Lfo2 Clock" style="left: 156dp; top: 664dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<button id="LfoMode" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo2 Mode" style="left: 24dp; top: 763dp; width: 48dp; height: 48dp;"/>
+			<button id="LfoEnvMode" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo2 Env Mode" style="left: 24dp; top: 867dp; width: 48dp; height: 48dp;"/>
+			<knob id="LfoRate" class="jucePos juceRotary knob1" data-model="partCurrent" param="Lfo2 Rate" style="left: 344dp; top: 585dp; width: 152dp; height: 152dp;"/>
+			<knob id="LfoKeytrack" class="jucePos juceRotary knob1" data-model="partCurrent" param="Lfo2 Keyfollow" style="left: 544dp; top: 585dp; width: 152dp; height: 152dp;"/>
+			<knob id="LfoContour" class="jucePos juceRotary knob2" data-model="partCurrent" param="Lfo2 Symmetry" style="left: 344dp; top: 815dp; width: 152dp; height: 152dp;"/>
+			<knob id="LfoPhase" class="jucePos juceRotary knob1" data-model="partCurrent" param="Lfo2 Keytrigger" style="left: 544dp; top: 815dp; width: 152dp; height: 152dp;"/>
+			<knob id="Cutoff1Lfo2Amount" class="jucePos juceRotary knob2" controllerLinkCondition="Lfo2Link" controllerLinkTarget="Cutoff2Lfo2Amount" data-model="partCurrent" param="Cutoff1 Lfo2 Amount" style="left: 764dp; top: 585dp; width: 152dp; height: 152dp;"/>
+			<knob id="Cutoff2Lfo2Amount" class="jucePos juceRotary knob2" controllerLinkCondition="Lfo2Link" controllerLinkTarget="Cutoff1Lfo2Amount" data-model="partCurrent" param="Cutoff2 Lfo2 Amount" style="left: 964dp; top: 585dp; width: 152dp; height: 152dp;"/>
+			<knob id="LfoFilterGain" class="jucePos juceRotary knob2" data-model="partCurrent" param="Pan Lfo2 Amount" style="left: 764dp; top: 815dp; width: 152dp; height: 152dp;"/>
+			<knob id="LfoAmount" class="jucePos juceRotary knob2" data-model="partCurrent" param="LFO2 Assign Amount" style="left: 964dp; top: 815dp; width: 152dp; height: 152dp;"/>
+			<knob id="LfoPW12" class="jucePos juceRotary knob2" data-model="partCurrent" param="Shape Lfo2 Amount" style="left: 1164dp; top: 585dp; width: 152dp; height: 152dp;"/>
+			<knob id="LfoReso12" class="jucePos juceRotary knob2" data-model="partCurrent" param="FM Lfo2 Amount" style="left: 1364dp; top: 585dp; width: 152dp; height: 152dp;"/>
+			<combo id="LfoAssignDestination" class="jucePos txt" data-model="partCurrent" param="LFO2 Assign Dest" style="left: 1336dp; top: 866dp; width: 258dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 243dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<button id="Lfo2Link" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 1016dp; top: 519dp; width: 48dp; height: 48dp;"/>
+			<combo id="LfoShape" class="jucePos txt" data-model="partCurrent" param="Lfo3 Shape" style="left: 156dp; top: 1097dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="LfoClock" class="jucePos txt" data-model="partCurrent" param="Lfo3 Clock" style="left: 156dp; top: 1177dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<button id="LfoMode" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo3 Mode" style="left: 24dp; top: 1276dp; width: 48dp; height: 48dp;"/>
+			<knob id="LfoRate" class="jucePos juceRotary knob1" data-model="partCurrent" param="Lfo3 Rate" style="left: 344dp; top: 1098dp; width: 152dp; height: 152dp;"/>
+			<knob id="Lfo3Keytrack" class="jucePos juceRotary knob1" data-model="partCurrent" param="Lfo3 Keyfollow" style="left: 544dp; top: 1098dp; width: 152dp; height: 152dp;"/>
+			<knob id="Lfo3FadeIn" class="jucePos juceRotary knob1" data-model="partCurrent" param="Lfo3 Fade-In Time" style="left: 344dp; top: 1328dp; width: 152dp; height: 152dp;"/>
+			<knob id="Lfo3Amount" class="jucePos juceRotary knob1" data-model="partCurrent" param="Osc Lfo3 Amount" style="left: 764dp; top: 1098dp; width: 152dp; height: 152dp;"/>
+			<combo id="Lfo3AssignDestination" class="jucePos txt" data-model="partCurrent" param="Lfo3 Destination" style="left: 1156dp; top: 1149dp; width: 258dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 243dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<knob id="ModAmount" class="jucePos juceRotary knob2" data-model="partCurrent" param="Assign1 Amount" style="left: 1684dp; top: 166dp; width: 152dp; height: 152dp;"/>
+			<combo id="ModSource" class="jucePos txt" data-model="partCurrent" param="Assign1 Source" style="left: 1970dp; top: 96dp; width: 193dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 178dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="ModDest" class="jucePos txt" data-model="partCurrent" param="Assign1 Destination" style="left: 1970dp; top: 217dp; width: 193dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 178dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<knob id="ModAmount" class="jucePos juceRotary knob2" data-model="partCurrent" param="Assign2 Amount1" style="left: 1684dp; top: 442dp; width: 152dp; height: 152dp;"/>
+			<combo id="ModSource" class="jucePos txt" data-model="partCurrent" param="Assign2 Source" style="left: 1970dp; top: 372dp; width: 193dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 178dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="ModDest" class="jucePos txt" data-model="partCurrent" param="Assign2 Destination1" style="left: 1970dp; top: 493dp; width: 193dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 178dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<knob id="ModAmount2" class="jucePos juceRotary knob2" data-model="partCurrent" param="Assign2 Amount2" style="left: 1684dp; top: 614dp; width: 152dp; height: 152dp;"/>
+			<combo id="ModDest2" class="jucePos txt" data-model="partCurrent" param="Assign2 Destination2" style="left: 1970dp; top: 665dp; width: 193dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 178dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<knob id="ModAmount" class="jucePos juceRotary knob2" data-model="partCurrent" param="Assign3 Amount1" style="left: 1684dp; top: 890dp; width: 152dp; height: 152dp;"/>
+			<combo id="ModSource" class="jucePos txt" data-model="partCurrent" param="Assign3 Source" style="left: 1970dp; top: 820dp; width: 193dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 178dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="ModDest" class="jucePos txt" data-model="partCurrent" param="Assign3 Destination1" style="left: 1970dp; top: 941dp; width: 193dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 178dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<knob id="ModAmount2" class="jucePos juceRotary knob2" data-model="partCurrent" param="Assign3 Amount2" style="left: 1684dp; top: 1062dp; width: 152dp; height: 152dp;"/>
+			<combo id="ModDest2" class="jucePos txt" data-model="partCurrent" param="Assign3 Destination2" style="left: 1970dp; top: 1113dp; width: 193dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 178dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<knob id="ModAmount3" class="jucePos juceRotary knob2" data-model="partCurrent" param="Assign3 Amount3" style="left: 1684dp; top: 1234dp; width: 152dp; height: 152dp;"/>
+			<combo id="ModDest3" class="jucePos txt" data-model="partCurrent" param="Assign3 Destination3" style="left: 1970dp; top: 1285dp; width: 193dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 178dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<knob id="ModAmount" class="jucePos juceRotary knob2" data-model="partCurrent" param="Assign 4 Amount" style="left: 2217dp; top: 166dp; width: 152dp; height: 152dp;"/>
+			<combo id="ModSource" class="jucePos txt" data-model="partCurrent" param="Assign 4 Source" style="left: 2503dp; top: 96dp; width: 193dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 178dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="ModDest" class="jucePos txt" data-model="partCurrent" param="Assign 4 Destination" style="left: 2503dp; top: 217dp; width: 193dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 178dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<knob id="ModAmount" class="jucePos juceRotary knob2" data-model="partCurrent" param="Assign 5 Amount" style="left: 2217dp; top: 442dp; width: 152dp; height: 152dp;"/>
+			<combo id="ModSource" class="jucePos txt" data-model="partCurrent" param="Assign 5 Source" style="left: 2503dp; top: 372dp; width: 193dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 178dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="ModDest" class="jucePos txt" data-model="partCurrent" param="Assign 5 Destination" style="left: 2503dp; top: 493dp; width: 193dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 178dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<knob id="ModAmount" class="jucePos juceRotary knob2" data-model="partCurrent" param="Assign 6 Amount" style="left: 2217dp; top: 718dp; width: 152dp; height: 152dp;"/>
+			<combo id="ModSource" class="jucePos txt" data-model="partCurrent" param="Assign 6 Source" style="left: 2503dp; top: 648dp; width: 193dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 178dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="ModDest" class="jucePos txt" data-model="partCurrent" param="Assign 6 Destination" style="left: 2503dp; top: 769dp; width: 193dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 178dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+		</img>
+		<img id="page_fx" class="jucePos" src="pageFx.png" tabgroup="pages" tabpage="2" style="left: 588dp; top: 454dp; width: 2740dp; height: 1525dp;">
+			<combo id="DistortionType" class="jucePos txt" data-model="partCurrent" param="Distortion Curve" style="left: 156dp; top: 123dp; width: 248dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 233dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<knob id="DistortionAmount" class="jucePos juceRotary knob1" data-model="partCurrent" param="Distortion Intensity" style="left: 490dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="BassIntensity" class="jucePos juceRotary knob1" data-model="partCurrent" param="Bass Intensity" style="left: 955dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="BassTune" class="jucePos juceRotary knob1" data-model="partCurrent" param="Bass Tune" style="left: 1141dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<combo id="PhaserStages" class="jucePos txt" data-model="partCurrent" param="Phaser Mode" style="left: 156dp; top: 430dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<knob id="PhaserRate" class="jucePos juceRotary knob1" data-model="partCurrent" param="Phaser Rate" style="left: 304dp; top: 379dp; width: 152dp; height: 152dp;"/>
+			<knob id="PhaserFreq" class="jucePos juceRotary knob1" data-model="partCurrent" param="Phaser Frequency" style="left: 490dp; top: 379dp; width: 152dp; height: 152dp;"/>
+			<knob id="PhaserDepth" class="jucePos juceRotary knob1" data-model="partCurrent" param="Phaser Depth" style="left: 676dp; top: 379dp; width: 152dp; height: 152dp;"/>
+			<knob id="PhaserFeedback" class="jucePos juceRotary knob2" data-model="partCurrent" param="Phaser Feedback" style="left: 862dp; top: 379dp; width: 152dp; height: 152dp;"/>
+			<knob id="PhaserSpread" class="jucePos juceRotary knob1" data-model="partCurrent" param="Phaser Spread" style="left: 1048dp; top: 379dp; width: 152dp; height: 152dp;"/>
+			<knob id="PhaserMix" class="jucePos juceRotary knob1" data-model="partCurrent" param="Phaser Mix" style="left: 1234dp; top: 379dp; width: 152dp; height: 152dp;"/>
+			<combo id="ChorusLfoShape" class="jucePos txt" data-model="partCurrent" param="Chorus Lfo Shape" style="left: 184dp; top: 737dp; width: 216dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 201dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<knob id="ChorusRate" class="jucePos juceRotary knob1" data-model="partCurrent" param="Chorus Rate" style="left: 404dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="ChorusDepth" class="jucePos juceRotary knob1" data-model="partCurrent" param="Chorus Depth" style="left: 590dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="ChorusFeedback" class="jucePos juceRotary knob2" data-model="partCurrent" param="Chorus Feedback" style="left: 776dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="ChorusDelay" class="jucePos juceRotary knob1" data-model="partCurrent" param="Chorus Delay" style="left: 962dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="ChorusMix" class="jucePos juceRotary knob1" data-model="partCurrent" param="Chorus Mix" style="left: 1148dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="Gain" class="jucePos juceRotary knob1" data-model="partCurrent" param="LowEQ Gain" style="left: 118dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<knob id="Freq" class="jucePos juceRotary knob1" data-model="partCurrent" param="LowEQ Frequency" style="left: 304dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<knob id="Gain" class="jucePos juceRotary knob1" data-model="partCurrent" param="MidEQ Gain" style="left: 490dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<knob id="Freq" class="jucePos juceRotary knob1" data-model="partCurrent" param="MidEQ Frequency" style="left: 676dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<knob id="Q" class="jucePos juceRotary knob1" data-model="partCurrent" param="MidEQ Q-Factor" style="left: 862dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<knob id="Gain" class="jucePos juceRotary knob1" data-model="partCurrent" param="HighEQ Gain" style="left: 1048dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<knob id="Freq" class="jucePos juceRotary knob1" data-model="partCurrent" param="HighEQ Frequency" style="left: 1234dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<combo id="InputFollowerMode" class="jucePos txt" data-model="partCurrent" param="Input Follower Mode" style="left: 156dp; top: 1351dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<knob id="InputFollowerGain" class="jucePos juceRotary knob1" data-model="partCurrent" param="Filter Env Sustain" style="left: 304dp; top: 1300dp; width: 152dp; height: 152dp;"/>
+			<knob id="InputFollowerAttack" class="jucePos juceRotary knob1" data-model="partCurrent" param="Filter Env Attack" style="left: 490dp; top: 1300dp; width: 152dp; height: 152dp;"/>
+			<knob id="InputFollowerRelease" class="jucePos juceRotary knob1" data-model="partCurrent" param="Filter Env Release" style="left: 676dp; top: 1300dp; width: 152dp; height: 152dp;"/>
+			<knob id="PunchIntensity" class="jucePos juceRotary knob1" data-model="partCurrent" param="Punch Intensity" style="left: 1148dp; top: 1300dp; width: 152dp; height: 152dp;"/>
+			<img id="ContainerReverb" class="jucePos" data-class-juceConditionDisabled="!((Delay_Reverb_Mode_value >= 2 && Delay_Reverb_Mode_value <= 4))" data-model="partCurrent" src="fxReverbOverlay.png" style="left: 1440dp; top: 0dp; width: 1300dp; height: 600dp;">
+				<knob id="ReverbDecay" class="jucePos juceRotary knob1" data-model="partCurrent" param="Dly Rate / Rev Decay" style="left: 304dp; top: 72dp; width: 152dp; height: 152dp;"/>
+				<knob id="ReverbDamping" class="jucePos juceRotary knob1" data-model="partCurrent" param="Reverb Damping" style="left: 490dp; top: 72dp; width: 152dp; height: 152dp;"/>
+				<knob id="ReverbColor" class="jucePos juceRotary knob1" data-model="partCurrent" param="Delay Color" style="left: 676dp; top: 72dp; width: 152dp; height: 152dp;"/>
+				<knob id="ReverbPreDelay" class="jucePos juceRotary knob1" data-model="partCurrent" param="Delay Time" style="left: 862dp; top: 72dp; width: 152dp; height: 152dp;"/>
+				<knob id="ReverbFeedback" class="jucePos juceRotary knob1" data-model="partCurrent" param="Delay Feedback" style="left: 1048dp; top: 72dp; width: 152dp; height: 152dp;"/>
+				<combo id="ReverbSize" class="jucePos txt" data-model="partCurrent" param="Rev Size" style="left: 156dp; top: 470dp; width: 288dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 273dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+				</combo>
+			</img>
+			<div id="ContainerDelay" class="jucePos" data-class-juceConditionDisabled="!((Delay_Reverb_Mode_value >= 0 && Delay_Reverb_Mode_value <= 1) || (Delay_Reverb_Mode_value >= 5 && Delay_Reverb_Mode_value <= 26))" data-model="partCurrent" style="left: 1440dp; top: 0dp; width: 1300dp; height: 600dp;">
+				<knob id="DelayTime" class="jucePos juceRotary knob1" data-model="partCurrent" param="Delay Time" style="left: 304dp; top: 72dp; width: 152dp; height: 152dp;"/>
+				<knob id="DelayFeedback" class="jucePos juceRotary knob1" data-model="partCurrent" param="Delay Feedback" style="left: 490dp; top: 72dp; width: 152dp; height: 152dp;"/>
+				<knob id="DelayColor" class="jucePos juceRotary knob1" data-model="partCurrent" param="Delay Color" style="left: 676dp; top: 72dp; width: 152dp; height: 152dp;"/>
+				<knob id="DelayRate" class="jucePos juceRotary knob1" data-model="partCurrent" param="Dly Rate / Rev Decay" style="left: 862dp; top: 72dp; width: 152dp; height: 152dp;"/>
+				<knob id="DelayDepth" class="jucePos juceRotary knob1" data-model="partCurrent" param="Dly Depth " style="left: 1048dp; top: 72dp; width: 152dp; height: 152dp;"/>
+				<combo id="DelayReverbLfoShape" class="jucePos txt" data-model="partCurrent" param="Delay Lfo Shape" style="left: 184dp; top: 470dp; width: 260dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 245dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+				</combo>
+			</div>
+			<combo id="DelayReverbMode" class="jucePos txt" data-model="partCurrent" param="Delay/Reverb Mode" style="left: 1596dp; top: 310dp; width: 288dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 273dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="DelayReverbClock" class="jucePos txt" data-model="partCurrent" param="Delay Clock" style="left: 1596dp; top: 390dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<knob id="DelayReverbMix" class="jucePos juceRotary knob1" data-model="partCurrent" param="Effect Send" style="left: 2488dp; top: 379dp; width: 152dp; height: 152dp;"/>
+			<combo id="VocoderMode" class="jucePos txt" data-model="partCurrent" param="Vocoder Mode" style="left: 1596dp; top: 737dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<knob id="VocSourceBalance" class="jucePos juceRotary knob1" data-model="partCurrent" param="Filter Balance" style="left: 1744dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="VocSpectralBalance" class="jucePos juceRotary knob1" data-model="partCurrent" param="Filter Env Sustain Time" style="left: 1930dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="VocBands" class="jucePos juceRotary knob1" data-model="partCurrent" param="Filter Env Release" style="left: 2116dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="VocAttack" class="jucePos juceRotary knob1" data-model="partCurrent" param="Filter Env Attack" style="left: 2302dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="VocRelease" class="jucePos juceRotary knob1" data-model="partCurrent" param="Filter Env Decay" style="left: 2488dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="VocCarrierCenterFreq" class="jucePos juceRotary knob1" data-model="partCurrent" param="Cutoff" style="left: 1744dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<knob id="VocCarrierQFactor" class="jucePos juceRotary knob1" data-model="partCurrent" param="Filter1 Resonance" style="left: 1930dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<knob id="VocCarrierSpread" class="jucePos juceRotary knob2" data-model="partCurrent" param="Filter1 Keyfollow" style="left: 2116dp; top: 993dp; width: 152dp; height: 152dp;"/>
+			<knob id="VocModulatorFreqOffset" class="jucePos juceRotary knob1" data-model="partCurrent" param="Cutoff2" style="left: 1744dp; top: 1300dp; width: 152dp; height: 152dp;"/>
+			<knob id="VocModulatorQFactor" class="jucePos juceRotary knob1" data-model="partCurrent" param="Filter2 Resonance" style="left: 1930dp; top: 1300dp; width: 152dp; height: 152dp;"/>
+			<knob id="VocModulatorSpread" class="jucePos juceRotary knob2" data-model="partCurrent" param="Filter2 Keyfollow" style="left: 2116dp; top: 1300dp; width: 152dp; height: 152dp;"/>
+			<combo id="VocModulatorInput" class="jucePos txt" data-model="partCurrent" param="Input Select" style="left: 1596dp; top: 1351dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+		</img>
+		<img id="page_arp" class="jucePos" src="pageArp.png" tabgroup="pages" tabpage="3" style="left: 588dp; top: 454dp; width: 2740dp; height: 1525dp;">
+			<knob id="VelOsc1Shape" class="jucePos juceRotary knob2" data-model="partCurrent" param="Osc1 Shape Velocity" style="left: 43dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="VelFlt1Freq" class="jucePos juceRotary knob2" controllerLinkCondition="LinkEnv" controllerLinkTarget="VelFlt2Freq" data-model="partCurrent" param="Flt1 EnvAmt Velocity" style="left: 231dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="VelFlt1Res" class="jucePos juceRotary knob2" controllerLinkCondition="LinkEnv" controllerLinkTarget="VelFlt2Res" data-model="partCurrent" param="Resonance1 Velocity" style="left: 419dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="VelPW" class="jucePos juceRotary knob2" data-model="partCurrent" param="PulseWidth Velocity" style="left: 607dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="VelVol" class="jucePos juceRotary knob2" data-model="partCurrent" param="Amp Velocity" style="left: 795dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="VelPan" class="jucePos juceRotary knob2" data-model="partCurrent" param="Panorama Velocity" style="left: 983dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="VelOsc2Shape" class="jucePos juceRotary knob2" data-model="partCurrent" param="Osc2 Shape Velocity" style="left: 231dp; top: 379dp; width: 152dp; height: 152dp;"/>
+			<knob id="VelFlt2Freq" class="jucePos juceRotary knob2" controllerLinkCondition="LinkEnv" controllerLinkTarget="VelFlt1Freq" data-model="partCurrent" param="Flt2 EnvAmt Velocity" style="left: 419dp; top: 379dp; width: 152dp; height: 152dp;"/>
+			<knob id="VelFlt2Res" class="jucePos juceRotary knob2" controllerLinkCondition="LinkEnv" controllerLinkTarget="VelFlt1Res" data-model="partCurrent" param="Resonance2 Velocity" style="left: 607dp; top: 379dp; width: 152dp; height: 152dp;"/>
+			<knob id="VelFM" class="jucePos juceRotary knob2" data-model="partCurrent" param="Fm Amount Velocity" style="left: 795dp; top: 379dp; width: 152dp; height: 152dp;"/>
+			<combo id="InputMode" class="jucePos txt" data-model="partCurrent" param="Input Mode" style="left: 164dp; top: 721dp; width: 196dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 181dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="InputSelect" class="jucePos txt" data-model="partCurrent" param="Input Select" style="left: 164dp; top: 801dp; width: 196dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 181dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<knob id="MasterTune" class="jucePos juceRotary knob2" data-model="partCurrent" param="Master Tune" style="left: 820dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="PureTuning" class="jucePos juceRotary knob1" data-model="partCurrent" param="Pure Tuning" style="left: 1004dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="ArpGlobalTempo" class="jucePos juceRotary knob1" data-model="partCurrent" param="Clock Tempo" style="left: 1218dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="ArpNoteLength" class="jucePos juceRotary knob2" data-model="partCurrent" param="Arp Note Length" style="left: 1404dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="ArpNoteSwing" class="jucePos juceRotary knob1" data-model="partCurrent" param="Arp Swing" style="left: 1590dp; top: 72dp; width: 152dp; height: 152dp;"/>
+			<knob id="ArpModeButton" class="jucePos juceRotary" data-model="partCurrent" param="Arp Mode" style="left: 1834dp; top: 73dp; width: 276dp; height: 50dp;">
+				<combo id="ArpModeComboBox" class="jucePos txt" data-model="partCurrent" param="Arp Mode" style="left: 132dp; top: 0dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Hold</combotext>
+				</combo>
+			</knob>
+			<combo id="ArpPattern" class="jucePos txt" data-model="partCurrent" param="Arp Pattern Selct" style="left: 1966dp; top: 153dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="ArpOctaveRange" class="jucePos txt" data-model="partCurrent" param="Arp Octave Range" style="left: 2286dp; top: 73dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="ArpResolution" class="jucePos txt" data-model="partCurrent" param="Arp Clock" style="left: 2286dp; top: 153dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<button id="ArpHold" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Arp Hold Enable" style="left: 2484dp; top: 124dp; width: 48dp; height: 48dp;"/>
+			<combo id="SoftKnobMode" class="jucePos txt" data-model="partCurrent" param="Soft Knob-1 Mode" style="left: 1398dp; top: 442dp; width: 170dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 155dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="SoftKnobName" class="jucePos txt" data-model="partCurrent" param="Soft Knob1 ShortName" style="left: 1768dp; top: 442dp; width: 170dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 155dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="SoftKnobMode" class="jucePos txt" data-model="partCurrent" param="Soft Knob-2 Mode" style="left: 2174dp; top: 442dp; width: 170dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 155dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="SoftKnobName" class="jucePos txt" data-model="partCurrent" param="Soft Knob2 ShortName" style="left: 2544dp; top: 442dp; width: 170dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 155dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="KeyMode" class="jucePos txt" data-model="partCurrent" param="Key Mode" style="left: 1374dp; top: 737dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<knob id="PatchVolume" class="jucePos juceRotary knob1" data-model="partCurrent" param="Patch Volume" style="left: 1538dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="Panning" class="jucePos juceRotary knob2" data-model="partCurrent" param="Panorama" style="left: 1724dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<combo id="SecondaryOutput" class="jucePos txt" data-model="partCurrent" param="Part Output Select" style="left: 1350dp; top: 1045dp; width: 144dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<knob id="OutputBalance" class="jucePos juceRotary knob1" data-model="partCurrent" param="Second Output Balance" style="left: 1538dp; top: 994dp; width: 152dp; height: 152dp;"/>
+			<knob id="Transpose" class="jucePos juceRotary knob2" data-model="partCurrent" param="Transpose" style="left: 1724dp; top: 994dp; width: 152dp; height: 152dp;"/>
+			<combo id="BendUp" class="jucePos txt" data-model="partCurrent" param="Bender Range Up" style="left: 2124dp; top: 737dp; width: 170dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 155dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="BendDown" class="jucePos txt" data-model="partCurrent" param="Bender Range Down" style="left: 2514dp; top: 737dp; width: 170dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 155dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="BendScale" class="jucePos txt" data-model="partCurrent" param="Bender Scale" style="left: 2124dp; top: 891dp; width: 170dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 155dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="SmoothMode" class="jucePos txt" data-model="partCurrent" param="Control Smooth Mode" style="left: 2514dp; top: 891dp; width: 170dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 155dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="Category1" class="jucePos txt" data-model="partCurrent" param="Category1" style="left: 2124dp; top: 1045dp; width: 170dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 155dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="Category2" class="jucePos txt" data-model="partCurrent" param="Category2" style="left: 2514dp; top: 1045dp; width: 170dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 155dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
+			</combo>
+			<combo id="MidiIn" class="jucePos txt" style="left: 562dp; top: 721dp; width: 196dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 181dp; height: 50dp; pointer-events: none;">In Device X</combotext>
+			</combo>
+			<combo id="MidiOut" class="jucePos txt" style="left: 562dp; top: 801dp; width: 196dp; height: 50dp; line-height: 50dp;">
+				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 181dp; height: 50dp; pointer-events: none;">Out Device X</combotext>
+			</combo>
+		</img>
+		<img id="pagePatchBrowser" class="jucePos" src="pagePatchBrowser.png" tabgroup="pages" tabpage="4" style="left: 588dp; top: 454dp; width: 2740dp; height: 1525dp;">
+			<div id="container-patchmanager" class="jucePos" style="left: 20dp; top: 72dp; width: 2700dp; height: 1433dp;">
+				<template src="patchmanager"/>
+			</div>
+		</img>
+		<img id="page_multi" class="jucePos" src="pageMulti.png" tabgroup="pages" tabpage="5" style="left: 588dp; top: 454dp; width: 2740dp; height: 1525dp;">
+			<div id="MultiPart0" class="jucePos multiStripe" data-model="part0" style="left: 0dp; top: 0dp; width: 158dp; height: 1525dp;">
+				<knob class="jucePos juceRotary knob2" param="Part Volume" style="left: 3dp; top: 70dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Panorama" style="left: 3dp; top: 274dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Transpose" style="left: 3dp; top: 478dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Detune" style="left: 3dp; top: 682dp; width: 152dp; height: 152dp;"/>
+				<combo class="jucePos txt" param="Part Low Key" style="left: 4dp; top: 941dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part High Key" style="left: 4dp; top: 1035dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Midi Channel" style="left: 4dp; top: 1129dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Output Select" style="left: 4dp; top: 1223dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Note Steal Priority" style="left: 4dp; top: 1317dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<button class="jucePos juceButton simp_button_small" isToggle="1" param="Part Enable" style="left: 55dp; top: 1422dp; width: 48dp; height: 48dp;"/>
+			</div>
+			<div id="MultiPart1" class="jucePos multiStripe" data-model="part1" style="left: 172dp; top: 0dp; width: 158dp; height: 1525dp;">
+				<knob class="jucePos juceRotary knob2" param="Part Volume" style="left: 3dp; top: 70dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Panorama" style="left: 3dp; top: 274dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Transpose" style="left: 3dp; top: 478dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Detune" style="left: 3dp; top: 682dp; width: 152dp; height: 152dp;"/>
+				<combo class="jucePos txt" param="Part Low Key" style="left: 4dp; top: 941dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part High Key" style="left: 4dp; top: 1035dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Midi Channel" style="left: 4dp; top: 1129dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Output Select" style="left: 4dp; top: 1223dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Note Steal Priority" style="left: 4dp; top: 1317dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<button class="jucePos juceButton simp_button_small" isToggle="1" param="Part Enable" style="left: 55dp; top: 1422dp; width: 48dp; height: 48dp;"/>
+			</div>
+			<div id="MultiPart2" class="jucePos multiStripe" data-model="part2" style="left: 344dp; top: 0dp; width: 158dp; height: 1525dp;">
+				<knob class="jucePos juceRotary knob2" param="Part Volume" style="left: 3dp; top: 70dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Panorama" style="left: 3dp; top: 274dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Transpose" style="left: 3dp; top: 478dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Detune" style="left: 3dp; top: 682dp; width: 152dp; height: 152dp;"/>
+				<combo class="jucePos txt" param="Part Low Key" style="left: 4dp; top: 941dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part High Key" style="left: 4dp; top: 1035dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Midi Channel" style="left: 4dp; top: 1129dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Output Select" style="left: 4dp; top: 1223dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Note Steal Priority" style="left: 4dp; top: 1317dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<button class="jucePos juceButton simp_button_small" isToggle="1" param="Part Enable" style="left: 55dp; top: 1422dp; width: 48dp; height: 48dp;"/>
+			</div>
+			<div id="MultiPart3" class="jucePos multiStripe" data-model="part3" style="left: 516dp; top: 0dp; width: 158dp; height: 1525dp;">
+				<knob class="jucePos juceRotary knob2" param="Part Volume" style="left: 3dp; top: 70dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Panorama" style="left: 3dp; top: 274dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Transpose" style="left: 3dp; top: 478dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Detune" style="left: 3dp; top: 682dp; width: 152dp; height: 152dp;"/>
+				<combo class="jucePos txt" param="Part Low Key" style="left: 4dp; top: 941dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part High Key" style="left: 4dp; top: 1035dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Midi Channel" style="left: 4dp; top: 1129dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Output Select" style="left: 4dp; top: 1223dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Note Steal Priority" style="left: 4dp; top: 1317dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<button class="jucePos juceButton simp_button_small" isToggle="1" param="Part Enable" style="left: 55dp; top: 1422dp; width: 48dp; height: 48dp;"/>
+			</div>
+			<div id="MultiPart4" class="jucePos multiStripe" data-model="part4" style="left: 688dp; top: 0dp; width: 158dp; height: 1525dp;">
+				<knob class="jucePos juceRotary knob2" param="Part Volume" style="left: 3dp; top: 70dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Panorama" style="left: 3dp; top: 274dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Transpose" style="left: 3dp; top: 478dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Detune" style="left: 3dp; top: 682dp; width: 152dp; height: 152dp;"/>
+				<combo class="jucePos txt" param="Part Low Key" style="left: 4dp; top: 941dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part High Key" style="left: 4dp; top: 1035dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Midi Channel" style="left: 4dp; top: 1129dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Output Select" style="left: 4dp; top: 1223dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Note Steal Priority" style="left: 4dp; top: 1317dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<button class="jucePos juceButton simp_button_small" isToggle="1" param="Part Enable" style="left: 55dp; top: 1422dp; width: 48dp; height: 48dp;"/>
+			</div>
+			<div id="MultiPart5" class="jucePos multiStripe" data-model="part5" style="left: 860dp; top: 0dp; width: 158dp; height: 1525dp;">
+				<knob class="jucePos juceRotary knob2" param="Part Volume" style="left: 3dp; top: 70dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Panorama" style="left: 3dp; top: 274dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Transpose" style="left: 3dp; top: 478dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Detune" style="left: 3dp; top: 682dp; width: 152dp; height: 152dp;"/>
+				<combo class="jucePos txt" param="Part Low Key" style="left: 4dp; top: 941dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part High Key" style="left: 4dp; top: 1035dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Midi Channel" style="left: 4dp; top: 1129dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Output Select" style="left: 4dp; top: 1223dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Note Steal Priority" style="left: 4dp; top: 1317dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<button class="jucePos juceButton simp_button_small" isToggle="1" param="Part Enable" style="left: 55dp; top: 1422dp; width: 48dp; height: 48dp;"/>
+			</div>
+			<div id="MultiPart6" class="jucePos multiStripe" data-model="part6" style="left: 1032dp; top: 0dp; width: 158dp; height: 1525dp;">
+				<knob class="jucePos juceRotary knob2" param="Part Volume" style="left: 3dp; top: 70dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Panorama" style="left: 3dp; top: 274dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Transpose" style="left: 3dp; top: 478dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Detune" style="left: 3dp; top: 682dp; width: 152dp; height: 152dp;"/>
+				<combo class="jucePos txt" param="Part Low Key" style="left: 4dp; top: 941dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part High Key" style="left: 4dp; top: 1035dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Midi Channel" style="left: 4dp; top: 1129dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Output Select" style="left: 4dp; top: 1223dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Note Steal Priority" style="left: 4dp; top: 1317dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<button class="jucePos juceButton simp_button_small" isToggle="1" param="Part Enable" style="left: 55dp; top: 1422dp; width: 48dp; height: 48dp;"/>
+			</div>
+			<div id="MultiPart7" class="jucePos multiStripe" data-model="part7" style="left: 1204dp; top: 0dp; width: 158dp; height: 1525dp;">
+				<knob class="jucePos juceRotary knob2" param="Part Volume" style="left: 3dp; top: 70dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Panorama" style="left: 3dp; top: 274dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Transpose" style="left: 3dp; top: 478dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Detune" style="left: 3dp; top: 682dp; width: 152dp; height: 152dp;"/>
+				<combo class="jucePos txt" param="Part Low Key" style="left: 4dp; top: 941dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part High Key" style="left: 4dp; top: 1035dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Midi Channel" style="left: 4dp; top: 1129dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Output Select" style="left: 4dp; top: 1223dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Note Steal Priority" style="left: 4dp; top: 1317dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<button class="jucePos juceButton simp_button_small" isToggle="1" param="Part Enable" style="left: 55dp; top: 1422dp; width: 48dp; height: 48dp;"/>
+			</div>
+			<div id="MultiPart8" class="jucePos multiStripe" data-model="part8" style="left: 1376dp; top: 0dp; width: 158dp; height: 1525dp;">
+				<knob class="jucePos juceRotary knob2" param="Part Volume" style="left: 3dp; top: 70dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Panorama" style="left: 3dp; top: 274dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Transpose" style="left: 3dp; top: 478dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Detune" style="left: 3dp; top: 682dp; width: 152dp; height: 152dp;"/>
+				<combo class="jucePos txt" param="Part Low Key" style="left: 4dp; top: 941dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part High Key" style="left: 4dp; top: 1035dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Midi Channel" style="left: 4dp; top: 1129dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Output Select" style="left: 4dp; top: 1223dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Note Steal Priority" style="left: 4dp; top: 1317dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<button class="jucePos juceButton simp_button_small" isToggle="1" param="Part Enable" style="left: 55dp; top: 1422dp; width: 48dp; height: 48dp;"/>
+			</div>
+			<div id="MultiPart9" class="jucePos multiStripe" data-model="part9" style="left: 1548dp; top: 0dp; width: 158dp; height: 1525dp;">
+				<knob class="jucePos juceRotary knob2" param="Part Volume" style="left: 3dp; top: 70dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Panorama" style="left: 3dp; top: 274dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Transpose" style="left: 3dp; top: 478dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Detune" style="left: 3dp; top: 682dp; width: 152dp; height: 152dp;"/>
+				<combo class="jucePos txt" param="Part Low Key" style="left: 4dp; top: 941dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part High Key" style="left: 4dp; top: 1035dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Midi Channel" style="left: 4dp; top: 1129dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Output Select" style="left: 4dp; top: 1223dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Note Steal Priority" style="left: 4dp; top: 1317dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<button class="jucePos juceButton simp_button_small" isToggle="1" param="Part Enable" style="left: 55dp; top: 1422dp; width: 48dp; height: 48dp;"/>
+			</div>
+			<div id="MultiPart10" class="jucePos multiStripe" data-model="part10" style="left: 1720dp; top: 0dp; width: 158dp; height: 1525dp;">
+				<knob class="jucePos juceRotary knob2" param="Part Volume" style="left: 3dp; top: 70dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Panorama" style="left: 3dp; top: 274dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Transpose" style="left: 3dp; top: 478dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Detune" style="left: 3dp; top: 682dp; width: 152dp; height: 152dp;"/>
+				<combo class="jucePos txt" param="Part Low Key" style="left: 4dp; top: 941dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part High Key" style="left: 4dp; top: 1035dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Midi Channel" style="left: 4dp; top: 1129dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Output Select" style="left: 4dp; top: 1223dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Note Steal Priority" style="left: 4dp; top: 1317dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<button class="jucePos juceButton simp_button_small" isToggle="1" param="Part Enable" style="left: 55dp; top: 1422dp; width: 48dp; height: 48dp;"/>
+			</div>
+			<div id="MultiPart11" class="jucePos multiStripe" data-model="part11" style="left: 1892dp; top: 0dp; width: 158dp; height: 1525dp;">
+				<knob class="jucePos juceRotary knob2" param="Part Volume" style="left: 3dp; top: 70dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Panorama" style="left: 3dp; top: 274dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Transpose" style="left: 3dp; top: 478dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Detune" style="left: 3dp; top: 682dp; width: 152dp; height: 152dp;"/>
+				<combo class="jucePos txt" param="Part Low Key" style="left: 4dp; top: 941dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part High Key" style="left: 4dp; top: 1035dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Midi Channel" style="left: 4dp; top: 1129dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Output Select" style="left: 4dp; top: 1223dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Note Steal Priority" style="left: 4dp; top: 1317dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<button class="jucePos juceButton simp_button_small" isToggle="1" param="Part Enable" style="left: 55dp; top: 1422dp; width: 48dp; height: 48dp;"/>
+			</div>
+			<div id="MultiPart12" class="jucePos multiStripe" data-model="part12" style="left: 2064dp; top: 0dp; width: 158dp; height: 1525dp;">
+				<knob class="jucePos juceRotary knob2" param="Part Volume" style="left: 3dp; top: 70dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Panorama" style="left: 3dp; top: 274dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Transpose" style="left: 3dp; top: 478dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Detune" style="left: 3dp; top: 682dp; width: 152dp; height: 152dp;"/>
+				<combo class="jucePos txt" param="Part Low Key" style="left: 4dp; top: 941dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part High Key" style="left: 4dp; top: 1035dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Midi Channel" style="left: 4dp; top: 1129dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Output Select" style="left: 4dp; top: 1223dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Note Steal Priority" style="left: 4dp; top: 1317dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<button class="jucePos juceButton simp_button_small" isToggle="1" param="Part Enable" style="left: 55dp; top: 1422dp; width: 48dp; height: 48dp;"/>
+			</div>
+			<div id="MultiPart13" class="jucePos multiStripe" data-model="part13" style="left: 2236dp; top: 0dp; width: 158dp; height: 1525dp;">
+				<knob class="jucePos juceRotary knob2" param="Part Volume" style="left: 3dp; top: 70dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Panorama" style="left: 3dp; top: 274dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Transpose" style="left: 3dp; top: 478dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Detune" style="left: 3dp; top: 682dp; width: 152dp; height: 152dp;"/>
+				<combo class="jucePos txt" param="Part Low Key" style="left: 4dp; top: 941dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part High Key" style="left: 4dp; top: 1035dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Midi Channel" style="left: 4dp; top: 1129dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Output Select" style="left: 4dp; top: 1223dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Note Steal Priority" style="left: 4dp; top: 1317dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<button class="jucePos juceButton simp_button_small" isToggle="1" param="Part Enable" style="left: 55dp; top: 1422dp; width: 48dp; height: 48dp;"/>
+			</div>
+			<div id="MultiPart14" class="jucePos multiStripe" data-model="part14" style="left: 2408dp; top: 0dp; width: 158dp; height: 1525dp;">
+				<knob class="jucePos juceRotary knob2" param="Part Volume" style="left: 3dp; top: 70dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Panorama" style="left: 3dp; top: 274dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Transpose" style="left: 3dp; top: 478dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Detune" style="left: 3dp; top: 682dp; width: 152dp; height: 152dp;"/>
+				<combo class="jucePos txt" param="Part Low Key" style="left: 4dp; top: 941dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part High Key" style="left: 4dp; top: 1035dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Midi Channel" style="left: 4dp; top: 1129dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Output Select" style="left: 4dp; top: 1223dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Note Steal Priority" style="left: 4dp; top: 1317dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<button class="jucePos juceButton simp_button_small" isToggle="1" param="Part Enable" style="left: 55dp; top: 1422dp; width: 48dp; height: 48dp;"/>
+			</div>
+			<div id="MultiPart15" class="jucePos multiStripe" data-model="part15" style="left: 2580dp; top: 0dp; width: 158dp; height: 1525dp;">
+				<knob class="jucePos juceRotary knob2" param="Part Volume" style="left: 3dp; top: 70dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Panorama" style="left: 3dp; top: 274dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Transpose" style="left: 3dp; top: 478dp; width: 152dp; height: 152dp;"/>
+				<knob class="jucePos juceRotary knob2" param="Part Detune" style="left: 3dp; top: 682dp; width: 152dp; height: 152dp;"/>
+				<combo class="jucePos txt" param="Part Low Key" style="left: 4dp; top: 941dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part High Key" style="left: 4dp; top: 1035dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Midi Channel" style="left: 4dp; top: 1129dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Part Output Select" style="left: 4dp; top: 1223dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<combo class="jucePos txt" param="Note Steal Priority" style="left: 4dp; top: 1317dp; width: 150dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 0dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none; text-align: center;">-</combotext></combo>
+				<button class="jucePos juceButton simp_button_small" isToggle="1" param="Part Enable" style="left: 55dp; top: 1422dp; width: 48dp; height: 48dp;"/>
+			</div>
+		</img>
+	</body>
+</rml>
