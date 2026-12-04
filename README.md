@@ -83,6 +83,7 @@ or
 |---|---|---|
 | Xenia | v0.3.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/xenia/v0.3.0) |
 | Vavra | v0.1.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/vavra/v0.1.0) |
-| Osirus | v0.1.0 | In progress |
+| Osirus | v0.1.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/osirus/v0.1.0) |
+| Nodal Red | | In progress |
 
   
