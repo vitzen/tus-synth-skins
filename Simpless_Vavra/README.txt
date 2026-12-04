@@ -46,8 +46,7 @@ License text: OFL-Gabarito.txt
 INSPIRATION
 While designing this skin I was inspired by the work of other skin
 developers:
-1) Tatsu Ishikawa - tatsuishikawa.co.uk
-2) xtB Orange skin design
+Vavra default skin
 
 MODIFICATIONS
 You are welcome to modify this skin for your own use and to share your
