@@ -48,6 +48,8 @@ The skin changes the look of the interface, but keeps all functionality intact.
 <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/vavra/screenshots/04.png?raw=true" alt="04.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/vavra/screenshots/05.png?raw=true" alt="05.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/vavra/screenshots/06.png?raw=true" alt="06.png" width="220" />
 
 
+---
+
 <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/osirus/screenshots/01.png?raw=true" alt="01.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/osirus/screenshots/02.png?raw=true" alt="02.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/osirus/screenshots/03.png?raw=true" alt="03.png" width="220" />
 
 <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/osirus/screenshots/04.png?raw=true" alt="04.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/osirus/screenshots/05.png?raw=true" alt="05.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/osirus/screenshots/06.png?raw=true" alt="06.png" width="220" />
