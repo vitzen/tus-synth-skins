@@ -24,6 +24,7 @@
 		<button id="btPresetNext" class="jucePos juceButton simp_button_red_plus" isToggle="0" style="left: 2973.5dp; top: 274dp; width: 128dp; height: 128dp;"/>
 		<button id="btPagePatchBrowser" class="jucePos juceButton btBrowser" isToggle="1" tabbutton="1" tabgroup="Root" style="left: 2446dp; top: 52dp; width: 128dp; height: 128dp;"/>
 		<button id="btSave" class="jucePos juceButton buttonLEDclick" isToggle="0" style="left: 2446dp; top: 238dp; width: 128dp; height: 128dp;"/>
+		<a id="linkVitzen" class="jucePos" href="https://github.com/vitzen" style="left: 2600dp; top: 30dp; width: 460dp; height: 236dp;"></a>
 		<div id="lcdArea" class="jucePos" lcdBackgroundColor="1c120c" lcdTextColor="f5cd92" style="left: 1289dp; top: 180dp; width: 862dp; height: 108dp;"/>
 		<div id="lcdLineA" class="jucePos juceLabel simp_lcd" style="left: 1405dp; top: 170dp; width: 630dp; height: 64dp; line-height: 64dp;">01234567890123456789</div>
 		<div id="lcdLineB" class="jucePos juceLabel simp_lcd" style="left: 1405dp; top: 234dp; width: 630dp; height: 64dp; line-height: 64dp;">01234567890123456789</div>
@@ -196,9 +197,9 @@
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">F1 Type: {{ F1Type_text }}</div>
 			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="F1Type" style="left: 193.04dp; top: 109dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">F1 Type: {{ F1Type_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="F1Cutoff" style="left: 63.04dp; top: 297dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="F1Cutoff" style="left: 93.04dp; top: 297dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">F1 Cutoff: {{ F1Cutoff_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="F1Resonance" style="left: 263.04dp; top: 297dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="F1Resonance" style="left: 293.04dp; top: 297dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">F1 Resonance: {{ F1Resonance_text }}</div>
 			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="F1EnvMod" style="left: 616.444dp; top: 297dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">F1 Env Mod: {{ F1EnvMod_text }}</div>
@@ -236,9 +237,9 @@
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">F2 Type: {{ F2Type_text }}</div>
 			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="F2Type" style="left: 193.04dp; top: 1135dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">F2 Type: {{ F2Type_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="F2Cutoff" style="left: 63.04dp; top: 1323dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="F2Cutoff" style="left: 93.04dp; top: 1323dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">F2 Cutoff: {{ F2Cutoff_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="F2Resonance" style="left: 263.04dp; top: 1323dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="F2Resonance" style="left: 293.04dp; top: 1323dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">F2 Resonance: {{ F2Resonance_text }}</div>
 			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="F2EnvMod" style="left: 616.444dp; top: 1323dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">F2 Env Mod: {{ F2EnvMod_text }}</div>
@@ -268,78 +269,78 @@
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="FilterEnvMode" style="left: 1990.73dp; top: 86.5dp; width: 250dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 235dp; height: 50dp; pointer-events: none;">ADSR</combotext>
 			</combo>
-			<button id="buttonH" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="FilterEnvTriggerMode" style="left: 2400dp; top: 79.5dp; width: 64dp; height: 64dp;"/>
+			<button id="buttonH" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="FilterEnvTriggerMode" style="left: 2386dp; top: 79.5dp; width: 64dp; height: 64dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Filter Env Trigger Mode: {{ FilterEnvTriggerMode_value ? 'On' : 'Off' }}</div>
-			<button id="led" class="jucePos juceButton led" data-model="partCurrent" isToggle="1" param="FilterEnvTriggerMode" style="left: 2416dp; top: 95.5dp; width: 32dp; height: 32dp;"/>
+			<button id="led" class="jucePos juceButton led" data-model="partCurrent" isToggle="1" param="FilterEnvTriggerMode" style="left: 2402dp; top: 95.5dp; width: 32dp; height: 32dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Filter Env Trigger Mode: {{ FilterEnvTriggerMode_value ? 'On' : 'Off' }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="FilterEnvAttack" style="left: 1794.7dp; top: 158.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="FilterEnvAttack" style="left: 1794.7dp; top: 168.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Filter Env Attack: {{ FilterEnvAttack_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="FilterEnvDecay" style="left: 1977.3dp; top: 158.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="FilterEnvDecay" style="left: 1977.3dp; top: 168.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Filter Env Decay: {{ FilterEnvDecay_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="FilterEnvSustain" style="left: 2159.9dp; top: 158.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="FilterEnvSustain" style="left: 2159.9dp; top: 168.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Filter Env Sustain: {{ FilterEnvSustain_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="FilterEnvDecay2" style="left: 2342.5dp; top: 158.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="FilterEnvDecay2" style="left: 2342.5dp; top: 168.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Filter Env Decay2: {{ FilterEnvDecay2_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="FilterEnvSustain2" style="left: 2525.1dp; top: 158.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="FilterEnvSustain2" style="left: 2525.1dp; top: 168.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Filter Env Sustain2: {{ FilterEnvSustain2_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="FilterEnvRelease" style="left: 2707.7dp; top: 158.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="FilterEnvRelease" style="left: 2707.7dp; top: 168.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Filter Env Release: {{ FilterEnvRelease_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="AmpEnvMode" style="left: 1990.73dp; top: 471.5dp; width: 250dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 235dp; height: 50dp; pointer-events: none;">ADSR</combotext>
 			</combo>
-			<button id="buttonH" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="AmpEnvTriggerMode" style="left: 2400dp; top: 464.5dp; width: 64dp; height: 64dp;"/>
+			<button id="buttonH" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="AmpEnvTriggerMode" style="left: 2386dp; top: 464.5dp; width: 64dp; height: 64dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Amp Env Trigger Mode: {{ AmpEnvTriggerMode_value ? 'On' : 'Off' }}</div>
-			<button id="led" class="jucePos juceButton led" data-model="partCurrent" isToggle="1" param="AmpEnvTriggerMode" style="left: 2416dp; top: 480.5dp; width: 32dp; height: 32dp;"/>
+			<button id="led" class="jucePos juceButton led" data-model="partCurrent" isToggle="1" param="AmpEnvTriggerMode" style="left: 2402dp; top: 480.5dp; width: 32dp; height: 32dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Amp Env Trigger Mode: {{ AmpEnvTriggerMode_value ? 'On' : 'Off' }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="AmpEnvAttack" style="left: 1794.7dp; top: 543.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="AmpEnvAttack" style="left: 1794.7dp; top: 553.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Amp Env Attack: {{ AmpEnvAttack_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="AmpEnvDecay" style="left: 1977.3dp; top: 543.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="AmpEnvDecay" style="left: 1977.3dp; top: 553.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Amp Env Decay: {{ AmpEnvDecay_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="AmpEnvSustain" style="left: 2159.9dp; top: 543.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="AmpEnvSustain" style="left: 2159.9dp; top: 553.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Amp Env Sustain: {{ AmpEnvSustain_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="AmpEnvDecay2" style="left: 2342.5dp; top: 543.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="AmpEnvDecay2" style="left: 2342.5dp; top: 553.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Amp Env Decay2: {{ AmpEnvDecay2_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="AmpEnvSustain2" style="left: 2525.1dp; top: 543.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="AmpEnvSustain2" style="left: 2525.1dp; top: 553.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Amp Env Sustain2: {{ AmpEnvSustain2_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="AmpEnvRelease" style="left: 2707.7dp; top: 543.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="AmpEnvRelease" style="left: 2707.7dp; top: 553.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Amp Env Release: {{ AmpEnvRelease_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Env3Mode" style="left: 1990.73dp; top: 856.5dp; width: 250dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 235dp; height: 50dp; pointer-events: none;">ADSR</combotext>
 			</combo>
-			<button id="buttonH" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Env3TriggerMode" style="left: 2400dp; top: 849.5dp; width: 64dp; height: 64dp;"/>
+			<button id="buttonH" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Env3TriggerMode" style="left: 2386dp; top: 849.5dp; width: 64dp; height: 64dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Env3 Trigger Mode: {{ Env3TriggerMode_value ? 'On' : 'Off' }}</div>
-			<button id="led" class="jucePos juceButton led" data-model="partCurrent" isToggle="1" param="Env3TriggerMode" style="left: 2416dp; top: 865.5dp; width: 32dp; height: 32dp;"/>
+			<button id="led" class="jucePos juceButton led" data-model="partCurrent" isToggle="1" param="Env3TriggerMode" style="left: 2402dp; top: 865.5dp; width: 32dp; height: 32dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Env3 Trigger Mode: {{ Env3TriggerMode_value ? 'On' : 'Off' }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env3Attack" style="left: 1794.7dp; top: 928.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env3Attack" style="left: 1794.7dp; top: 938.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Env3 Attack: {{ Env3Attack_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env3Decay" style="left: 1977.3dp; top: 928.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env3Decay" style="left: 1977.3dp; top: 938.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Env3 Decay: {{ Env3Decay_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env3Sustain" style="left: 2159.9dp; top: 928.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env3Sustain" style="left: 2159.9dp; top: 938.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Env3 Sustain: {{ Env3Sustain_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env3Decay2" style="left: 2342.5dp; top: 928.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env3Decay2" style="left: 2342.5dp; top: 938.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Env3 Decay2: {{ Env3Decay2_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env3Sustain2" style="left: 2525.1dp; top: 928.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env3Sustain2" style="left: 2525.1dp; top: 938.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Env3 Sustain2: {{ Env3Sustain2_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env3Release" style="left: 2707.7dp; top: 928.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env3Release" style="left: 2707.7dp; top: 938.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Env3 Release: {{ Env3Release_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Env4Mode" style="left: 1990.73dp; top: 1241.5dp; width: 250dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 235dp; height: 50dp; pointer-events: none;">ADSR</combotext>
 			</combo>
-			<button id="buttonH" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Env4TriggerMode" style="left: 2400dp; top: 1234.5dp; width: 64dp; height: 64dp;"/>
+			<button id="buttonH" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Env4TriggerMode" style="left: 2386dp; top: 1234.5dp; width: 64dp; height: 64dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Env4 Trigger Mode: {{ Env4TriggerMode_value ? 'On' : 'Off' }}</div>
-			<button id="led" class="jucePos juceButton led" data-model="partCurrent" isToggle="1" param="Env4TriggerMode" style="left: 2416dp; top: 1250.5dp; width: 32dp; height: 32dp;"/>
+			<button id="led" class="jucePos juceButton led" data-model="partCurrent" isToggle="1" param="Env4TriggerMode" style="left: 2402dp; top: 1250.5dp; width: 32dp; height: 32dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Env4 Trigger Mode: {{ Env4TriggerMode_value ? 'On' : 'Off' }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env4Attack" style="left: 1794.7dp; top: 1313.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env4Attack" style="left: 1794.7dp; top: 1322.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Env4 Attack: {{ Env4Attack_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env4Decay" style="left: 1977.3dp; top: 1313.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env4Decay" style="left: 1977.3dp; top: 1322.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Env4 Decay: {{ Env4Decay_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env4Sustain" style="left: 2159.9dp; top: 1313.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env4Sustain" style="left: 2159.9dp; top: 1322.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Env4 Sustain: {{ Env4Sustain_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env4Decay2" style="left: 2342.5dp; top: 1313.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env4Decay2" style="left: 2342.5dp; top: 1322.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Env4 Decay2: {{ Env4Decay2_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env4Sustain2" style="left: 2525.1dp; top: 1313.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env4Sustain2" style="left: 2525.1dp; top: 1322.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Env4 Sustain2: {{ Env4Sustain2_text }}</div>
-			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env4Release" style="left: 2707.7dp; top: 1313.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Env4Release" style="left: 2707.7dp; top: 1322.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Env4 Release: {{ Env4Release_text }}</div>
 		</img>
 		<img id="pageLfo" class="jucePos" src="pageLfo.png" tabgroup="Root" tabpage="4" style="left: 428dp; top: 454dp; width: 2900dp; height: 1525dp;">
@@ -412,7 +413,7 @@
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot1FSource" style="left: 1263.67dp; top: 101.3dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot1FAmount" style="left: 1469.75dp; top: 49.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot1FAmount" style="left: 1483.75dp; top: 49.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Slot1 FAmount: {{ Slot1FAmount_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot1FDestination" style="left: 1759.83dp; top: 101.3dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
@@ -420,7 +421,7 @@
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot2FSource" style="left: 1263.67dp; top: 230.8dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot2FAmount" style="left: 1469.75dp; top: 179.3dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot2FAmount" style="left: 1483.75dp; top: 179.3dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Slot2 FAmount: {{ Slot2FAmount_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot2FDestination" style="left: 1759.83dp; top: 230.8dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
@@ -428,7 +429,7 @@
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot3FSource" style="left: 1263.67dp; top: 360.3dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot3FAmount" style="left: 1469.75dp; top: 308.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot3FAmount" style="left: 1483.75dp; top: 308.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Slot3 FAmount: {{ Slot3FAmount_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot3FDestination" style="left: 1759.83dp; top: 360.3dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
@@ -436,7 +437,7 @@
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot4FSource" style="left: 1263.67dp; top: 489.8dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot4FAmount" style="left: 1469.75dp; top: 438.3dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot4FAmount" style="left: 1483.75dp; top: 438.3dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Slot4 FAmount: {{ Slot4FAmount_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot4FDestination" style="left: 1759.83dp; top: 489.8dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
@@ -444,7 +445,7 @@
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot5FSource" style="left: 1263.67dp; top: 619.3dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot5FAmount" style="left: 1469.75dp; top: 567.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot5FAmount" style="left: 1483.75dp; top: 567.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Slot5 FAmount: {{ Slot5FAmount_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot5FDestination" style="left: 1759.83dp; top: 619.3dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
@@ -452,7 +453,7 @@
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot6FSource" style="left: 1263.67dp; top: 748.8dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot6FAmount" style="left: 1469.75dp; top: 697.3dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot6FAmount" style="left: 1483.75dp; top: 697.3dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Slot6 FAmount: {{ Slot6FAmount_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot6FDestination" style="left: 1759.83dp; top: 748.8dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
@@ -460,7 +461,7 @@
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot7FSource" style="left: 1263.67dp; top: 878.3dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot7FAmount" style="left: 1469.75dp; top: 826.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot7FAmount" style="left: 1483.75dp; top: 826.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Slot7 FAmount: {{ Slot7FAmount_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot7FDestination" style="left: 1759.83dp; top: 878.3dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
@@ -468,7 +469,7 @@
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot8FSource" style="left: 1263.67dp; top: 1007.8dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot8FAmount" style="left: 1469.75dp; top: 956.3dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot8FAmount" style="left: 1483.75dp; top: 956.3dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Slot8 FAmount: {{ Slot8FAmount_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot8FDestination" style="left: 1759.83dp; top: 1007.8dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
@@ -498,7 +499,7 @@
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot1SSource" style="left: 2174.83dp; top: 101.3dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot1SAmount" style="left: 2380.92dp; top: 49.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot1SAmount" style="left: 2393.92dp; top: 49.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Slot1 SAmount: {{ Slot1SAmount_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot1SDestination" style="left: 2671dp; top: 101.3dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
@@ -506,7 +507,7 @@
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot2SSource" style="left: 2174.83dp; top: 230.8dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot2SAmount" style="left: 2380.92dp; top: 179.3dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot2SAmount" style="left: 2393.92dp; top: 179.3dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Slot2 SAmount: {{ Slot2SAmount_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot2SDestination" style="left: 2671dp; top: 230.8dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
@@ -514,7 +515,7 @@
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot3SSource" style="left: 2174.83dp; top: 360.3dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot3SAmount" style="left: 2380.92dp; top: 308.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot3SAmount" style="left: 2393.92dp; top: 308.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Slot3 SAmount: {{ Slot3SAmount_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot3SDestination" style="left: 2671dp; top: 360.3dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
@@ -522,7 +523,7 @@
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot4SSource" style="left: 2174.83dp; top: 489.8dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot4SAmount" style="left: 2380.92dp; top: 438.3dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot4SAmount" style="left: 2393.92dp; top: 438.3dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Slot4 SAmount: {{ Slot4SAmount_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot4SDestination" style="left: 2671dp; top: 489.8dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
@@ -530,7 +531,7 @@
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot5SSource" style="left: 2174.83dp; top: 619.3dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot5SAmount" style="left: 2380.92dp; top: 567.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot5SAmount" style="left: 2393.92dp; top: 567.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Slot5 SAmount: {{ Slot5SAmount_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot5SDestination" style="left: 2671dp; top: 619.3dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
@@ -538,7 +539,7 @@
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot6SSource" style="left: 2174.83dp; top: 748.8dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot6SAmount" style="left: 2380.92dp; top: 697.3dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot6SAmount" style="left: 2393.92dp; top: 697.3dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Slot6 SAmount: {{ Slot6SAmount_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot6SDestination" style="left: 2671dp; top: 748.8dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
@@ -546,7 +547,7 @@
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot7SSource" style="left: 2174.83dp; top: 878.3dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot7SAmount" style="left: 2380.92dp; top: 826.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot7SAmount" style="left: 2393.92dp; top: 826.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Slot7 SAmount: {{ Slot7SAmount_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot7SDestination" style="left: 2671dp; top: 878.3dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
@@ -554,7 +555,7 @@
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot8SSource" style="left: 2174.83dp; top: 1007.8dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot8SAmount" style="left: 2380.92dp; top: 956.3dp; width: 152dp; height: 152dp;"/>
+			<knob id="knob" class="jucePos juceRotary knob2" data-model="partCurrent" param="Slot8SAmount" style="left: 2393.92dp; top: 956.3dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Slot8 SAmount: {{ Slot8SAmount_text }}</div>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Slot8SDestination" style="left: 2671dp; top: 1007.8dp; width: 204dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 189dp; height: 50dp; pointer-events: none;">Osc 1 Pitch</combotext>
@@ -583,7 +584,12 @@
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Mod4 Constant: {{ Mod4Constant_text }}</div>
 		</img>
 		<img id="pageFx" class="jucePos" src="pageFx.png" tabgroup="Root" tabpage="5" style="left: 428dp; top: 454dp; width: 2900dp; height: 1525dp;">
-			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="FX1Type" style="left: 31dp; top: 137dp; width: 268dp; height: 50dp; line-height: 50dp;">
+			<div id="fxVocoderType1" class="jucePos" data-class-juceConditionDisabled="!(FX1Type_value == 6)" data-model="partCurrent" style="left: 12dp; top: 66dp; width: 308dp; height: 134dp; decorator: image(fx1VocoderType.png scale-none left top);">
+				<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="FX1Type" style="left: 19dp; top: 36dp; width: 268dp; height: 50dp; line-height: 50dp;">
+					<combotext class="jucePos" style="left: 15dp; top: 1dp; width: 253dp; height: 40dp; pointer-events: none;">Osc 1 Pitch</combotext>
+				</combo>
+			</div>
+			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" data-class-juceConditionDisabled="(FX1Type_value == 6)" param="FX1Type" style="left: 31dp; top: 137dp; width: 268dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 1dp; width: 253dp; height: 40dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
 			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="FX1Mix" style="left: 90.12dp; top: 223dp; width: 152dp; height: 152dp;"/>
@@ -656,37 +662,42 @@
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Five FX1 Ring Mod Level: {{ FiveFX1RingModLevel_text }}</div>
 			</div>
 			<div id="fxVocoder" class="jucePos" data-class-juceConditionDisabled="!(FX1Type_value == 6)" data-model="partCurrent" style="left: 338dp; top: 55dp; width: 1094.5dp; height: 498.38dp; decorator: image(fx1Vocoder.png scale-none left top);">
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderBands" style="left: 339.5dp; top: 167.19dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderBands" style="left: 321.5dp; top: 167.19dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Fx1 Vocoder Bands: {{ Fx1VocoderBands_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderAnalysisFreqLow" style="left: 448.5dp; top: -4dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderAnalysisFreqLow" style="left: 432.5dp; top: -4dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Fx1 Vocoder Analysis Freq Low: {{ Fx1VocoderAnalysisFreqLow_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderAnalysisFreqHigh" style="left: 598.5dp; top: -4dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderAnalysisFreqHigh" style="left: 602.5dp; top: -4dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Fx1 Vocoder Analysis Freq High: {{ Fx1VocoderAnalysisFreqHigh_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderOffsetS" style="left: 796dp; top: -4dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderOffsetS" style="left: 772dp; top: -4dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Fx1 Vocoder Offset S: {{ Fx1VocoderOffsetS_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderOffsetHi" style="left: 938.78dp; top: -4dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderOffsetHi" style="left: 941.78dp; top: -4dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Fx1 Vocoder Offset Hi: {{ Fx1VocoderOffsetHi_text }}</div>
 				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderBandwidth" style="left: -1dp; top: 303.7dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Fx1 Vocoder Bandwidth: {{ Fx1VocoderBandwidth_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderResonance" style="left: 149dp; top: 303.703dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderResonance" style="left: 169dp; top: 303.703dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Fx1 Vocoder Resonance: {{ Fx1VocoderResonance_text }}</div>
 				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderAttack" style="left: -1dp; top: 114dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Fx1 Vocoder Attack: {{ Fx1VocoderAttack_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderDecay" style="left: 149dp; top: 114dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderDecay" style="left: 169dp; top: 114dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Fx1 Vocoder Decay: {{ Fx1VocoderDecay_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderEQLevelLow" style="left: 450.187dp; top: 304.6dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderEQLevelLow" style="left: 432.187dp; top: 304.6dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Fx1 Vocoder EQLevel Low: {{ Fx1VocoderEQLevelLow_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderEQBandMid" style="left: 602.562dp; top: 304.6dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderEQBandMid" style="left: 601.562dp; top: 304.6dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Fx1 Vocoder EQBand Mid: {{ Fx1VocoderEQBandMid_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderEQLevelMid" style="left: 754.937dp; top: 304.6dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderEQLevelMid" style="left: 771.937dp; top: 304.6dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Fx1 Vocoder EQLevel Mid: {{ Fx1VocoderEQLevelMid_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderEQLevelHigh" style="left: 907.312dp; top: 304.6dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderEQLevelHigh" style="left: 942.312dp; top: 304.6dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Fx1 Vocoder EQLevel High: {{ Fx1VocoderEQLevelHigh_text }}</div>
-				<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Fx1VocoderAnalysisSignal" style="left: 17dp; top: 65dp; width: 298dp; height: 50dp; line-height: 50dp;">
+				<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Fx1VocoderAnalysisSignal" style="left: 17dp; top: 47dp; width: 298dp; height: 50dp; line-height: 50dp;">
 					<combotext class="jucePos" style="left: 15dp; top: 1dp; width: 283dp; height: 40dp; pointer-events: none;">Osc 1 Pitch</combotext>
 				</combo>
 			</div>
-			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="FX2Type" style="left: 1493.5dp; top: 137dp; width: 268dp; height: 50dp; line-height: 50dp;">
+			<div id="fxVocoderType2" class="jucePos" data-class-juceConditionDisabled="!(FX2Type_value == 6)" data-model="partCurrent" style="left: 1474dp; top: 66dp; width: 308dp; height: 134dp; decorator: image(fx2VocoderType.png scale-none left top);">
+				<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="FX2Type" style="left: 19.5dp; top: 36dp; width: 268dp; height: 50dp; line-height: 50dp;">
+					<combotext class="jucePos" style="left: 15dp; top: 1dp; width: 253dp; height: 40dp; pointer-events: none;">Osc 1 Pitch</combotext>
+				</combo>
+			</div>
+			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" data-class-juceConditionDisabled="(FX2Type_value == 6)" param="FX2Type" style="left: 1493.5dp; top: 137dp; width: 268dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 1dp; width: 253dp; height: 40dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
 			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="FX2Mix" style="left: 1552.62dp; top: 223dp; width: 152dp; height: 152dp;"/>
@@ -759,33 +770,33 @@
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Five FX2 Ring Mod Level: {{ FiveFX2RingModLevel_text }}</div>
 			</div>
 			<div id="fxVocoder" class="jucePos" data-class-juceConditionDisabled="!(FX2Type_value == 6)" data-model="partCurrent" style="left: 1800.5dp; top: 55dp; width: 1094.5dp; height: 498.38dp; decorator: image(fx1Vocoder.png scale-none left top);">
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderBands" style="left: 339.5dp; top: 167.19dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderBands" style="left: 321.5dp; top: 167.19dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx2 Vocoder Bands: {{ Fx2VocoderBands_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderAnalysisFreqLow" style="left: 448.5dp; top: -4dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderAnalysisFreqLow" style="left: 432.5dp; top: -4dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx2 Vocoder Analysis Freq Low: {{ Fx2VocoderAnalysisFreqLow_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderAnalysisFreqHigh" style="left: 598.5dp; top: -4dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderAnalysisFreqHigh" style="left: 602.5dp; top: -4dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx2 Vocoder Analysis Freq High: {{ Fx2VocoderAnalysisFreqHigh_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderOffsetS" style="left: 796dp; top: -4dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderOffsetS" style="left: 772dp; top: -4dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx2 Vocoder Offset S: {{ Fx2VocoderOffsetS_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderOffsetHi" style="left: 938.78dp; top: -4dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderOffsetHi" style="left: 941.78dp; top: -4dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx2 Vocoder Offset Hi: {{ Fx2VocoderOffsetHi_text }}</div>
 				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderBandwidth" style="left: -1dp; top: 303.7dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx2 Vocoder Bandwidth: {{ Fx2VocoderBandwidth_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderResonance" style="left: 149dp; top: 303.703dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderResonance" style="left: 169dp; top: 303.703dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx2 Vocoder Resonance: {{ Fx2VocoderResonance_text }}</div>
 				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderAttack" style="left: -1dp; top: 114dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx2 Vocoder Attack: {{ Fx2VocoderAttack_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderDecay" style="left: 149dp; top: 114dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderDecay" style="left: 169dp; top: 114dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx2 Vocoder Decay: {{ Fx2VocoderDecay_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderEQLevelLow" style="left: 450.187dp; top: 304.6dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderEQLevelLow" style="left: 432.187dp; top: 304.6dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx2 Vocoder EQLevel Low: {{ Fx2VocoderEQLevelLow_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderEQBandMid" style="left: 602.562dp; top: 304.6dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderEQBandMid" style="left: 601.562dp; top: 304.6dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx2 Vocoder EQBand Mid: {{ Fx2VocoderEQBandMid_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderEQLevelMid" style="left: 754.937dp; top: 304.6dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderEQLevelMid" style="left: 771.937dp; top: 304.6dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx2 Vocoder EQLevel Mid: {{ Fx2VocoderEQLevelMid_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderEQLevelHigh" style="left: 907.312dp; top: 304.6dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderEQLevelHigh" style="left: 942.312dp; top: 304.6dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx2 Vocoder EQLevel High: {{ Fx2VocoderEQLevelHigh_text }}</div>
-				<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Fx2VocoderAnalysisSignal" style="left: 17dp; top: 65dp; width: 298dp; height: 50dp; line-height: 50dp;">
+				<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="Fx2VocoderAnalysisSignal" style="left: 17dp; top: 47dp; width: 298dp; height: 50dp; line-height: 50dp;">
 					<combotext class="jucePos" style="left: 15dp; top: 1dp; width: 283dp; height: 40dp; pointer-events: none;">Osc 1 Pitch</combotext>
 				</combo>
 			</div>
@@ -825,11 +836,11 @@
 			</div>
 			<div id="fx251Delay" class="jucePos" data-class-juceConditionDisabled="!((FX2Type_value >= 9 && FX2Type_value <= 10))" data-model="partCurrent" style="left: 1800.5dp; top: 55dp; width: 1094.5dp; height: 498.38dp; decorator: image(fx251Delay.png scale-none left top);">
 				<img id="delay" class="jucePos" data-class-juceConditionDisabled="!(FX2Type_value == 9)" data-model="partCurrent" src="fx2DelayNotClocked.png" style="left: 3.17871dp; top: 12.0951dp; width: 150dp; height: 225dp;">
-					<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx251DelayDelay" style="left: -1dp; top: 48.6dp; width: 152dp; height: 152dp;"/>
+					<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx251DelayDelay" style="left: -1dp; top: 36.505dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1061.68dp; top: -351.095dp;">Fx251 Delay Delay: {{ Fx251DelayDelay_text }}</div>
 				</img>
 				<img id="length" class="jucePos" data-class-juceConditionDisabled="!(FX2Type_value == 10)" data-model="partCurrent" src="fx2DelayClocked.png" style="left: 3.17871dp; top: 12.0951dp; width: 150dp; height: 225dp;">
-					<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx251ClockDelayDelay" style="left: -1dp; top: 48.6dp; width: 152dp; height: 152dp;"/>
+					<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx251ClockDelayDelay" style="left: -1dp; top: 36.505dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1061.68dp; top: -351.095dp;">Fx251 Clock Delay Delay: {{ Fx251ClockDelayDelay_text }}</div>
 				</img>
 				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx251DelayFeedback" style="left: 158.536dp; top: 48.6dp; width: 152dp; height: 152dp;"/>
@@ -859,16 +870,16 @@
 				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx251DelayRearSRVolume" style="left: 940.321dp; top: 297.8dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx251 Delay Rear SRVolume: {{ Fx251DelayRearSRVolume_text }}</div>
 			</div>
-			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="ArpMode" style="left: 42.8992dp; top: 714.49dp; width: 300dp; height: 50dp; line-height: 50dp;">
+			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="ArpMode" style="left: 42.899dp; top: 736.49dp; width: 300dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 1dp; width: 285dp; height: 49dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="ArpDirection" style="left: 392.899dp; top: 714.49dp; width: 300dp; height: 50dp; line-height: 50dp;">
+			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="ArpDirection" style="left: 392.899dp; top: 736.49dp; width: 300dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 1dp; width: 285dp; height: 49dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="ArpVeloMode" style="left: 42.8992dp; top: 864.49dp; width: 300dp; height: 50dp; line-height: 50dp;">
+			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="ArpVeloMode" style="left: 42.899dp; top: 876.49dp; width: 300dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 1dp; width: 285dp; height: 49dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
-			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="ArpClock" style="left: 392.899dp; top: 864.49dp; width: 300dp; height: 50dp; line-height: 50dp;">
+			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="ArpClock" style="left: 392.899dp; top: 876.49dp; width: 300dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 1dp; width: 285dp; height: 49dp; pointer-events: none;">Osc 1 Pitch</combotext>
 			</combo>
 			<combo id="txtColLabel" class="jucePos txt" data-model="partCurrent" param="ArpPattern" style="left: 42.8992dp; top: 1014.49dp; width: 300dp; height: 50dp; line-height: 50dp;">
@@ -887,13 +898,13 @@
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Arp Octave Range: {{ ArpOctaveRange_text }}</div>
 			<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="ArpLength" style="left: 292dp; top: 1297dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Arp Length: {{ ArpLength_text }}</div>
-			<button id="buttonH" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpSameNoteOverlap" style="left: 1108dp; top: 642dp; width: 64dp; height: 64dp;"/>
+			<button id="buttonH" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpSameNoteOverlap" style="left: 1178dp; top: 642dp; width: 64dp; height: 64dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Arp Same Note Overlap: {{ ArpSameNoteOverlap_value ? 'On' : 'Off' }}</div>
-			<button id="led" class="jucePos juceButton led" data-model="partCurrent" isToggle="1" param="ArpSameNoteOverlap" style="left: 1124dp; top: 658dp; width: 32dp; height: 32dp;"/>
+			<button id="led" class="jucePos juceButton led" data-model="partCurrent" isToggle="1" param="ArpSameNoteOverlap" style="left: 1194dp; top: 658dp; width: 32dp; height: 32dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Arp Same Note Overlap: {{ ArpSameNoteOverlap_value ? 'On' : 'Off' }}</div>
-			<button id="buttonH" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpPatternReset" style="left: 2488dp; top: 642dp; width: 64dp; height: 64dp;"/>
+			<button id="buttonH" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpPatternReset" style="left: 2293dp; top: 642dp; width: 64dp; height: 64dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Arp Pattern Reset: {{ ArpPatternReset_value ? 'On' : 'Off' }}</div>
-			<button id="led" class="jucePos juceButton led" data-model="partCurrent" isToggle="1" param="ArpPatternReset" style="left: 2504dp; top: 658dp; width: 32dp; height: 32dp;"/>
+			<button id="led" class="jucePos juceButton led" data-model="partCurrent" isToggle="1" param="ArpPatternReset" style="left: 2309dp; top: 658dp; width: 32dp; height: 32dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Arp Pattern Reset: {{ ArpPatternReset_value ? 'On' : 'Off' }}</div>
 			<button id="glide" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Arp00Glide" style="left: 808dp; top: 800dp; width: 64dp; height: 64dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Arp00 Glide: {{ Arp00Glide_value ? 'On' : 'Off' }}</div>
@@ -1095,7 +1106,7 @@
 				<knob id="volume" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI0Volume" style="left: 33.375dp; top: 984dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -339dp;">MI0 Volume: {{ MI0Volume_text }}</div>
 				<combo id="midichannel" class="jucePos txt" data-model="partCurrent" param="MI0MidiChannel" style="left: 109.375dp; top: 1197dp; width: 80dp; height: 50dp; line-height: 50dp;">
-					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">0</combotext>
+					<combotext class="jucePos" style="left: 4dp; top: 0dp; width: 76dp; height: 50dp; pointer-events: none;">0</combotext>
 				</combo>
 				<combo id="output" class="jucePos txt" data-model="partCurrent" param="MI0Output" style="left: 109.375dp; top: 1327dp; width: 80dp; height: 50dp; line-height: 50dp;">
 					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">0</combotext>
@@ -1121,7 +1132,7 @@
 				<knob id="volume" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI1Volume" style="left: 212.125dp; top: 984dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -339dp;">MI1 Volume: {{ MI1Volume_text }}</div>
 				<combo id="midichannel" class="jucePos txt" data-model="partCurrent" param="MI1MidiChannel" style="left: 288.125dp; top: 1197dp; width: 80dp; height: 50dp; line-height: 50dp;">
-					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">1</combotext>
+					<combotext class="jucePos" style="left: 4dp; top: 0dp; width: 76dp; height: 50dp; pointer-events: none;">1</combotext>
 				</combo>
 				<combo id="output" class="jucePos txt" data-model="partCurrent" param="MI1Output" style="left: 288.125dp; top: 1327dp; width: 80dp; height: 50dp; line-height: 50dp;">
 					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">0</combotext>
@@ -1147,7 +1158,7 @@
 				<knob id="volume" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI2Volume" style="left: 390.875dp; top: 984dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -339dp;">MI2 Volume: {{ MI2Volume_text }}</div>
 				<combo id="midichannel" class="jucePos txt" data-model="partCurrent" param="MI2MidiChannel" style="left: 466.875dp; top: 1197dp; width: 80dp; height: 50dp; line-height: 50dp;">
-					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">2</combotext>
+					<combotext class="jucePos" style="left: 4dp; top: 0dp; width: 76dp; height: 50dp; pointer-events: none;">2</combotext>
 				</combo>
 				<combo id="output" class="jucePos txt" data-model="partCurrent" param="MI2Output" style="left: 466.875dp; top: 1327dp; width: 80dp; height: 50dp; line-height: 50dp;">
 					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">0</combotext>
@@ -1173,7 +1184,7 @@
 				<knob id="volume" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI3Volume" style="left: 569.625dp; top: 984dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -339dp;">MI3 Volume: {{ MI3Volume_text }}</div>
 				<combo id="midichannel" class="jucePos txt" data-model="partCurrent" param="MI3MidiChannel" style="left: 645.625dp; top: 1197dp; width: 80dp; height: 50dp; line-height: 50dp;">
-					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">3</combotext>
+					<combotext class="jucePos" style="left: 4dp; top: 0dp; width: 76dp; height: 50dp; pointer-events: none;">3</combotext>
 				</combo>
 				<combo id="output" class="jucePos txt" data-model="partCurrent" param="MI3Output" style="left: 645.625dp; top: 1327dp; width: 80dp; height: 50dp; line-height: 50dp;">
 					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">0</combotext>
@@ -1199,7 +1210,7 @@
 				<knob id="volume" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI4Volume" style="left: 748.375dp; top: 984dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -339dp;">MI4 Volume: {{ MI4Volume_text }}</div>
 				<combo id="midichannel" class="jucePos txt" data-model="partCurrent" param="MI4MidiChannel" style="left: 824.375dp; top: 1197dp; width: 80dp; height: 50dp; line-height: 50dp;">
-					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">4</combotext>
+					<combotext class="jucePos" style="left: 4dp; top: 0dp; width: 76dp; height: 50dp; pointer-events: none;">4</combotext>
 				</combo>
 				<combo id="output" class="jucePos txt" data-model="partCurrent" param="MI4Output" style="left: 824.375dp; top: 1327dp; width: 80dp; height: 50dp; line-height: 50dp;">
 					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">0</combotext>
@@ -1225,7 +1236,7 @@
 				<knob id="volume" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI5Volume" style="left: 927.125dp; top: 984dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -339dp;">MI5 Volume: {{ MI5Volume_text }}</div>
 				<combo id="midichannel" class="jucePos txt" data-model="partCurrent" param="MI5MidiChannel" style="left: 1003.12dp; top: 1197dp; width: 80dp; height: 50dp; line-height: 50dp;">
-					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">5</combotext>
+					<combotext class="jucePos" style="left: 4dp; top: 0dp; width: 76dp; height: 50dp; pointer-events: none;">5</combotext>
 				</combo>
 				<combo id="output" class="jucePos txt" data-model="partCurrent" param="MI5Output" style="left: 1003.12dp; top: 1327dp; width: 80dp; height: 50dp; line-height: 50dp;">
 					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">0</combotext>
@@ -1251,7 +1262,7 @@
 				<knob id="volume" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI6Volume" style="left: 1105.88dp; top: 984dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -339dp;">MI6 Volume: {{ MI6Volume_text }}</div>
 				<combo id="midichannel" class="jucePos txt" data-model="partCurrent" param="MI6MidiChannel" style="left: 1181.88dp; top: 1197dp; width: 80dp; height: 50dp; line-height: 50dp;">
-					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">6</combotext>
+					<combotext class="jucePos" style="left: 4dp; top: 0dp; width: 76dp; height: 50dp; pointer-events: none;">6</combotext>
 				</combo>
 				<combo id="output" class="jucePos txt" data-model="partCurrent" param="MI6Output" style="left: 1181.88dp; top: 1327dp; width: 80dp; height: 50dp; line-height: 50dp;">
 					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">0</combotext>
@@ -1277,7 +1288,7 @@
 				<knob id="volume" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI7Volume" style="left: 1284.62dp; top: 984dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -339dp;">MI7 Volume: {{ MI7Volume_text }}</div>
 				<combo id="midichannel" class="jucePos txt" data-model="partCurrent" param="MI7MidiChannel" style="left: 1360.62dp; top: 1197dp; width: 80dp; height: 50dp; line-height: 50dp;">
-					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">7</combotext>
+					<combotext class="jucePos" style="left: 4dp; top: 0dp; width: 76dp; height: 50dp; pointer-events: none;">7</combotext>
 				</combo>
 				<combo id="output" class="jucePos txt" data-model="partCurrent" param="MI7Output" style="left: 1360.62dp; top: 1327dp; width: 80dp; height: 50dp; line-height: 50dp;">
 					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">0</combotext>
@@ -1303,7 +1314,7 @@
 				<knob id="volume" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI8Volume" style="left: 1463.38dp; top: 984dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -339dp;">MI8 Volume: {{ MI8Volume_text }}</div>
 				<combo id="midichannel" class="jucePos txt" data-model="partCurrent" param="MI8MidiChannel" style="left: 1539.38dp; top: 1197dp; width: 80dp; height: 50dp; line-height: 50dp;">
-					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">8</combotext>
+					<combotext class="jucePos" style="left: 4dp; top: 0dp; width: 76dp; height: 50dp; pointer-events: none;">8</combotext>
 				</combo>
 				<combo id="output" class="jucePos txt" data-model="partCurrent" param="MI8Output" style="left: 1539.38dp; top: 1327dp; width: 80dp; height: 50dp; line-height: 50dp;">
 					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">0</combotext>
@@ -1329,7 +1340,7 @@
 				<knob id="volume" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI9Volume" style="left: 1642.12dp; top: 984dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -339dp;">MI9 Volume: {{ MI9Volume_text }}</div>
 				<combo id="midichannel" class="jucePos txt" data-model="partCurrent" param="MI9MidiChannel" style="left: 1718.12dp; top: 1197dp; width: 80dp; height: 50dp; line-height: 50dp;">
-					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">9</combotext>
+					<combotext class="jucePos" style="left: 4dp; top: 0dp; width: 76dp; height: 50dp; pointer-events: none;">9</combotext>
 				</combo>
 				<combo id="output" class="jucePos txt" data-model="partCurrent" param="MI9Output" style="left: 1718.12dp; top: 1327dp; width: 80dp; height: 50dp; line-height: 50dp;">
 					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">0</combotext>
@@ -1355,7 +1366,7 @@
 				<knob id="volume" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI10Volume" style="left: 1820.88dp; top: 984dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -339dp;">MI10 Volume: {{ MI10Volume_text }}</div>
 				<combo id="midichannel" class="jucePos txt" data-model="partCurrent" param="MI10MidiChannel" style="left: 1896.88dp; top: 1197dp; width: 80dp; height: 50dp; line-height: 50dp;">
-					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">10</combotext>
+					<combotext class="jucePos" style="left: 4dp; top: 0dp; width: 76dp; height: 50dp; pointer-events: none;">10</combotext>
 				</combo>
 				<combo id="output" class="jucePos txt" data-model="partCurrent" param="MI10Output" style="left: 1896.88dp; top: 1327dp; width: 80dp; height: 50dp; line-height: 50dp;">
 					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">0</combotext>
@@ -1381,7 +1392,7 @@
 				<knob id="volume" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI11Volume" style="left: 1999.62dp; top: 984dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -339dp;">MI11 Volume: {{ MI11Volume_text }}</div>
 				<combo id="midichannel" class="jucePos txt" data-model="partCurrent" param="MI11MidiChannel" style="left: 2075.62dp; top: 1197dp; width: 80dp; height: 50dp; line-height: 50dp;">
-					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">11</combotext>
+					<combotext class="jucePos" style="left: 4dp; top: 0dp; width: 76dp; height: 50dp; pointer-events: none;">11</combotext>
 				</combo>
 				<combo id="output" class="jucePos txt" data-model="partCurrent" param="MI11Output" style="left: 2075.62dp; top: 1327dp; width: 80dp; height: 50dp; line-height: 50dp;">
 					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">0</combotext>
@@ -1407,7 +1418,7 @@
 				<knob id="volume" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI12Volume" style="left: 2178.38dp; top: 984dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -339dp;">MI12 Volume: {{ MI12Volume_text }}</div>
 				<combo id="midichannel" class="jucePos txt" data-model="partCurrent" param="MI12MidiChannel" style="left: 2254.38dp; top: 1197dp; width: 80dp; height: 50dp; line-height: 50dp;">
-					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">12</combotext>
+					<combotext class="jucePos" style="left: 4dp; top: 0dp; width: 76dp; height: 50dp; pointer-events: none;">12</combotext>
 				</combo>
 				<combo id="output" class="jucePos txt" data-model="partCurrent" param="MI12Output" style="left: 2254.38dp; top: 1327dp; width: 80dp; height: 50dp; line-height: 50dp;">
 					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">0</combotext>
@@ -1433,7 +1444,7 @@
 				<knob id="volume" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI13Volume" style="left: 2357.12dp; top: 984dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -339dp;">MI13 Volume: {{ MI13Volume_text }}</div>
 				<combo id="midichannel" class="jucePos txt" data-model="partCurrent" param="MI13MidiChannel" style="left: 2433.12dp; top: 1197dp; width: 80dp; height: 50dp; line-height: 50dp;">
-					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">13</combotext>
+					<combotext class="jucePos" style="left: 4dp; top: 0dp; width: 76dp; height: 50dp; pointer-events: none;">13</combotext>
 				</combo>
 				<combo id="output" class="jucePos txt" data-model="partCurrent" param="MI13Output" style="left: 2433.12dp; top: 1327dp; width: 80dp; height: 50dp; line-height: 50dp;">
 					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">0</combotext>
@@ -1459,7 +1470,7 @@
 				<knob id="volume" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI14Volume" style="left: 2535.88dp; top: 984dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -339dp;">MI14 Volume: {{ MI14Volume_text }}</div>
 				<combo id="midichannel" class="jucePos txt" data-model="partCurrent" param="MI14MidiChannel" style="left: 2611.88dp; top: 1197dp; width: 80dp; height: 50dp; line-height: 50dp;">
-					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">14</combotext>
+					<combotext class="jucePos" style="left: 4dp; top: 0dp; width: 76dp; height: 50dp; pointer-events: none;">14</combotext>
 				</combo>
 				<combo id="output" class="jucePos txt" data-model="partCurrent" param="MI14Output" style="left: 2611.88dp; top: 1327dp; width: 80dp; height: 50dp; line-height: 50dp;">
 					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">0</combotext>
@@ -1485,7 +1496,7 @@
 				<knob id="volume" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI15Volume" style="left: 2714.62dp; top: 984dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -339dp;">MI15 Volume: {{ MI15Volume_text }}</div>
 				<combo id="midichannel" class="jucePos txt" data-model="partCurrent" param="MI15MidiChannel" style="left: 2790.62dp; top: 1197dp; width: 80dp; height: 50dp; line-height: 50dp;">
-					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">15</combotext>
+					<combotext class="jucePos" style="left: 4dp; top: 0dp; width: 76dp; height: 50dp; pointer-events: none;">15</combotext>
 				</combo>
 				<combo id="output" class="jucePos txt" data-model="partCurrent" param="MI15Output" style="left: 2790.62dp; top: 1327dp; width: 80dp; height: 50dp; line-height: 50dp;">
 					<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 65dp; height: 50dp; pointer-events: none;">0</combotext>
