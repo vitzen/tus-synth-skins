@@ -9,6 +9,8 @@
 	</head>
 	<body id="Root" rootScale="0.500000" style="left: 0dp; top: 0dp; width: 3352dp; height: 2008dp;">
 		<img id="bakedBG" class="jucePos" src="bgMain.png" style="left: 0dp; top: 0dp; width: 3352dp; height: 2008dp;"/>
+		<button id="linkVitzenA" class="jucePos juceButton" isToggle="0" url="https://github.com/vitzen" href="https://github.com/vitzen" style="left: 1590dp; top: 40dp; width: 500dp; height: 100dp;"/>
+		<button id="linkVitzenB" class="jucePos juceButton" isToggle="0" url="https://github.com/vitzen" href="https://github.com/vitzen" style="left: 1620dp; top: 150dp; width: 420dp; height: 125dp;"/>
 		<div id="lcdArea" class="jucePos" lcdBackgroundColor="1c120c" lcdTextColor="f5cd92" style="left: 132.061dp; top: 167.156dp; width: 1273.88dp; height: 98.4331dp;"/>
 		<knob id="xtKnob" class="jucePos juceRotary knob" data-model="partCurrent" param="PlayParamA" style="left: 160dp; top: 296dp; width: 306dp; height: 202dp;"/>
 		<button id="PlayParamAHiddenButtonA" class="jucePos juceButton" isToggle="0" style="left: 158dp; top: 270dp; width: 326dp; height: 230dp;"/>
@@ -62,40 +64,40 @@
 		<button id="patchNext" class="jucePos juceButton simp_button_red_plus" isToggle="0" style="left: 1962.3dp; top: 286dp; width: 128dp; height: 128dp;"/>
 		<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MainVolume" style="left: 3137dp; top: 62dp; width: 152dp; height: 152dp;"/>
 		<div id="pageOsc" class="jucePos" tabgroup="Root" tabpage="0" style="left: 13.9999dp; top: 513dp; width: 3322.7dp; height: 1479.8dp; decorator: image(pgOsc.png scale-none left top);">
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="O1Octave" style="left: 93dp; top: 66.3168dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="O1Semi" style="left: 314dp; top: 66.3168dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="O1Detune" style="left: 93dp; top: 296.95dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="O1FmAmount" style="left: 314dp; top: 296.95dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob3" data-model="partCurrent" param="O1KeyTrack" style="left: 94dp; top: 527.584dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="O1BendRange" style="left: 314dp; top: 527.584dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="O2Octave" style="left: 93dp; top: 806.218dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="O2Semi" style="left: 314dp; top: 806.218dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="O2Detune" style="left: 93dp; top: 1036.85dp; width: 152dp; height: 152dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button" data-model="partCurrent" isToggle="1" param="O2Sync" style="left: 328.862dp; top: 1051.85dp; width: 128dp; height: 128dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="O2Sync" style="left: 428.862dp; top: 1047.85dp; width: 32dp; height: 32dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob3" data-model="partCurrent" param="O2KeyTrack" style="left: 93dp; top: 1267.48dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="O2BendRange" style="left: 314dp; top: 1267.48dp; width: 152dp; height: 152dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="O2Link" style="left: 24dp; top: 790dp; width: 64dp; height: 64dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="O2Link" style="left: 40dp; top: 753dp; width: 32dp; height: 32dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="O1Octave" style="left: 93dp; top: 82.3168dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="O1Semi" style="left: 314dp; top: 82.3168dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="O1Detune" style="left: 93dp; top: 283.95dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="O1FmAmount" style="left: 314dp; top: 283.95dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob3" data-model="partCurrent" param="O1KeyTrack" style="left: 94dp; top: 484.584dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="O1BendRange" style="left: 314dp; top: 484.584dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="O2Octave" style="left: 93dp; top: 822.218dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="O2Semi" style="left: 314dp; top: 822.218dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="O2Detune" style="left: 93dp; top: 1023.85dp; width: 152dp; height: 152dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button" data-model="partCurrent" isToggle="1" param="O2Sync" style="left: 328.862dp; top: 1038.85dp; width: 128dp; height: 128dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="O2Sync" style="left: 428.862dp; top: 1034.85dp; width: 32dp; height: 32dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob3" data-model="partCurrent" param="O2KeyTrack" style="left: 93dp; top: 1224.48dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="O2BendRange" style="left: 314dp; top: 1224.48dp; width: 152dp; height: 152dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="O2Link" style="left: 24dp; top: 806dp; width: 64dp; height: 64dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="O2Link" style="left: 40dp; top: 769dp; width: 32dp; height: 32dp;"/>
 			<knob id="xtKnob" class="jucePos juceRotary knob4" data-model="partCurrent" param="Wave" style="left: 504dp; top: 675dp; width: 170dp; height: 170dp;"/>
 			<button id="wtMinus" class="jucePos juceButton simp_button_minus" isToggle="0" style="left: 519.56dp; top: 629.162dp; width: 64dp; height: 64dp;"/>
 			<button id="wtPlus" class="jucePos juceButton simp_button_plus" isToggle="0" style="left: 598.56dp; top: 629.162dp; width: 64dp; height: 64dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="W1StartW" style="left: 727dp; top: 66dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="W1StartP" style="left: 947dp; top: 66.3168dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="W1EnvAmount" style="left: 725dp; top: 297dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="W1EnvVelAmount" style="left: 946dp; top: 297dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="W1Keytrack" style="left: 725dp; top: 526dp; width: 152dp; height: 152dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button" data-model="partCurrent" isToggle="1" param="W1Limit" style="left: 961.644dp; top: 542.584dp; width: 128dp; height: 128dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="W1Limit" style="left: 1061.64dp; top: 538.584dp; width: 32dp; height: 32dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="W2StartW" style="left: 730dp; top: 806.218dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="W2StartP" style="left: 950dp; top: 806.218dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="W2EnvAmount" style="left: 728dp; top: 1037dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="W2EnvVelAmount" style="left: 949dp; top: 1037dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="W2Keytrack" style="left: 728dp; top: 1266dp; width: 152dp; height: 152dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button" data-model="partCurrent" isToggle="1" param="W2Limit" style="left: 964.041dp; top: 1282.48dp; width: 128dp; height: 128dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="W2Limit" style="left: 1064.04dp; top: 1278.48dp; width: 32dp; height: 32dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="W2Link" style="left: 1142dp; top: 790dp; width: 64dp; height: 64dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="W2Link" style="left: 1158dp; top: 753dp; width: 32dp; height: 32dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="W1StartW" style="left: 727dp; top: 82dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="W1StartP" style="left: 947dp; top: 82.3168dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="W1EnvAmount" style="left: 725dp; top: 284dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="W1EnvVelAmount" style="left: 946dp; top: 284dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="W1Keytrack" style="left: 725dp; top: 484dp; width: 152dp; height: 152dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button" data-model="partCurrent" isToggle="1" param="W1Limit" style="left: 961.644dp; top: 500.584dp; width: 128dp; height: 128dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="W1Limit" style="left: 1061.64dp; top: 496.584dp; width: 32dp; height: 32dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="W2StartW" style="left: 730dp; top: 822.218dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="W2StartP" style="left: 950dp; top: 822.218dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="W2EnvAmount" style="left: 728dp; top: 1024dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="W2EnvVelAmount" style="left: 949dp; top: 1024dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="W2Keytrack" style="left: 728dp; top: 1224dp; width: 152dp; height: 152dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button" data-model="partCurrent" isToggle="1" param="W2Limit" style="left: 964.041dp; top: 1240.48dp; width: 128dp; height: 128dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="W2Limit" style="left: 1064.04dp; top: 1236.48dp; width: 32dp; height: 32dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="W2Link" style="left: 1142dp; top: 806dp; width: 64dp; height: 64dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="W2Link" style="left: 1158dp; top: 769dp; width: 32dp; height: 32dp;"/>
 			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MixW1" style="left: 1339dp; top: 82.4802dp; width: 152dp; height: 152dp;"/>
 			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MixRingMod" style="left: 1339dp; top: 284dp; width: 152dp; height: 152dp;"/>
 			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MixW2" style="left: 1339dp; top: 484.401dp; width: 152dp; height: 152dp;"/>
@@ -114,9 +116,9 @@
 			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="AmpEnvSustain" style="left: 1760dp; top: 1266dp; width: 152dp; height: 152dp;"/>
 			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="AmpEnvRelease" style="left: 1974dp; top: 1266dp; width: 152dp; height: 152dp;"/>
 			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Aliasing" style="left: 1979dp; top: 82dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="TimeQuant" style="left: 1979dp; top: 343dp; width: 152dp; height: 152dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button" data-model="partCurrent" isToggle="1" param="Accuracy" style="left: 1994.09dp; top: 628dp; width: 128dp; height: 128dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="Accuracy" style="left: 2094.09dp; top: 624dp; width: 32dp; height: 32dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="TimeQuant" style="left: 1979dp; top: 377dp; width: 152dp; height: 152dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button" data-model="partCurrent" isToggle="1" param="Accuracy" style="left: 1994.09dp; top: 692dp; width: 128dp; height: 128dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="Accuracy" style="left: 2094.09dp; top: 688dp; width: 32dp; height: 32dp;"/>
 			<button id="xtButton" class="jucePos juceButton simp_button" data-model="partCurrent" isToggle="1" param="Clipping" style="left: 1994.09dp; top: 897.5dp; width: 128dp; height: 128dp;"/>
 			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="Clipping" style="left: 2094.09dp; top: 893.5dp; width: 32dp; height: 32dp;"/>
 			<combo id="dropdown" class="jucePos txt" data-model="partCurrent" param="F1Type" style="left: 2563.79dp; top: 93dp; width: 302.83dp; height: 50dp; line-height: 50dp;">
@@ -375,61 +377,61 @@
 			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Mod4Parameter" style="left: 3161dp; top: 1319dp; width: 152dp; height: 152dp;"/>
 		</div>
 		<div id="pageArp" class="jucePos" tabgroup="Root" tabpage="3" style="left: 13.9999dp; top: 513dp; width: 3322.7dp; height: 1479.8dp; decorator: image(pgArp.png scale-none left top);">
-			<combo id="dropdown" class="jucePos txt" data-model="partCurrent" param="ArpMode" style="left: 172.755dp; top: 137dp; width: 172.755dp; height: 50dp; line-height: 50dp;">
+			<combo id="dropdown" class="jucePos txt" data-model="partCurrent" param="ArpMode" style="left: 199.755dp; top: 137dp; width: 172.755dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 157.755dp; height: 50dp; pointer-events: none;">Off</combotext>
 			</combo>
-			<combo id="dropdown" class="jucePos txt" data-model="partCurrent" param="ArpClock" style="left: 588.264dp; top: 137dp; width: 172.755dp; height: 50dp; line-height: 50dp;">
+			<combo id="dropdown" class="jucePos txt" data-model="partCurrent" param="ArpClock" style="left: 615.264dp; top: 137dp; width: 172.755dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 157.755dp; height: 50dp; pointer-events: none;">4/4</combotext>
 			</combo>
-			<combo id="dropdown" class="jucePos txt" data-model="partCurrent" param="ArpPattern" style="left: 1003.77dp; top: 137dp; width: 172.755dp; height: 50dp; line-height: 50dp;">
+			<combo id="dropdown" class="jucePos txt" data-model="partCurrent" param="ArpPattern" style="left: 1030.77dp; top: 137dp; width: 172.755dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 157.755dp; height: 50dp; pointer-events: none;">13</combotext>
 			</combo>
-			<combo id="dropdown" class="jucePos txt" data-model="partCurrent" param="ArpDirection" style="left: 1419.28dp; top: 137dp; width: 172.755dp; height: 50dp; line-height: 50dp;">
+			<combo id="dropdown" class="jucePos txt" data-model="partCurrent" param="ArpDirection" style="left: 1446.28dp; top: 137dp; width: 172.755dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 157.755dp; height: 50dp; pointer-events: none;">Up</combotext>
 			</combo>
-			<combo id="dropdown" class="jucePos txt" data-model="partCurrent" param="ArpNoteOrder" style="left: 1834.79dp; top: 137dp; width: 172.755dp; height: 50dp; line-height: 50dp;">
+			<combo id="dropdown" class="jucePos txt" data-model="partCurrent" param="ArpNoteOrder" style="left: 1861.79dp; top: 137dp; width: 172.755dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 157.755dp; height: 50dp; pointer-events: none;">As played</combotext>
 			</combo>
-			<combo id="dropdown" class="jucePos txt" data-model="partCurrent" param="ArpVelocity" style="left: 2250.3dp; top: 137dp; width: 172.755dp; height: 50dp; line-height: 50dp;">
+			<combo id="dropdown" class="jucePos txt" data-model="partCurrent" param="ArpVelocity" style="left: 2277.3dp; top: 137dp; width: 172.755dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 157.755dp; height: 50dp; pointer-events: none;">Last Note</combotext>
 			</combo>
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="ArpTempo" style="left: 2498dp; top: 81.8dp; width: 152dp; height: 152dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="ArpRange" style="left: 2797dp; top: 81.8dp; width: 152dp; height: 152dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button" data-model="partCurrent" isToggle="1" param="ArpReset" style="left: 3108.88dp; top: 96.8dp; width: 128dp; height: 128dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpReset" style="left: 3208.88dp; top: 92.8dp; width: 32dp; height: 32dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern1" style="left: 31.9999dp; top: 447dp; width: 64dp; height: 64dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern1" style="left: 47.9999dp; top: 410dp; width: 32dp; height: 32dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern2" style="left: 219.175dp; top: 447dp; width: 64dp; height: 64dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern2" style="left: 235.175dp; top: 410dp; width: 32dp; height: 32dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern3" style="left: 406.35dp; top: 447dp; width: 64dp; height: 64dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern3" style="left: 422.35dp; top: 410dp; width: 32dp; height: 32dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern4" style="left: 593.525dp; top: 447dp; width: 64dp; height: 64dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern4" style="left: 609.525dp; top: 410dp; width: 32dp; height: 32dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern5" style="left: 780.7dp; top: 447dp; width: 64dp; height: 64dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern5" style="left: 796.7dp; top: 410dp; width: 32dp; height: 32dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern6" style="left: 967.875dp; top: 447dp; width: 64dp; height: 64dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern6" style="left: 983.875dp; top: 410dp; width: 32dp; height: 32dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern7" style="left: 1155.05dp; top: 447dp; width: 64dp; height: 64dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern7" style="left: 1171.05dp; top: 410dp; width: 32dp; height: 32dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern8" style="left: 1342.22dp; top: 447dp; width: 64dp; height: 64dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern8" style="left: 1358.22dp; top: 410dp; width: 32dp; height: 32dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern9" style="left: 1529.4dp; top: 447dp; width: 64dp; height: 64dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern9" style="left: 1545.4dp; top: 410dp; width: 32dp; height: 32dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern10" style="left: 1716.57dp; top: 447dp; width: 64dp; height: 64dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern10" style="left: 1732.57dp; top: 410dp; width: 32dp; height: 32dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern11" style="left: 1903.75dp; top: 447dp; width: 64dp; height: 64dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern11" style="left: 1919.75dp; top: 410dp; width: 32dp; height: 32dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern12" style="left: 2090.93dp; top: 447dp; width: 64dp; height: 64dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern12" style="left: 2106.93dp; top: 410dp; width: 32dp; height: 32dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern13" style="left: 2278.1dp; top: 447dp; width: 64dp; height: 64dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern13" style="left: 2294.1dp; top: 410dp; width: 32dp; height: 32dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern14" style="left: 2465.27dp; top: 447dp; width: 64dp; height: 64dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern14" style="left: 2481.27dp; top: 410dp; width: 32dp; height: 32dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern15" style="left: 2652.45dp; top: 447dp; width: 64dp; height: 64dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern15" style="left: 2668.45dp; top: 410dp; width: 32dp; height: 32dp;"/>
-			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern16" style="left: 2839.62dp; top: 447dp; width: 64dp; height: 64dp;"/>
-			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern16" style="left: 2855.62dp; top: 410dp; width: 32dp; height: 32dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="ArpUserPatternLength" style="left: 3096dp; top: 376dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="ArpTempo" style="left: 2521dp; top: 81.8dp; width: 152dp; height: 152dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="ArpRange" style="left: 2780dp; top: 81.8dp; width: 152dp; height: 152dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button" data-model="partCurrent" isToggle="1" param="ArpReset" style="left: 3134.88dp; top: 96.8dp; width: 128dp; height: 128dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpReset" style="left: 3234.88dp; top: 92.8dp; width: 32dp; height: 32dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern1" style="left: 31.9999dp; top: 420dp; width: 64dp; height: 64dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern1" style="left: 47.9999dp; top: 383dp; width: 32dp; height: 32dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern2" style="left: 219.175dp; top: 420dp; width: 64dp; height: 64dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern2" style="left: 235.175dp; top: 383dp; width: 32dp; height: 32dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern3" style="left: 406.35dp; top: 420dp; width: 64dp; height: 64dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern3" style="left: 422.35dp; top: 383dp; width: 32dp; height: 32dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern4" style="left: 593.525dp; top: 420dp; width: 64dp; height: 64dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern4" style="left: 609.525dp; top: 383dp; width: 32dp; height: 32dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern5" style="left: 780.7dp; top: 420dp; width: 64dp; height: 64dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern5" style="left: 796.7dp; top: 383dp; width: 32dp; height: 32dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern6" style="left: 967.875dp; top: 420dp; width: 64dp; height: 64dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern6" style="left: 983.875dp; top: 383dp; width: 32dp; height: 32dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern7" style="left: 1155.05dp; top: 420dp; width: 64dp; height: 64dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern7" style="left: 1171.05dp; top: 383dp; width: 32dp; height: 32dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern8" style="left: 1342.22dp; top: 420dp; width: 64dp; height: 64dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern8" style="left: 1358.22dp; top: 383dp; width: 32dp; height: 32dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern9" style="left: 1529.4dp; top: 420dp; width: 64dp; height: 64dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern9" style="left: 1545.4dp; top: 383dp; width: 32dp; height: 32dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern10" style="left: 1716.57dp; top: 420dp; width: 64dp; height: 64dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern10" style="left: 1732.57dp; top: 383dp; width: 32dp; height: 32dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern11" style="left: 1903.75dp; top: 420dp; width: 64dp; height: 64dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern11" style="left: 1919.75dp; top: 383dp; width: 32dp; height: 32dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern12" style="left: 2090.93dp; top: 420dp; width: 64dp; height: 64dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern12" style="left: 2106.93dp; top: 383dp; width: 32dp; height: 32dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern13" style="left: 2278.1dp; top: 420dp; width: 64dp; height: 64dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern13" style="left: 2294.1dp; top: 383dp; width: 32dp; height: 32dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern14" style="left: 2465.27dp; top: 420dp; width: 64dp; height: 64dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern14" style="left: 2481.27dp; top: 383dp; width: 32dp; height: 32dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern15" style="left: 2652.45dp; top: 420dp; width: 64dp; height: 64dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern15" style="left: 2668.45dp; top: 383dp; width: 32dp; height: 32dp;"/>
+			<button id="xtButton" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ArpUserPattern16" style="left: 2839.62dp; top: 420dp; width: 64dp; height: 64dp;"/>
+			<button id="xtLed" class="jucePos juceButton led" data-model="partCurrent" isToggle="0" param="ArpUserPattern16" style="left: 2855.62dp; top: 383dp; width: 32dp; height: 32dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="ArpUserPatternLength" style="left: 3123dp; top: 376dp; width: 152dp; height: 152dp;"/>
 			<combo id="dropdown" class="jucePos txt" data-model="partCurrent" param="EffectType" style="left: 376.82dp; top: 695.694dp; width: 190dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 175dp; height: 50dp; pointer-events: none;">Chorus</combotext>
 			</combo>
@@ -752,30 +754,30 @@
 			</div>
 		</div>
 		<div id="pagePatchManager" class="jucePos" tabgroup="Root" tabpage="1" style="left: 13.9999dp; top: 513dp; width: 3322.7dp; height: 1479.8dp; decorator: image(pgPatchManager.png scale-none left top);">
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MI0Volume" style="left: 135dp; top: 55dp; width: 114dp; height: 114dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI0Pan" style="left: 7dp; top: 55dp; width: 114dp; height: 114dp;"/>
-			<div id="PatchName" class="jucePos juceTextButton txt1" style="left: 283dp; top: 86dp; width: 304dp; height: 56.42dp; background-color: #b66207;line-height: 56.42dp;">-</div>
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MI1Volume" style="left: 135dp; top: 233dp; width: 114dp; height: 114dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI1Pan" style="left: 7dp; top: 233dp; width: 114dp; height: 114dp;"/>
-			<div id="PatchName" class="jucePos juceTextButton txt1" style="left: 283dp; top: 265.975dp; width: 304dp; height: 56.42dp; background-color: #b66207;line-height: 56.42dp;">-</div>
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MI2Volume" style="left: 135dp; top: 412dp; width: 114dp; height: 114dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI2Pan" style="left: 7dp; top: 412dp; width: 114dp; height: 114dp;"/>
-			<div id="PatchName" class="jucePos juceTextButton txt1" style="left: 283dp; top: 444.95dp; width: 304dp; height: 56.42dp; background-color: #b66207;line-height: 56.42dp;">-</div>
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MI3Volume" style="left: 135dp; top: 591dp; width: 114dp; height: 114dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI3Pan" style="left: 7dp; top: 591dp; width: 114dp; height: 114dp;"/>
-			<div id="PatchName" class="jucePos juceTextButton txt1" style="left: 283dp; top: 624.926dp; width: 304dp; height: 56.42dp; background-color: #b66207;line-height: 56.42dp;">-</div>
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MI4Volume" style="left: 135dp; top: 770dp; width: 114dp; height: 114dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI4Pan" style="left: 7dp; top: 770dp; width: 114dp; height: 114dp;"/>
-			<div id="PatchName" class="jucePos juceTextButton txt1" style="left: 283dp; top: 802.901dp; width: 304dp; height: 56.42dp; background-color: #b66207;line-height: 56.42dp;">-</div>
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MI5Volume" style="left: 135dp; top: 948dp; width: 114dp; height: 114dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI5Pan" style="left: 7dp; top: 948dp; width: 114dp; height: 114dp;"/>
-			<div id="PatchName" class="jucePos juceTextButton txt1" style="left: 283dp; top: 981.876dp; width: 304dp; height: 56.42dp; background-color: #b66207;line-height: 56.42dp;">-</div>
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MI6Volume" style="left: 135dp; top: 1128dp; width: 114dp; height: 114dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI6Pan" style="left: 7dp; top: 1128dp; width: 114dp; height: 114dp;"/>
-			<div id="PatchName" class="jucePos juceTextButton txt1" style="left: 283dp; top: 1160.85dp; width: 304dp; height: 56.42dp; background-color: #b66207;line-height: 56.42dp;">-</div>
-			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MI7Volume" style="left: 135dp; top: 1305dp; width: 114dp; height: 114dp;"/>
-			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI7Pan" style="left: 7dp; top: 1305dp; width: 114dp; height: 114dp;"/>
-			<div id="PatchName" class="jucePos juceTextButton txt1" style="left: 283dp; top: 1340.83dp; width: 304dp; height: 56.42dp; background-color: #b66207;line-height: 56.42dp;">-</div>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MI0Volume" style="left: 135dp; top: 71dp; width: 114dp; height: 114dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI0Pan" style="left: 7dp; top: 71dp; width: 114dp; height: 114dp;"/>
+			<div id="PatchName" class="jucePos juceTextButton txt1" style="left: 283dp; top: 102dp; width: 304dp; height: 56.42dp; background-color: #b66207;line-height: 56.42dp;">-</div>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MI1Volume" style="left: 135dp; top: 249dp; width: 114dp; height: 114dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI1Pan" style="left: 7dp; top: 249dp; width: 114dp; height: 114dp;"/>
+			<div id="PatchName" class="jucePos juceTextButton txt1" style="left: 283dp; top: 281.975dp; width: 304dp; height: 56.42dp; background-color: #b66207;line-height: 56.42dp;">-</div>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MI2Volume" style="left: 135dp; top: 428dp; width: 114dp; height: 114dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI2Pan" style="left: 7dp; top: 428dp; width: 114dp; height: 114dp;"/>
+			<div id="PatchName" class="jucePos juceTextButton txt1" style="left: 283dp; top: 460.95dp; width: 304dp; height: 56.42dp; background-color: #b66207;line-height: 56.42dp;">-</div>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MI3Volume" style="left: 135dp; top: 607dp; width: 114dp; height: 114dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI3Pan" style="left: 7dp; top: 607dp; width: 114dp; height: 114dp;"/>
+			<div id="PatchName" class="jucePos juceTextButton txt1" style="left: 283dp; top: 640.926dp; width: 304dp; height: 56.42dp; background-color: #b66207;line-height: 56.42dp;">-</div>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MI4Volume" style="left: 135dp; top: 786dp; width: 114dp; height: 114dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI4Pan" style="left: 7dp; top: 786dp; width: 114dp; height: 114dp;"/>
+			<div id="PatchName" class="jucePos juceTextButton txt1" style="left: 283dp; top: 818.901dp; width: 304dp; height: 56.42dp; background-color: #b66207;line-height: 56.42dp;">-</div>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MI5Volume" style="left: 135dp; top: 964dp; width: 114dp; height: 114dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI5Pan" style="left: 7dp; top: 964dp; width: 114dp; height: 114dp;"/>
+			<div id="PatchName" class="jucePos juceTextButton txt1" style="left: 283dp; top: 997.876dp; width: 304dp; height: 56.42dp; background-color: #b66207;line-height: 56.42dp;">-</div>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MI6Volume" style="left: 135dp; top: 1144dp; width: 114dp; height: 114dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI6Pan" style="left: 7dp; top: 1144dp; width: 114dp; height: 114dp;"/>
+			<div id="PatchName" class="jucePos juceTextButton txt1" style="left: 283dp; top: 1176.85dp; width: 304dp; height: 56.42dp; background-color: #b66207;line-height: 56.42dp;">-</div>
+			<knob id="xtKnob" class="jucePos juceRotary knob1" data-model="partCurrent" param="MI7Volume" style="left: 135dp; top: 1321dp; width: 114dp; height: 114dp;"/>
+			<knob id="xtKnob" class="jucePos juceRotary knob2" data-model="partCurrent" param="MI7Pan" style="left: 7dp; top: 1321dp; width: 114dp; height: 114dp;"/>
+			<div id="PatchName" class="jucePos juceTextButton txt1" style="left: 283dp; top: 1356.83dp; width: 304dp; height: 56.42dp; background-color: #b66207;line-height: 56.42dp;">-</div>
 			<div id="container-patchmanager" class="jucePos" style="left: 635dp; top: 56dp; width: 2686dp; height: 1426dp;">
 				<template src="patchmanager"/>
 			</div>
