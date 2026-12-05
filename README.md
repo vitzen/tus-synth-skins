@@ -88,8 +88,8 @@ or
 
 | Synthesizer | Last version | Release notes |
 |---|---|---|
-| Xenia | v0.3.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/xenia/v0.3.0) |
-| Vavra | v0.1.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/vavra/v0.1.0) |
+| Xenia | v0.4.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/xenia/v0.4.0) |
+| Vavra | v0.2.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/vavra/v0.2.0) |
 | Osirus | v0.1.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/osirus/v0.1.0) |
 | NodalRed2X | | In progress |
 
