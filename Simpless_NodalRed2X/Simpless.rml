@@ -1,0 +1,510 @@
+<rml>
+	<head>
+		<link type="text/template" href="tus_colorpicker.rml"/>
+		<link type="text/template" href="tus_patchmanager.rml"/>
+		<link type="text/rcss" href="tus_default.rcss"/>
+		<link type="text/rcss" href="tus_juceskin.rcss"/>
+		<link type="text/rcss" href="Simpless.rcss"/>
+	</head>
+	<body id="Root" rootScale="0.500000" style="left: 0dp; top: 0dp; width: 3342dp; height: 1724dp;">
+		<img id="bg" class="jucePos" src="background.png" style="left: 0dp; top: 0dp; width: 3342dp; height: 1724dp;"/>
+		<button id="button_1_main" class="jucePos juceButton simp_button" isToggle="1" tabbutton="0" tabgroup="pages" style="left: 2448dp; top: 1460dp; width: 128dp; height: 128dp;"/>
+		<button id="button_2_browser" class="jucePos juceButton simp_button" isToggle="1" tabbutton="1" tabgroup="pages" style="left: 2598dp; top: 1460dp; width: 128dp; height: 128dp;"/>
+		<button id="button_3_perf" class="jucePos juceButton simp_button" isToggle="1" tabbutton="2" tabgroup="pages" style="left: 2748dp; top: 1460dp; width: 128dp; height: 128dp;"/>
+		<knob id="PortamentoSens" class="jucePos juceRotary knob" data-model="partCurrent" param="PortamentoSens" style="left: 1262dp; top: 1316dp; width: 152dp; height: 152dp;"/>
+		<knob id="MasterVolume" class="jucePos juceRotary knob1" style="left: 68dp; top: 1316dp; width: 152dp; height: 152dp;"/>
+		<knob id="PerfUnisonDetune" class="jucePos juceRotary knob1" data-model="partCurrent" param="PerfUnisonDetune" style="left: 1437dp; top: 1316dp; width: 152dp; height: 152dp;"/>
+		<knob id="Portamento" class="jucePos juceRotary knob1" data-model="partCurrent" param="Portamento" style="left: 1262dp; top: 1316dp; width: 152dp; height: 152dp;"/>
+		<button id="Auto_LED" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Auto" style="left: 1306dp; top: 1525dp; width: 64dp; height: 64dp;">
+			<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 192dp; height: 64dp;"/>
+		</button>
+		<button id="VMMAP" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 44dp; top: 1624dp; width: 64dp; height: 64dp;">
+			<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 226dp; height: 64dp;"/>
+		</button>
+		<button id="Unison" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Unison" style="left: 1481dp; top: 1525dp; width: 64dp; height: 64dp;">
+			<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 226dp; height: 64dp;"/>
+		</button>
+		<button id="VoiceMode_1" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="VoiceMode" valueOn="2" style="left: 974dp; top: 1426dp; width: 64dp; height: 64dp;">
+			<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 192dp; height: 64dp;"/>
+		</button>
+		<button id="VoiceMode_2" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="VoiceMode" valueOn="1" style="left: 974dp; top: 1492dp; width: 64dp; height: 64dp;">
+			<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 226dp; height: 64dp;"/>
+		</button>
+		<button id="VoiceMode_3" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="VoiceMode" valueOn="0" style="left: 974dp; top: 1558dp; width: 64dp; height: 64dp;">
+			<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 192dp; height: 64dp;"/>
+		</button>
+		<button id="PerfMidiChannelA" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 304dp; top: 1558dp; width: 64dp; height: 64dp;"/>
+		<button id="PerfMidiChannelB" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 409dp; top: 1558dp; width: 64dp; height: 64dp;"/>
+		<button id="PerfMidiChannelC" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 514dp; top: 1558dp; width: 64dp; height: 64dp;"/>
+		<button id="PerfMidiChannelD" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 619dp; top: 1558dp; width: 64dp; height: 64dp;"/>
+		<button id="PerfSlotActiveA" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 304dp; top: 1624dp; width: 64dp; height: 64dp;"/>
+		<button id="PerfSlotActiveB" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 409dp; top: 1624dp; width: 64dp; height: 64dp;"/>
+		<button id="PerfSlotActiveC" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 514dp; top: 1624dp; width: 64dp; height: 64dp;"/>
+		<button id="PerfSlotActiveD" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 619dp; top: 1624dp; width: 64dp; height: 64dp;"/>
+		<button id="OctaveShift_1" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="OctaveShift" valueOn="0" style="left: 1765dp; top: 1360dp; width: 64dp; height: 64dp;">
+			<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 158dp; height: 64dp;"/>
+		</button>
+		<button id="OctaveShift_2" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="OctaveShift" valueOn="1" style="left: 1765dp; top: 1426dp; width: 64dp; height: 64dp;">
+			<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 158dp; height: 64dp;"/>
+		</button>
+		<button id="OctaveShift_3" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="OctaveShift" valueOn="2" style="left: 1765dp; top: 1492dp; width: 64dp; height: 64dp;">
+			<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 141dp; height: 64dp;"/>
+		</button>
+		<button id="OctaveShift_4" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="OctaveShift" valueOn="3" style="left: 1765dp; top: 1558dp; width: 64dp; height: 64dp;">
+			<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 158dp; height: 64dp;"/>
+		</button>
+		<button id="OctaveShift_5" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="OctaveShift" valueOn="4" style="left: 1765dp; top: 1624dp; width: 64dp; height: 64dp;">
+			<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 158dp; height: 64dp;"/>
+		</button>
+		<button id="ModWheelDest_1" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ModWheelDest" valueOn="4" style="left: 1965dp; top: 1360dp; width: 64dp; height: 64dp;">
+			<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 209dp; height: 64dp;"/>
+		</button>
+		<button id="ModWheelDest_2" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ModWheelDest" valueOn="2" style="left: 1965dp; top: 1426dp; width: 64dp; height: 64dp;">
+			<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 209dp; height: 64dp;"/>
+		</button>
+		<button id="ModWheelDest_3" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ModWheelDest" valueOn="0" style="left: 1965dp; top: 1492dp; width: 64dp; height: 64dp;">
+			<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 226dp; height: 64dp;"/>
+		</button>
+		<button id="ModWheelDest_4" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ModWheelDest" valueOn="3" style="left: 1965dp; top: 1558dp; width: 64dp; height: 64dp;">
+			<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 209dp; height: 64dp;"/>
+		</button>
+		<button id="ModWheelDest_5" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ModWheelDest" valueOn="1" style="left: 1965dp; top: 1624dp; width: 64dp; height: 64dp;">
+			<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 158dp; height: 64dp;"/>
+		</button>
+		<button id="Program" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" style="left: 2165dp; top: 1360dp; width: 64dp; height: 64dp;">
+			<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 243dp; height: 64dp;"/>
+		</button>
+		<button id="Performance" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1"  style="left: 2165dp; top: 1426dp; width: 64dp; height: 64dp;">
+			<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 311dp; height: 64dp;"/>
+		</button>
+		
+		<button id="button_store" class="jucePos juceButton simp_button_small" isToggle="0" style="left: 304dp; top: 1492dp; width: 64dp; height: 64dp;"/>
+		<button id="PresetNext" class="jucePos juceButton simp_button_plus" isToggle="0" style="left: 859dp; top: 1328dp; width: 64dp; height: 64dp;"/>
+		<button id="PresetPrev" class="jucePos juceButton simp_button_minus" isToggle="0" style="left: 787dp; top: 1328dp; width: 64dp; height: 64dp;"/>
+		<button id="Panic" class="jucePos juceButton simp_button_small" isToggle="0" style="left: 2165dp; top: 1558dp; width: 64dp; height: 64dp;"/>
+		<div id="LogoLink" class="jucePos juceTextButton juceHyperlinkButton txt9" url="https://github.com/vitzen" style="left: 2990dp; top: 1410dp; width: 340dp; height: 190dp; line-height: 190dp;">&#160;</div>
+		<div id="PatchName" class="jucePos juceLabel txt1" style="left: 324dp; top: 1310dp; width: 390dp; height: 46dp; line-height: 46dp;">666</div>
+		<div id="FocusedParameterValue" class="jucePos juceLabel simp_lcd_value" style="left: 574dp; top: 1368dp; width: 140dp; height: 40dp; line-height: 40dp;">-42</div>
+		<div id="FocusedParameterName" class="jucePos juceLabel simp_lcd_name" style="left: 324dp; top: 1368dp; width: 240dp; height: 40dp; line-height: 40dp;">Osc</div>
+		<img id="page_1_main" class="jucePos" src="panel_1_main.png" tabgroup="pages" tabpage="0" style="left: 14dp; top: 24dp; width: 3314dp; height: 1232dp;">
+			<knob id="O2PitchSens" class="jucePos juceRotary knob" data-model="partCurrent" param="O2PitchSens" style="left: 1423dp; top: 188dp; width: 152dp; height: 152dp;"/>
+			<knob id="O2PitchFineSens" class="jucePos juceRotary knob" data-model="partCurrent" param="O2PitchFineSens" style="left: 1423dp; top: 586dp; width: 152dp; height: 152dp;"/>
+			<knob id="MixSens" class="jucePos juceRotary knob" data-model="partCurrent" param="MixSens" style="left: 1702dp; top: 1022dp; width: 152dp; height: 152dp;"/>
+			<knob id="CutoffSens" class="jucePos juceRotary knob" data-model="partCurrent" param="CutoffSens" style="left: 2092dp; top: 1022dp; width: 152dp; height: 152dp;"/>
+			<knob id="ResonanceSens" class="jucePos juceRotary knob" data-model="partCurrent" param="ResonanceSens" style="left: 2332dp; top: 1022dp; width: 152dp; height: 152dp;"/>
+			<knob id="FilterEnvAmountSens" class="jucePos juceRotary knob" data-model="partCurrent" param="FilterEnvAmountSens" style="left: 2572dp; top: 1022dp; width: 152dp; height: 152dp;"/>
+			<knob id="FmDepthSens" class="jucePos juceRotary knob" data-model="partCurrent" param="FmDepthSens" style="left: 1068dp; top: 586dp; width: 152dp; height: 152dp;"/>
+			<knob id="PWSens" class="jucePos juceRotary knob" data-model="partCurrent" param="PWSens" style="left: 1068dp; top: 1022dp; width: 152dp; height: 152dp;"/>
+			<knob id="FilterEnvASens" class="jucePos juceRotary knob" data-model="partCurrent" param="FilterEnvASens" style="left: 2092dp; top: 520dp; width: 152dp; height: 152dp;"/>
+			<knob id="FilterEnvDSens" class="jucePos juceRotary knob" data-model="partCurrent" param="FilterEnvDSens" style="left: 2332dp; top: 520dp; width: 152dp; height: 152dp;"/>
+			<knob id="FilterEnvSSens" class="jucePos juceRotary knob" data-model="partCurrent" param="FilterEnvSSens" style="left: 2572dp; top: 520dp; width: 152dp; height: 152dp;"/>
+			<knob id="FilterEnvRSens" class="jucePos juceRotary knob" data-model="partCurrent" param="FilterEnvRSens" style="left: 2812dp; top: 520dp; width: 152dp; height: 152dp;"/>
+			<knob id="AmpEnvASens" class="jucePos juceRotary knob" data-model="partCurrent" param="AmpEnvASens" style="left: 2092dp; top: 94dp; width: 152dp; height: 152dp;"/>
+			<knob id="AmpEnvDSens" class="jucePos juceRotary knob" data-model="partCurrent" param="AmpEnvDSens" style="left: 2332dp; top: 94dp; width: 152dp; height: 152dp;"/>
+			<knob id="AmpEnvSSens" class="jucePos juceRotary knob" data-model="partCurrent" param="AmpEnvSSens" style="left: 2572dp; top: 94dp; width: 152dp; height: 152dp;"/>
+			<knob id="AmpEnvRSens" class="jucePos juceRotary knob" data-model="partCurrent" param="AmpEnvRSens" style="left: 2812dp; top: 94dp; width: 152dp; height: 152dp;"/>
+			<knob id="GainSens" class="jucePos juceRotary knob" data-model="partCurrent" param="GainSens" style="left: 3052dp; top: 94dp; width: 152dp; height: 152dp;"/>
+			<knob id="ModEnvASens" class="jucePos juceRotary knob" data-model="partCurrent" param="ModEnvASens" style="left: 54dp; top: 1022dp; width: 152dp; height: 152dp;"/>
+			<knob id="ModEnvDSens" class="jucePos juceRotary knob" data-model="partCurrent" param="ModEnvDSens" style="left: 214dp; top: 1022dp; width: 152dp; height: 152dp;"/>
+			<knob id="ModEnvLevelSens" class="jucePos juceRotary knob" data-model="partCurrent" param="ModEnvLevelSens" style="left: 765dp; top: 1022dp; width: 152dp; height: 152dp;"/>
+			<knob id="Lfo1RateSens" class="jucePos juceRotary knob" data-model="partCurrent" param="Lfo1RateSens" style="left: 53dp; top: 188dp; width: 152dp; height: 152dp;"/>
+			<knob id="Lfo1LevelSens" class="jucePos juceRotary knob" data-model="partCurrent" param="Lfo1LevelSens" style="left: 765dp; top: 188dp; width: 152dp; height: 152dp;"/>
+			<knob id="Gain" class="jucePos juceRotary knob1" data-model="partCurrent" param="Gain" style="left: 3052dp; top: 94dp; width: 152dp; height: 152dp;"/>
+			<knob id="AmpEnvA" class="jucePos juceRotary knob1" data-model="partCurrent" param="AmpEnvA" style="left: 2092dp; top: 94dp; width: 152dp; height: 152dp;"/>
+			<knob id="AmpEnvD" class="jucePos juceRotary knob1" data-model="partCurrent" param="AmpEnvD" style="left: 2332dp; top: 94dp; width: 152dp; height: 152dp;"/>
+			<knob id="AmpEnvS" class="jucePos juceRotary knob1" data-model="partCurrent" param="AmpEnvS" style="left: 2572dp; top: 94dp; width: 152dp; height: 152dp;"/>
+			<knob id="AmpEnvR" class="jucePos juceRotary knob1" data-model="partCurrent" param="AmpEnvR" style="left: 2812dp; top: 94dp; width: 152dp; height: 152dp;"/>
+			<knob id="FmDepth" class="jucePos juceRotary knob1" data-model="partCurrent" param="FmDepth" style="left: 1068dp; top: 586dp; width: 152dp; height: 152dp;"/>
+			<button id="O1Waveform_1" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="O1Waveform" valueOn="3" style="left: 1057dp; top: 166dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 154dp; height: 64dp;"/>
+			</button>
+			<button id="O1Waveform_2" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="O1Waveform" valueOn="2" style="left: 1057dp; top: 232dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 154dp; height: 64dp;"/>
+			</button>
+			<button id="O1Waveform_3" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="O1Waveform" valueOn="1" style="left: 1057dp; top: 298dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 154dp; height: 64dp;"/>
+			</button>
+			<button id="O1Waveform_4" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="O1Waveform" valueOn="0" style="left: 1057dp; top: 364dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 154dp; height: 64dp;"/>
+			</button>
+			<knob id="O2PitchFine" class="jucePos juceRotary knob2" data-model="partCurrent" param="O2PitchFine" style="left: 1423dp; top: 586dp; width: 152dp; height: 152dp;"/>
+			<knob id="O2Pitch" class="jucePos juceRotary knob2" data-model="partCurrent" param="O2Pitch" style="left: 1423dp; top: 188dp; width: 152dp; height: 152dp;"/>
+			<button id="O2Pitch_LED" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 1467dp; top: 100dp; width: 64dp; height: 64dp;"/>
+			<button id="O2Waveform_1" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="O2Waveform" valueOn="2" style="left: 1746dp; top: 166dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 154dp; height: 64dp;"/>
+			</button>
+			<button id="O2Waveform_2" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="O2Waveform" valueOn="1" style="left: 1746dp; top: 232dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 154dp; height: 64dp;"/>
+			</button>
+			<button id="O2Waveform_3" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="O2Waveform" valueOn="0" style="left: 1746dp; top: 298dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 154dp; height: 64dp;"/>
+			</button>
+			<button id="O2Waveform_4" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="O2Waveform" valueOn="3" style="left: 1746dp; top: 364dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 209dp; height: 64dp;"/>
+			</button>
+			<button id="O2Keytrack" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="O2Keytrack" style="left: 1746dp; top: 432dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 277dp; height: 64dp;"/>
+			</button>
+			<knob id="Mix" class="jucePos juceRotary knob2" data-model="partCurrent" param="Mix" style="left: 1702dp; top: 1022dp; width: 152dp; height: 152dp;"/>
+			<knob id="PW" class="jucePos juceRotary knob1" data-model="partCurrent" param="PW" style="left: 1068dp; top: 1022dp; width: 152dp; height: 152dp;"/>
+			<button id="Sync" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Sync" style="left: 1404dp; top: 1000dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 192dp; height: 64dp;"/>
+			</button>
+			<button id="RingMod" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="RingMod" style="left: 1404dp; top: 934dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 260dp; height: 64dp;"/>
+			</button>
+			<knob id="Cutoff" class="jucePos juceRotary knob1" data-model="partCurrent" param="Cutoff" style="left: 2092dp; top: 1022dp; width: 152dp; height: 152dp;"/>
+			<knob id="Resonance" class="jucePos juceRotary knob1" data-model="partCurrent" param="Resonance" style="left: 2332dp; top: 1022dp; width: 152dp; height: 152dp;"/>
+			<knob id="FilterEnvAmount" class="jucePos juceRotary knob1" data-model="partCurrent" param="FilterEnvAmount" style="left: 2572dp; top: 1022dp; width: 152dp; height: 152dp;"/>
+			<knob id="FilterEnvA" class="jucePos juceRotary knob1" data-model="partCurrent" param="FilterEnvA" style="left: 2092dp; top: 520dp; width: 152dp; height: 152dp;"/>
+			<knob id="FilterEnvD" class="jucePos juceRotary knob1" data-model="partCurrent" param="FilterEnvD" style="left: 2332dp; top: 520dp; width: 152dp; height: 152dp;"/>
+			<knob id="FilterEnvS" class="jucePos juceRotary knob1" data-model="partCurrent" param="FilterEnvS" style="left: 2572dp; top: 520dp; width: 152dp; height: 152dp;"/>
+			<knob id="FilterEnvR" class="jucePos juceRotary knob1" data-model="partCurrent" param="FilterEnvR" style="left: 2812dp; top: 520dp; width: 152dp; height: 152dp;"/>
+			<button id="FilterVelocity" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="FilterVelocity" style="left: 2558dp; top: 868dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 260dp; height: 64dp;"/>
+			</button>
+			<button id="FilterKeytrack_1" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="FilterKeytrack" valueOn="0" style="left: 2778dp; top: 802dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 175dp; height: 64dp;"/>
+			</button>
+			<button id="FilterKeytrack_2" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="FilterKeytrack" valueOn="1" style="left: 2778dp; top: 868dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 175dp; height: 64dp;"/>
+			</button>
+			<button id="FilterKeytrack_3" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="FilterKeytrack" valueOn="2" style="left: 2778dp; top: 934dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 175dp; height: 64dp;"/>
+			</button>
+			<button id="FilterKeytrack_4" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="FilterKeytrack" valueOn="3" style="left: 2778dp; top: 1000dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 192dp; height: 64dp;"/>
+			</button>
+			<button id="FilterType_1" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="FilterType" valueOn="2" style="left: 2998dp; top: 432dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 260dp; height: 64dp;"/>
+			</button>
+			<button id="FilterType_2" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="FilterType" valueOn="1" style="left: 2998dp; top: 498dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 260dp; height: 64dp;"/>
+			</button>
+			<button id="FilterType_3" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="FilterType" valueOn="0" style="left: 2998dp; top: 564dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 260dp; height: 64dp;"/>
+			</button>
+			<button id="FilterType_4" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="FilterType" valueOn="3" style="left: 2998dp; top: 630dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 158dp; height: 64dp;"/>
+			</button>
+			<button id="FilterType_5" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="FilterType" valueOn="4" style="left: 2998dp; top: 696dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 294dp; height: 64dp;"/>
+			</button>
+			<button id="FilterType_6" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="FilterType" valueOn="5" style="left: 2998dp; top: 762dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 209dp; height: 64dp;"/>
+			</button>
+			<button id="Distortion" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Distortion" style="left: 2998dp; top: 1000dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 294dp; height: 64dp;"/>
+			</button>
+			<input id="PerfLfo1SyncA" class="jucePos sliderH juceSlider juceSliderH" data-model="partCurrent" param="PerfLfo1SyncA" type="range" style="left: 576dp; top: 8dp; width: 140dp; height: 40dp;"/>
+			<knob id="Lfo1Rate" class="jucePos juceRotary knob1" data-model="partCurrent" param="Lfo1Rate" style="left: 53dp; top: 188dp; width: 152dp; height: 152dp;"/>
+			<knob id="Lfo1Level" class="jucePos juceRotary knob1" data-model="partCurrent" param="Lfo1Level" style="left: 765dp; top: 188dp; width: 152dp; height: 152dp;"/>
+			<button id="Lfo1Waveform_1" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo1Waveform" valueOn="4" style="left: 258dp; top: 100dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 154dp; height: 64dp;"/>
+			</button>
+			<button id="Lfo1Waveform_2" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo1Waveform" valueOn="2" style="left: 258dp; top: 166dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 154dp; height: 64dp;"/>
+			</button>
+			<button id="Lfo1Waveform_3" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo1Waveform" valueOn="0" style="left: 258dp; top: 232dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 154dp; height: 64dp;"/>
+			</button>
+			<button id="Lfo1Waveform_4" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo1Waveform" valueOn="3" style="left: 258dp; top: 298dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 154dp; height: 64dp;"/>
+			</button>
+			<button id="Lfo1Waveform_5" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo1Waveform" valueOn="1" style="left: 258dp; top: 364dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 154dp; height: 64dp;"/>
+			</button>
+			<button id="Lfo1Dest_1" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo1Dest" valueOn="4" style="left: 502dp; top: 100dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 158dp; height: 64dp;"/>
+			</button>
+			<button id="Lfo1Dest_2" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo1Dest" valueOn="2" style="left: 502dp; top: 166dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 209dp; height: 64dp;"/>
+			</button>
+			<button id="Lfo1Dest_3" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo1Dest" valueOn="0" style="left: 502dp; top: 232dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 158dp; height: 64dp;"/>
+			</button>
+			<button id="Lfo1Dest_4" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo1Dest" valueOn="3" style="left: 502dp; top: 298dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 243dp; height: 64dp;"/>
+			</button>
+			<button id="Lfo1Dest_5" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo1Dest" valueOn="1" style="left: 502dp; top: 364dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 226dp; height: 64dp;"/>
+			</button>
+			<img id="LFO2" class="jucePos" data-class-juceConditionDisabled="!((Lfo2Dest_value >= 3 && Lfo2Dest_value <= 4) || Lfo2Dest_value == 7)" data-model="partCurrent" src="panel_1_main_lfo2.png" style="left: 0dp; top: 464dp; width: 980dp; height: 450dp;">
+				<button id="Lfo2Dest_LFO2_OSC1+2" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo2Dest" valueOn="4" style="left: 258dp; top: 100dp; width: 64dp; height: 64dp;">
+					<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 243dp; height: 64dp;"/>
+				</button>
+				<button id="Lfo2Dest_LFO2_AMP" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo2Dest" valueOn="3" style="left: 258dp; top: 166dp; width: 64dp; height: 64dp;">
+					<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 175dp; height: 64dp;"/>
+				</button>
+				<button id="Lfo2Dest_LFO2_FILTER" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo2Dest" valueOn="7" style="left: 258dp; top: 232dp; width: 64dp; height: 64dp;">
+					<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 226dp; height: 64dp;"/>
+				</button>
+			</img>
+			<img id="ARP" class="jucePos" data-class-juceConditionDisabled="!((Lfo2Dest_value >= 0 && Lfo2Dest_value <= 2) || (Lfo2Dest_value >= 5 && Lfo2Dest_value <= 6) || Lfo2Dest_value == 8)" data-model="partCurrent" src="panel_1_main_arpeggiator.png" style="left: 0dp; top: 464dp; width: 980dp; height: 450dp;">
+				<button id="Lfo2Dest_LFO2_ECHO" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo2Dest" valueOn="6" style="left: 258dp; top: 100dp; width: 64dp; height: 64dp;">
+					<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 192dp; height: 64dp;"/>
+				</button>
+				<button id="Lfo2Dest_LFO2_UP" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo2Dest" valueOn="1" style="left: 258dp; top: 166dp; width: 64dp; height: 64dp;">
+					<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 158dp; height: 64dp;"/>
+				</button>
+				<button id="Lfo2Dest_LFO2_DOWN" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo2Dest" valueOn="0" style="left: 258dp; top: 232dp; width: 64dp; height: 64dp;">
+					<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 192dp; height: 64dp;"/>
+				</button>
+				<button id="Lfo2Dest_LFO2_UP_DOWN" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo2Dest" valueOn="2" style="left: 258dp; top: 298dp; width: 64dp; height: 64dp;">
+					<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 175dp; height: 64dp;"/>
+				</button>
+				<button id="Lfo2Dest_LFO2_RANDOM" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Lfo2Dest" valueOn="5" style="left: 258dp; top: 364dp; width: 64dp; height: 64dp;">
+					<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 226dp; height: 64dp;"/>
+				</button>
+				<img id="ArpHoldLabel" class="jucePos" src="arp_hold.png" style="left: 0dp; top: 0dp; width: 1dp; height: 1dp;"/>
+				<button id="ArpHold" class="jucePos juceButton simp_button_small" isToggle="0" style="left: 502dp; top: 100dp; width: 64dp; height: 64dp;">
+					<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 192dp; height: 64dp;"/>
+				</button>
+			</img>
+			<input id="PerfLfo2SyncA" class="jucePos sliderH juceSlider juceSliderH" data-model="partCurrent" param="PerfLfo2SyncA" type="range" style="left: 576dp; top: 472dp; width: 140dp; height: 40dp;"/>
+			<button id="ArpEnabled" class="jucePos juceButton simp_button_small" isToggle="1" style="left: 502dp; top: 630dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 175dp; height: 64dp;"/>
+			</button>
+			<knob id="Lfo2RateSense" class="jucePos juceRotary knob" data-model="partCurrent" param="Lfo2RateSens" style="left: 53dp; top: 652dp; width: 152dp; height: 152dp;"/>
+			<knob id="ArpRangeSens" class="jucePos juceRotary knob" data-model="partCurrent" param="ArpRangeSens" style="left: 765dp; top: 652dp; width: 152dp; height: 152dp;"/>
+			<knob id="Lfo2Rate" class="jucePos juceRotary knob1" data-model="partCurrent" param="Lfo2Rate" style="left: 53dp; top: 652dp; width: 152dp; height: 152dp;"/>
+			<knob id="ArpRange" class="jucePos juceRotary knob1" data-model="partCurrent" param="ArpRange" style="left: 765dp; top: 652dp; width: 152dp; height: 152dp;"/>
+			<knob id="ModEnvA" class="jucePos juceRotary knob1" data-model="partCurrent" param="ModEnvA" style="left: 54dp; top: 1022dp; width: 152dp; height: 152dp;"/>
+			<knob id="ModEnvD" class="jucePos juceRotary knob1" data-model="partCurrent" param="ModEnvD" style="left: 214dp; top: 1022dp; width: 152dp; height: 152dp;"/>
+			<knob id="ModEnvLevel" class="jucePos juceRotary knob2" data-model="partCurrent" param="ModEnvLevel" style="left: 765dp; top: 1022dp; width: 152dp; height: 152dp;"/>
+			<button id="ModEnvDest_1" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ModEnvDest" valueOn="1" style="left: 560dp; top: 1000dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 158dp; height: 64dp;"/>
+			</button>
+			<button id="ModEnvDest_2" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ModEnvDest" valueOn="2" style="left: 560dp; top: 1066dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 158dp; height: 64dp;"/>
+			</button>
+			<button id="ModEnvDest_3" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="ModEnvDest" valueOn="0" style="left: 560dp; top: 1132dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 209dp; height: 64dp;"/>
+			</button>
+		</img>
+		<div id="page_2_browser" class="jucePos" tabgroup="pages" tabpage="1" style="left: 14dp; top: 24dp; width: 3314dp; height: 1232dp; decorator: image(panel_2_browser.png scale-none left top);">
+			<div id="container-patchmanager" class="jucePos" style="left: 14dp; top: 80dp; width: 3286dp; height: 1134dp;">
+				<template src="patchmanager"/>
+			</div>
+		</div>
+		<div id="page_3_perf" class="jucePos" tabgroup="pages" tabpage="2" style="left: 14dp; top: 24dp; width: 3314dp; height: 1232dp; decorator: image(panel_3_perf.png scale-none left top);">
+			<combo id="PerfMidiChannelA_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfMidiChannelA" style="left: 368dp; top: 100dp; width: 96dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 94dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfMidiChannelB_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfMidiChannelB" style="left: 1022dp; top: 100dp; width: 96dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 94dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfMidiChannelC_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfMidiChannelC" style="left: 1676dp; top: 100dp; width: 96dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 94dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfMidiChannelD_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfMidiChannelD" style="left: 2330dp; top: 100dp; width: 96dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 94dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfLfo1SyncA_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfLfo1SyncA" style="left: 210dp; top: 190dp; width: 93dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 91dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfLfo1SyncB_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfLfo1SyncB" style="left: 864dp; top: 190dp; width: 93dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 91dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfLfo1SyncC_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfLfo1SyncC" style="left: 1518dp; top: 190dp; width: 93dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 91dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfLfo1SyncD_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfLfo1SyncD" style="left: 2172dp; top: 190dp; width: 93dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 91dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfLfo2SyncA_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfLfo2SyncA" style="left: 490dp; top: 190dp; width: 89dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 87dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfLfo2SyncB_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfLfo2SyncB" style="left: 1144dp; top: 190dp; width: 89dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 87dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfLfo2SyncC_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfLfo2SyncC" style="left: 1798dp; top: 190dp; width: 89dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 87dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfLfo2SyncD_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfLfo2SyncD" style="left: 2452dp; top: 190dp; width: 89dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 87dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<button id="PerfFilterEnvTriggerA" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="PerfFilterEnvTriggerA" style="left: 50dp; top: 280dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 410dp; height: 64dp;"/>
+			</button>
+			<button id="PerfFilterEnvTriggerB" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="PerfFilterEnvTriggerB" style="left: 704dp; top: 280dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 410dp; height: 64dp;"/>
+			</button>
+			<button id="PerfFilterEnvTriggerC" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="PerfFilterEnvTriggerC" style="left: 1358dp; top: 280dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 410dp; height: 64dp;"/>
+			</button>
+			<button id="PerfFilterEnvTriggerD" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="PerfFilterEnvTriggerD" style="left: 2012dp; top: 280dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 410dp; height: 64dp;"/>
+			</button>
+			<combo id="PerfFilterEnvTriggerMidiChannelA_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfFilterEnvTriggerMidiChannelA" style="left: 242dp; top: 365dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfFilterEnvTriggerMidiChannelB_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfFilterEnvTriggerMidiChannelB" style="left: 896dp; top: 365dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfFilterEnvTriggerMidiChannelC_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfFilterEnvTriggerMidiChannelC" style="left: 1550dp; top: 365dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfFilterEnvTriggerMidiChannelD_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfFilterEnvTriggerMidiChannelD" style="left: 2204dp; top: 365dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfFilterEnvTriggerNoteNumberA_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfFilterEnvTriggerNoteNumberA" style="left: 518dp; top: 365dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfFilterEnvTriggerNoteNumberB_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfFilterEnvTriggerNoteNumberB" style="left: 1172dp; top: 365dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfFilterEnvTriggerNoteNumberC_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfFilterEnvTriggerNoteNumberC" style="left: 1826dp; top: 365dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfFilterEnvTriggerNoteNumberD_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfFilterEnvTriggerNoteNumberD" style="left: 2480dp; top: 365dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<button id="PerfAmpEnvTriggerA" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="PerfAmpEnvTriggerA" style="left: 50dp; top: 465dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 359dp; height: 64dp;"/>
+			</button>
+			<button id="PerfAmpEnvTriggerB" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="PerfAmpEnvTriggerB" style="left: 704dp; top: 465dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 359dp; height: 64dp;"/>
+			</button>
+			<button id="PerfAmpEnvTriggerC" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="PerfAmpEnvTriggerC" style="left: 1358dp; top: 465dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 359dp; height: 64dp;"/>
+			</button>
+			<button id="PerfAmpEnvTriggerD" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="PerfAmpEnvTriggerD" style="left: 2012dp; top: 465dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 359dp; height: 64dp;"/>
+			</button>
+			<combo id="PerfAmpEnvTriggerMidiChannelA_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfAmpEnvTriggerMidiChannelA" style="left: 242dp; top: 550dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfAmpEnvTriggerMidiChannelB_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfAmpEnvTriggerMidiChannelB" style="left: 896dp; top: 550dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfAmpEnvTriggerMidiChannelC_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfAmpEnvTriggerMidiChannelC" style="left: 1550dp; top: 550dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfAmpEnvTriggerMidiChannelD_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfAmpEnvTriggerMidiChannelD" style="left: 2204dp; top: 550dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfFilterEnvTriggerNoteNumberA_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfFilterEnvTriggerNoteNumberA" style="left: 518dp; top: 550dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfFilterEnvTriggerNoteNumberB_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfFilterEnvTriggerNoteNumberB" style="left: 1172dp; top: 550dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfFilterEnvTriggerNoteNumberC_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfFilterEnvTriggerNoteNumberC" style="left: 1826dp; top: 550dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfFilterEnvTriggerNoteNumberD_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfFilterEnvTriggerNoteNumberD" style="left: 2480dp; top: 550dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<button id="PerfMorfTriggerA" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="PerfMorfTriggerA" style="left: 50dp; top: 650dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 393dp; height: 64dp;"/>
+			</button>
+			<button id="PerfMorfTriggerB" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="PerfMorfTriggerB" style="left: 704dp; top: 650dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 393dp; height: 64dp;"/>
+			</button>
+			<button id="PerfMorfTriggerC" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="PerfMorfTriggerC" style="left: 1358dp; top: 650dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 393dp; height: 64dp;"/>
+			</button>
+			<button id="PerfMorfTriggerD" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="PerfMorfTriggerD" style="left: 2012dp; top: 650dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 393dp; height: 64dp;"/>
+			</button>
+			<combo id="PerfMorfTriggerMidiChannelA_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfMorfTriggerMidiChannelA" style="left: 242dp; top: 735dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfMorfTriggerMidiChannelB_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfMorfTriggerMidiChannelB" style="left: 896dp; top: 735dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfMorfTriggerMidiChannelC_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfMorfTriggerMidiChannelC" style="left: 1550dp; top: 735dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfMorfTriggerMidiChannelD_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfMorfTriggerMidiChannelD" style="left: 2204dp; top: 735dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfMorfTriggerNoteNumberA_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfMorfTriggerNoteNumberA" style="left: 518dp; top: 735dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfMorfTriggerNoteNumberB_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfMorfTriggerNoteNumberB" style="left: 1172dp; top: 735dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfMorfTriggerNoteNumberC_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfMorfTriggerNoteNumberC" style="left: 1826dp; top: 735dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfMorfTriggerNoteNumberD_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfMorfTriggerNoteNumberD" style="left: 2480dp; top: 735dp; width: 62dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 60dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfChannelPressureAmountA_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfChannelPressureAmountA" style="left: 405dp; top: 860dp; width: 174dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 172dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfChannelPressureAmountB_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfChannelPressureAmountB" style="left: 1059dp; top: 860dp; width: 174dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 172dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfChannelPressureAmountC_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfChannelPressureAmountC" style="left: 1713dp; top: 860dp; width: 174dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 172dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfChannelPressureAmountD_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfChannelPressureAmountD" style="left: 2367dp; top: 860dp; width: 174dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 172dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfChannelPressureDestA_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfChannelPressureDestA" style="left: 363dp; top: 950dp; width: 216dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 214dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfChannelPressureDestB_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfChannelPressureDestB" style="left: 1017dp; top: 950dp; width: 216dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 214dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfChannelPressureDestC_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfChannelPressureDestC" style="left: 1671dp; top: 950dp; width: 216dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 214dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfChannelPressureDestD_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfChannelPressureDestD" style="left: 2325dp; top: 950dp; width: 216dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 214dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfExpressionPedalAmountA_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfExpressionPedalAmountA" style="left: 398dp; top: 1040dp; width: 181dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 179dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfExpressionPedalAmountB_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfExpressionPedalAmountB" style="left: 1052dp; top: 1040dp; width: 181dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 179dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfExpressionPedalAmountC_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfExpressionPedalAmountC" style="left: 1706dp; top: 1040dp; width: 181dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 179dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfExpressionPedalAmountD_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfExpressionPedalAmountD" style="left: 2360dp; top: 1040dp; width: 181dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 179dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfExpressionPedalDestA_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfExpressionPedalDestA" style="left: 356dp; top: 1130dp; width: 223dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 221dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfExpressionPedalDestB_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfExpressionPedalDestB" style="left: 1010dp; top: 1130dp; width: 223dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 221dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfExpressionPedalDestC_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfExpressionPedalDestC" style="left: 1664dp; top: 1130dp; width: 223dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 221dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfExpressionPedalDestD_CMB" class="jucePos txtCombo" data-model="partCurrent" param="PerfExpressionPedalDestD" style="left: 2318dp; top: 1130dp; width: 223dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 221dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<knob id="PerfMasterTune" class="jucePos juceRotary knob2" data-model="partCurrent" param="PerfMasterTune" style="left: 2740dp; top: 140dp; width: 152dp; height: 152dp;"/>
+			<knob id="PerfBendRange" class="jucePos juceRotary knob1" data-model="partCurrent" param="PerfBendRange" style="left: 3038dp; top: 140dp; width: 152dp; height: 152dp;"/>
+			<button id="PerfKeyboardSplit" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="PerfKeyboardSplit" style="left: 2666dp; top: 357dp; width: 64dp; height: 64dp;">
+				<buttonhittest class="jucePos" style="left: 0dp; top: 0dp; width: 342dp; height: 64dp;"/>
+			</button>
+			<combo id="PerfSplitPoint" class="jucePos txtCombo" data-model="partCurrent" param="PerfSplitPoint" style="left: 2829dp; top: 472dp; width: 424dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 422dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfOutModeAB" class="jucePos txtCombo" style="left: 2909dp; top: 600dp; width: 344dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 342dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="PerfOutModeCD" class="jucePos txtCombo" style="left: 2914dp; top: 690dp; width: 339dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 337dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="MidiIn" class="jucePos txtCombo" style="left: 2789dp; top: 860dp; width: 464dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 462dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+			<combo id="MidiOut" class="jucePos txtCombo" style="left: 2809dp; top: 950dp; width: 444dp; height: 50dp; line-height: 50dp; text-align: center;">
+				<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 442dp; text-align: center; height: 33dp; pointer-events: none;">MIDI</combotext>
+			</combo>
+		</div>
+		<div id="VersionNumber" class="jucePos juceLabel txt5" style="left: 3000dp; top: 1658dp; width: 90dp; height: 32dp; line-height: 32dp;">1.3.2.13</div>
+		<combo id="RomSelector" class="jucePos txt5" style="left: 3095dp; top: 1658dp; width: 215dp; height: 32dp; line-height: 32dp;">
+			<combotext class="jucePos" style="left: 1dp; top: 1dp; width: 340dp; height: 30dp; pointer-events: none;">rom.bin</combotext>
+		</combo>
+		<div id="FocusedParameterTooltip" class="jucePos juceLabel txt2" offsetY="25" style="left: 1230dp; top: 1340dp; width: 80dp; height: 45dp; background-color: #220303;line-height: 45dp;"/>
+	</body>
+</rml>
