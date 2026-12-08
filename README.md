@@ -76,12 +76,16 @@ or
 - SOL: `95NaxDxWU6VQhChjq7sAxZsUECuejmkxpCsm6bZkuJ2x`
 
 or
+
 If you are from Russia, you can donate me using  (Sberbank online)
 
-  Sbp (Sberbank Online):
-  <a href="https://sberbank.com" target="_blank" rel="noopener noreferrer">
-  +7(967)-670-67-47
-  </a>
+
+
+**Открыть приложение банка:**
+* 🟢 [СберБанк Онлайн](https://sberbank.com) *(номер подставится автоматически)*
+* 🟡 [Т-Банк](https://tbank.ru) *(откроется экран переводов — вставьте скопированный номер)*
+* 🔴 [Альфа-Банк](https://alfabank.ru) *(вставьте скопированный номер)*
+
 
 
 ---
