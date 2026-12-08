@@ -75,6 +75,10 @@ or
 - USDC: `0xd773f4eefd7FcBF25F535649a59224D7a224b7D7`
 - SOL: `95NaxDxWU6VQhChjq7sAxZsUECuejmkxpCsm6bZkuJ2x`
 
+or
+If you are in Russia, you can donate me using  (Sberbank online)
+- SBP (Sberbank Online): `phone number +7(967)-670-67-47` 
+
 ---
 
 ## 👤 Author
