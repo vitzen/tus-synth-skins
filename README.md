@@ -75,7 +75,8 @@ If you like this work, you can support the developer:
 * **SOL:** `95NaxDxWU6VQhChjq7sAxZsUECuejmkxpCsm6bZkuJ2x`
   
 Если проект оказался полезным, вы можете отправить донат по СБП или картой любого банка:
--👉 **[Отправить донат через CloudTips](https://pay.cloudtips.ru/p/29259db6)**
+
+👉 **[Отправить донат через CloudTips](https://pay.cloudtips.ru/p/29259db6)**
 
 ---
 
