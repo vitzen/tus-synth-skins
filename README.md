@@ -61,6 +61,7 @@ The skin changes the look of the interface, but keeps all functionality intact.
 
 <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/nodalred2x/screenshots/04.png?raw=true" alt="04.png" width="220" />
 
+---
 
 ### ☕ Support the project
 
@@ -73,6 +74,7 @@ If you like this work, you can support the developer:
 * **USDC (ERC-20):** `0xd773f4eefd7FcBF25F535649a59224D7a224b7D7`
 * **SOL:** `95NaxDxWU6VQhChjq7sAxZsUECuejmkxpCsm6bZkuJ2x`
 
+---
 
 ### 💖 Поддержка проекта
 
