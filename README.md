@@ -75,18 +75,12 @@ or
 - USDC: `0xd773f4eefd7FcBF25F535649a59224D7a224b7D7`
 - SOL: `95NaxDxWU6VQhChjq7sAxZsUECuejmkxpCsm6bZkuJ2x`
 
-or
 
-If you are from Russia, you can donate me using  (Sberbank online)
+### 💖 Поддержка проекта
 
+Если проект оказался полезным, вы можете отправить донат по СБП или картой любого банка:
 
-
-**Открыть приложение банка:**
-* 🟢 [СберБанк Онлайн](https://sberbank.com) *(номер подставится автоматически)*
-* 🟡 [Т-Банк](https://tbank.ru) *(откроется экран переводов — вставьте скопированный номер)*
-* 🔴 [Альфа-Банк](https://alfabank.ru) *(вставьте скопированный номер)*
-
-
+👉 **[Отправить донат через CloudTips](https://pay.cloudtips.ru/p/29259db6)**
 
 ---
 
