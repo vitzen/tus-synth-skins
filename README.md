@@ -63,7 +63,7 @@ The skin changes the look of the interface, but keeps all functionality intact.
 
 ---
 
-### ☕ Support the project | 💖 Поддержка проекта
+## ☕ Support the project | 💖 Поддержка проекта
 
 If you like this work, you can support the developer:
 
@@ -79,7 +79,7 @@ If you like this work, you can support the developer:
 
 ---
 
-### 👤 Author
+## 👤 Author
 
 **Vitalii Zenkov (KYOTO)** — backend developer and musician.
 
@@ -93,7 +93,7 @@ If you like this work, you can support the developer:
 
 ---
 
-### 🎛️ Supported synthesizers
+## 🎛️ Supported synthesizers
 
 | Synthesizer | Last version | Release notes |
 |---|---|---|
