@@ -274,6 +274,8 @@
 <combo id="ArpMode" class="jucePos txt" param="ArpMode" data-model="plugin" data-class-juceConditionDisabled="deviceModel!='keyboard'" style="left: 3342dp; top: 1770dp; width: 200dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 14dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none;"></combotext></combo>
 <combo id="ArpMode" class="jucePos txt" param="ArpMode" data-model="plugin" data-class-juceConditionDisabled="deviceModel!='rack'" style="left: 3342dp; top: 1770dp; width: 200dp; height: 50dp; line-height: 50dp;"><combotext class="jucePos" style="left: 14dp; top: 0dp; width: 150dp; height: 50dp; pointer-events: none;"></combotext></combo>
 </div>
+		<div id="FocusedParameterTooltip" class="jucePos juceLabel txt2" offsetY="25" style="left: 1230dp; top: 1340dp; width: 80dp; height: 45dp; background-color: #1c120c;line-height: 45dp;"/>
+
 <!-- END -->
 </body>
 </rml>
