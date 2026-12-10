@@ -62,6 +62,11 @@ The skin changes the look of the interface, but keeps all functionality intact.
 <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/nodalred2x/screenshots/04.png?raw=true" alt="04.png" width="220" />
 
 ---
+<img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/je8086/screenshots/01.png?raw=true" alt="01.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/je8086/screenshots/02.png?raw=true" alt="02.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/je8086/screenshots/03.png?raw=true" alt="03.png" width="220" />
+
+<img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/je8086/screenshots/04.png?raw=true" alt="04.png" width="220" />
+
+---
 
 ## ☕ Support the project | 💖 Поддержка проекта
 
@@ -102,6 +107,7 @@ If you like this work, you can support the developer:
 | Vavra | v0.2.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/vavra/v0.2.0) |
 | Osirus | v0.1.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/osirus/v0.1.0) |
 | NodalRed2X | v0.1.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/nodalred2x/v0.1.0) |
-| JE8086 | | In progress |
+| JE8086 | v0.1.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/je8086/v0.1.0) |
+| OsTIrus | | In progress |
 
   
