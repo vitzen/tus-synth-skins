@@ -254,3 +254,31 @@ Clean, minimal re-design интерфейса Xenia. Цель — спокойн
 
 ### Файлы
 - `Simpless_NodalRed2X/*` (39 файлов)
+
+## Скин Simpless (JE-8086)
+
+### Автор
+Vitalii Zenkov (KYOTO) — kyotochillout@gmail.com
+
+### Описание
+Скин Simpless для синтезатора JE-8086 в стиле серии Simpless: мягкие скруглённые панели на тёмном фоне, кремовый текст, красный акцент, шрифт Gabarito. Поддерживает режимы Keyboard/Rack, страницы Main/Patch Browser/Voice Mod, Arpeggiator.
+
+### Структура папки `Simpless_Je8086/`
+
+| Файл / папка | Назначение |
+|---|---|
+| `Simpless.rml` | Разметка интерфейса (RML): глобальный блок, страницы Main/Patch Browser/Voice Mod, Arp |
+| `Simpless.rcss` | Таблица стилей (RCSS): спрайт-листы, классы ручек/кнопок/светодиодов, цветовая палитра |
+| `bgMain.png`, `pgMain.png`, `pgBrowser.png`, `pgVoice.png` | Фоновые изображения страниц |
+| `ovRack.png`, `ovKbd.png`, `ovRackTop.png`, `ovKbdTop.png` | Оверлеи rack/keyboard |
+| `kbMainUni*.png`, `kbMainBi*.png`, `kbMainKT*.png`, `kbRedUni*.png`, `kbWavetable*.png` | Спрайт-листы ручек |
+| `lbPlayParams*.png` | Большие ручки |
+| `simp_button*.png`, `buttonLEDclick.png`, `btBrowser.png`, `btWaveEditor.png` | Кнопки |
+| `led.png`, `ledMidi.png` | Светодиоды |
+| `slider*.png`, `sliderFill*.png` | Слайдеры |
+| `Gabarito-VariableFont_wght.ttf`, `OFL-Gabarito.txt` | Шрифт Gabarito (SIL OFL) |
+
+### Особенности
+- Контекстные подсказки (FocusedParameterTooltip) отключены: элемент с классом `txt2` скрыт через RCSS (`display: none`).
+- Панель цвета `#3a4660` (сине-серый).
+- Окно 3600 × 2008 dp.
