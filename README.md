@@ -103,7 +103,7 @@ If you like this work, you can support the developer:
 
 | Synthesizer | Last version | Release notes |
 |---|---|---|
-| Xenia | v0.4.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/xenia/v0.4.0) |
+| Xenia | v0.5.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/xenia/v0.5.0) |
 | Vavra | v0.2.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/vavra/v0.2.0) |
 | Osirus | v0.1.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/osirus/v0.1.0) |
 | NodalRed2X | v0.1.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/nodalred2x/v0.1.0) |
