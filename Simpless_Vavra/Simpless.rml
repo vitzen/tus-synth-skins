@@ -79,15 +79,15 @@
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">O2 Octave: {{ O2Octave_text }}</div>
 			<knob id="o2octave" class="jucePos juceRotary knob2" data-model="partCurrent" param="O2Octave" style="left: 164.233dp; top: 603dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">O2 Octave: {{ O2Octave_text }}</div>
-			<knob id="o2semi" class="jucePos juceRotary knob2" data-model="partCurrent" param="O2Semi" style="left: 44.1163dp; top: 797.927dp; width: 152dp; height: 152dp;"/>
+			<knob id="o2semi" class="jucePos juceRotary knob2" data-model="partCurrent" param="O2Semi" style="left: 44.1163dp; top: 795.127dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">O2 Semi: {{ O2Semi_text }}</div>
-			<knob id="o2detune" class="jucePos juceRotary knob2" data-model="partCurrent" param="O2Detune" style="left: 284.349dp; top: 797.927dp; width: 152dp; height: 152dp;"/>
+			<knob id="o2detune" class="jucePos juceRotary knob2" data-model="partCurrent" param="O2Detune" style="left: 284.349dp; top: 795.127dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">O2 Detune: {{ O2Detune_text }}</div>
 			<knob id="ledo2shape" class="jucePos juceRotary knob1" data-model="partCurrent" param="O2Shape" style="left: 594.582dp; top: 603dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">O2 Shape: {{ O2Shape_text }}</div>
 			<knob id="o2shape" class="jucePos juceRotary knob1" data-model="partCurrent" param="O2Shape" style="left: 594.582dp; top: 603dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">O2 Shape: {{ O2Shape_text }}</div>
-			<button id="toggleWithLED" class="jucePos juceButton simp_button" data-model="partCurrent" isToggle="1" param="Sync" style="left: 606.582dp; top: 810.107dp; width: 128dp; height: 128dp;"/>
+			<button id="toggleWithLED" class="jucePos juceButton simp_button" data-model="partCurrent" isToggle="1" param="Sync" style="left: 606.582dp; top: 807.207dp; width: 128dp; height: 128dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Sync: {{ Sync_value ? 'On' : 'Off' }}</div>
 			<knob id="o2pw" class="jucePos juceRotary knob1" data-model="partCurrent" param="O2PulseWidth" style="left: 904.814dp; top: 603dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">O2 Pulse Width: {{ O2PulseWidth_text }}</div>
@@ -137,7 +137,7 @@
 			</combo>
 			<knob id="o3fm" class="jucePos juceRotary knob1" data-model="partCurrent" param="O3FmAmount" style="left: 1505.4dp; top: 1116dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">O3 Fm Amount: {{ O3FmAmount_text }}</div>
-			<knob id="o1level" class="jucePos juceRotary knob1" data-model="partCurrent" param="O1Level" style="left: 1866.63dp; top: 84.5dp; width: 152dp; height: 152dp;"/>
+			<knob id="o1level" class="jucePos juceRotary knob1" data-model="partCurrent" param="O1Level" style="left: 1866.63dp; top: 90dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">O1 Level: {{ O1Level_text }}</div>
 			<knob id="o1balance" class="jucePos juceRotary knob2" data-model="partCurrent" param="O1Balance" style="left: 2019.46dp; top: 172.836dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">O1 Balance: {{ O1Balance_text }}</div>
@@ -147,7 +147,7 @@
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">O2 Balance: {{ O2Balance_text }}</div>
 			<knob id="o3volume" class="jucePos juceRotary knob1" data-model="partCurrent" param="O3Level" style="left: 1866.63dp; top: 662.832dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">O3 Level: {{ O3Level_text }}</div>
-			<knob id="o3balance" class="jucePos juceRotary knob2" data-model="partCurrent" param="O3Balance" style="left: 2019.46dp; top: 751.168dp; width: 152dp; height: 152dp;"/>
+			<knob id="o3balance" class="jucePos juceRotary knob2" data-model="partCurrent" param="O3Balance" style="left: 2019.46dp; top: 754.768dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">O3 Balance: {{ O3Balance_text }}</div>
 			<knob id="ringmodLevel" class="jucePos juceRotary knob1" data-model="partCurrent" param="RingModLevel" style="left: 1866.63dp; top: 951.998dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 742dp; top: -284dp;">Ring Mod Level: {{ RingModLevel_text }}</div>
@@ -672,9 +672,9 @@
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Fx1 Vocoder Offset S: {{ Fx1VocoderOffsetS_text }}</div>
 				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderOffsetHi" style="left: 941.78dp; top: -4dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Fx1 Vocoder Offset Hi: {{ Fx1VocoderOffsetHi_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderBandwidth" style="left: -1dp; top: 303.7dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderBandwidth" style="left: -1dp; top: 304.6dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Fx1 Vocoder Bandwidth: {{ Fx1VocoderBandwidth_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderResonance" style="left: 169dp; top: 303.703dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderResonance" style="left: 169dp; top: 304.603dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Fx1 Vocoder Resonance: {{ Fx1VocoderResonance_text }}</div>
 				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx1VocoderAttack" style="left: -1dp; top: 114dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: 404dp; top: -339dp;">Fx1 Vocoder Attack: {{ Fx1VocoderAttack_text }}</div>
@@ -780,9 +780,9 @@
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx2 Vocoder Offset S: {{ Fx2VocoderOffsetS_text }}</div>
 				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderOffsetHi" style="left: 941.78dp; top: -4dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx2 Vocoder Offset Hi: {{ Fx2VocoderOffsetHi_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderBandwidth" style="left: -1dp; top: 303.7dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderBandwidth" style="left: -1dp; top: 304.6dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx2 Vocoder Bandwidth: {{ Fx2VocoderBandwidth_text }}</div>
-				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderResonance" style="left: 169dp; top: 303.703dp; width: 152dp; height: 152dp;"/>
+				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderResonance" style="left: 169dp; top: 304.603dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx2 Vocoder Resonance: {{ Fx2VocoderResonance_text }}</div>
 				<knob id="knob" class="jucePos juceRotary knob1" data-model="partCurrent" param="Fx2VocoderAttack" style="left: -1dp; top: 114dp; width: 152dp; height: 152dp;"/>
 <div class="simp_lcdval" data-model="partCurrent" style="left: -1058.5dp; top: -339dp;">Fx2 Vocoder Attack: {{ Fx2VocoderAttack_text }}</div>
