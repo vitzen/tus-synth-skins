@@ -1293,20 +1293,14 @@ treenode:selected
 	z-index: 20;
 	pointer-events: none;
 }
-knob:hover + .simp_lcdval, button:hover + .simp_lcdval
+knob:hover + .simp_lcdval, button:hover + .simp_lcdval, combo:hover + .simp_lcdval,
+knob:active + .simp_lcdval, button:active + .simp_lcdval, combo:active + .simp_lcdval
 {
-	animation: 6s linear-in-out lcdshow;
-}
-knob:active + .simp_lcdval, button:active + .simp_lcdval
-{
-	animation: none;
 	opacity: 1;
 }
-@keyframes lcdshow
+knob:focus + .simp_lcdval, button:focus + .simp_lcdval, combo:focus + .simp_lcdval
 {
-	0% { opacity: 1; }
-	85% { opacity: 1; }
-	100% { opacity: 0; }
+	opacity: 1;
 }
 .simp_route
 {
