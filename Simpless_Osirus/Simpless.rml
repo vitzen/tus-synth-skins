@@ -192,13 +192,13 @@
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
 			</combo>
 			<button id="EnvPolarity" class="jucePos juceButton simp_button_small" data-model="partCurrent" isToggle="1" param="Filter1 Env Polarity" style="left: 2288dp; top: 511dp; width: 48dp; height: 48dp;"/>
-			<knob id="Cutoff2" class="jucePos juceRotary knob1" data-model="partCurrent" data-class-juceConditionDisabled="Filter2_Cutoff_Link_value == 1" param="Cutoff2" style="left: 1608dp; top: 670dp; width: 152dp; height: 152dp;"/>
-			<knob id="Cutoff2" class="jucePos juceRotary knob2" data-model="partCurrent" data-class-juceConditionDisabled="Filter2_Cutoff_Link_value == 0" param="Cutoff2Offset" style="left: 1608dp; top: 670dp; width: 152dp; height: 152dp;"/>
-			<knob id="Reso2" class="jucePos juceRotary knob1" controllerLinkCondition="LinkEnv" controllerLinkTarget="Reso1" data-model="partCurrent" param="Filter2 Resonance" style="left: 1790dp; top: 670dp; width: 152dp; height: 152dp;"/>
-			<knob id="EnvAmt2" class="jucePos juceRotary knob1" controllerLinkCondition="LinkEnv" controllerLinkTarget="EnvAmt1" data-model="partCurrent" param="Filter2 Env Amt" style="left: 1972dp; top: 670dp; width: 152dp; height: 152dp;"/>
-			<knob id="Keytrack2" class="jucePos juceRotary knob2" controllerLinkCondition="LinkEnv" controllerLinkTarget="Keytrack1" data-model="partCurrent" param="Filter2 Keyfollow" style="left: 2154dp; top: 670dp; width: 152dp; height: 152dp;"/>
-			<knob id="ResVel2" class="jucePos juceRotary knob2" controllerLinkCondition="LinkEnv" controllerLinkTarget="ResVel1" data-model="partCurrent" param="Resonance2 Velocity" style="left: 2336dp; top: 670dp; width: 152dp; height: 152dp;"/>
-			<knob id="EnvVel2" class="jucePos juceRotary knob2" controllerLinkCondition="LinkEnv" controllerLinkTarget="EnvVel1" data-model="partCurrent" param="Flt2 EnvAmt Velocity" style="left: 2518dp; top: 670dp; width: 152dp; height: 152dp;"/>
+			<knob id="Cutoff2" class="jucePos juceRotary knob1" data-model="partCurrent" data-class-juceConditionDisabled="Filter2_Cutoff_Link_value == 1" param="Cutoff2" style="left: 1608dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="Cutoff2" class="jucePos juceRotary knob2" data-model="partCurrent" data-class-juceConditionDisabled="Filter2_Cutoff_Link_value == 0" param="Cutoff2Offset" style="left: 1608dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="Reso2" class="jucePos juceRotary knob1" controllerLinkCondition="LinkEnv" controllerLinkTarget="Reso1" data-model="partCurrent" param="Filter2 Resonance" style="left: 1790dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="EnvAmt2" class="jucePos juceRotary knob1" controllerLinkCondition="LinkEnv" controllerLinkTarget="EnvAmt1" data-model="partCurrent" param="Filter2 Env Amt" style="left: 1972dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="Keytrack2" class="jucePos juceRotary knob2" controllerLinkCondition="LinkEnv" controllerLinkTarget="Keytrack1" data-model="partCurrent" param="Filter2 Keyfollow" style="left: 2154dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="ResVel2" class="jucePos juceRotary knob2" controllerLinkCondition="LinkEnv" controllerLinkTarget="ResVel1" data-model="partCurrent" param="Resonance2 Velocity" style="left: 2336dp; top: 686dp; width: 152dp; height: 152dp;"/>
+			<knob id="EnvVel2" class="jucePos juceRotary knob2" controllerLinkCondition="LinkEnv" controllerLinkTarget="EnvVel1" data-model="partCurrent" param="Flt2 EnvAmt Velocity" style="left: 2518dp; top: 686dp; width: 152dp; height: 152dp;"/>
 			<combo id="Mode" class="jucePos txt" data-model="partCurrent" param="Filter2 Mode" style="left: 1768dp; top: 430dp; width: 144dp; height: 50dp; line-height: 50dp;">
 				<combotext class="jucePos" style="left: 15dp; top: 0dp; width: 129dp; height: 50dp; pointer-events: none;">Wave 42</combotext>
 			</combo>
