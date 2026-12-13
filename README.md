@@ -105,7 +105,7 @@ If you like this work, you can support the developer:
 |---|---|---|
 | Xenia | v0.5.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/xenia/v0.5.0) |
 | Vavra | v0.3.1 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/vavra/v0.3.1) |
-| Osirus | v0.1.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/osirus/v0.1.0) |
+| Osirus | v0.1.1 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/osirus/v0.1.1) |
 | NodalRed2X | v0.1.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/nodalred2x/v0.1.0) |
 | JE8086 | v0.1.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/je8086/v0.1.0) |
 | OsTIrus | | In progress |
