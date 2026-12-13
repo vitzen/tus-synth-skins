@@ -1298,10 +1298,6 @@ knob:active + .simp_lcdval, button:active + .simp_lcdval, combo:active + .simp_l
 {
 	opacity: 1;
 }
-knob:focus + .simp_lcdval, button:focus + .simp_lcdval, combo:focus + .simp_lcdval
-{
-	opacity: 1;
-}
 .simp_route
 {
 	position: absolute;
