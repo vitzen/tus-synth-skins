@@ -68,6 +68,16 @@ The skin changes the look of the interface, but keeps all functionality intact.
 
 ---
 
+<img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/ostirus/screenshots/01.png?raw=true" alt="01.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/ostirus/screenshots/02.png?raw=true" alt="02.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/ostirus/screenshots/03.png?raw=true" alt="03.png" width="220" />
+
+<img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/ostirus/screenshots/04.png?raw=true" alt="04.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/ostirus/screenshots/05.png?raw=true" alt="05.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/ostirus/screenshots/06.png?raw=true" alt="06.png" width="220" />
+
+<img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/ostirus/screenshots/07.png?raw=true" alt="07.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/ostirus/screenshots/08.png?raw=true" alt="08.png" width="220" /> <img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/ostirus/screenshots/09.png?raw=true" alt="09.png" width="220" />
+
+<img src="https://github.com/vitzen/tus-synth-skins/blob/main/release/ostirus/screenshots/10.png?raw=true" alt="10.png" width="220" />
+
+---
+
 ## ☕ Support the project | 💖 Поддержка проекта
 
 If you like this work, you can support the developer:
@@ -108,6 +118,6 @@ If you like this work, you can support the developer:
 | Osirus | v0.1.1 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/osirus/v0.1.1) |
 | NodalRed2X | v0.1.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/nodalred2x/v0.1.0) |
 | JE8086 | v0.1.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/je8086/v0.1.0) |
-| OsTIrus | | In progress |
+| OsTIrus | v0.1.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/ostirus/v0.1.0) |
 
   
