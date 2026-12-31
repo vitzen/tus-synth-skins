@@ -119,5 +119,7 @@ If you like this work, you can support the developer:
 | NodalRed2X | v0.1.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/nodalred2x/v0.1.0) |
 | JE8086 | v0.1.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/je8086/v0.1.0) |
 | OsTIrus | v0.1.0 | [Download](https://github.com/vitzen/tus-synth-skins/releases/tag/ostirus/v0.1.0) |
+| Goldfinger | In progress | — |
+| BlueGiant | In progress | — |
 
   
